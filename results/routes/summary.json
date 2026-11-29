@@ -1,0 +1,422 @@
+{
+  "nodes-5": {
+    "nodes": 5,
+    "links": 10,
+    "train_samples": 1600,
+    "validation_samples": 380,
+    "test_samples": 560,
+    "optimization_mse": [
+      1.122275710105896,
+      0.42725735902786255,
+      0.21591106057167053,
+      0.17284518480300903,
+      0.14368131756782532,
+      0.12762680649757385,
+      0.11727350950241089,
+      0.10844755172729492,
+      0.10903294384479523,
+      0.11351469904184341,
+      0.09326829016208649,
+      0.10636602342128754,
+      0.09670744091272354,
+      0.10041861236095428,
+      0.09911016374826431,
+      0.09554965049028397,
+      0.09499368816614151,
+      0.08925099670886993
+    ],
+    "changed_scalars": 1480,
+    "nonzero_scalars": 1480,
+    "scalars": 1480,
+    "inquiries": [
+      {
+        "source": "D1",
+        "target": "D2",
+        "available": true,
+        "paths": 2,
+        "chosen": {
+          "source": "D1",
+          "target": "D2",
+          "edges": [
+            "e1_2"
+          ],
+          "nodes": [
+            "D1",
+            "D2"
+          ]
+        },
+        "validation": 0.03834559768438339,
+        "test_mse": 0.042444657534360886,
+        "direct_test_mse": {
+          "D1 \u2192 D2 [e1_2]": 0.042444657534360886
+        },
+        "train_mean_mse": 0.46666625142097473,
+        "validation_mse_by_route": {
+          "D1 \u2192 D2 [e1_2]": 0.03834559768438339,
+          "D1 \u2192 D5 \u2192 D4 \u2192 D3 \u2192 D2 [e1_5, e5_4, e4_3, e3_2]": 0.06339307129383087
+        }
+      },
+      {
+        "source": "D1",
+        "target": "D3",
+        "available": true,
+        "paths": 2,
+        "chosen": {
+          "source": "D1",
+          "target": "D3",
+          "edges": [
+            "e1_2",
+            "e2_3"
+          ],
+          "nodes": [
+            "D1",
+            "D2",
+            "D3"
+          ]
+        },
+        "validation": 0.07382190972566605,
+        "test_mse": 0.09279969334602356,
+        "direct_test_mse": {},
+        "train_mean_mse": 0.5801956653594971,
+        "validation_mse_by_route": {
+          "D1 \u2192 D2 \u2192 D3 [e1_2, e2_3]": 0.07382190972566605,
+          "D1 \u2192 D5 \u2192 D4 \u2192 D3 [e1_5, e5_4, e4_3]": 0.07539170235395432
+        }
+      },
+      {
+        "source": "D1",
+        "target": "D4",
+        "available": true,
+        "paths": 2,
+        "chosen": {
+          "source": "D1",
+          "target": "D4",
+          "edges": [
+            "e1_5",
+            "e5_4"
+          ],
+          "nodes": [
+            "D1",
+            "D5",
+            "D4"
+          ]
+        },
+        "validation": 0.06913575530052185,
+        "test_mse": 0.08042555302381516,
+        "direct_test_mse": {},
+        "train_mean_mse": 0.4673374593257904,
+        "validation_mse_by_route": {
+          "D1 \u2192 D5 \u2192 D4 [e1_5, e5_4]": 0.06913575530052185,
+          "D1 \u2192 D2 \u2192 D3 \u2192 D4 [e1_2, e2_3, e3_4]": 0.11731560528278351
+        }
+      },
+      {
+        "source": "D2",
+        "target": "D5",
+        "available": true,
+        "paths": 2,
+        "chosen": {
+          "source": "D2",
+          "target": "D5",
+          "edges": [
+            "e2_1",
+            "e1_5"
+          ],
+          "nodes": [
+            "D2",
+            "D1",
+            "D5"
+          ]
+        },
+        "validation": 0.05071978271007538,
+        "test_mse": 0.054133523255586624,
+        "direct_test_mse": {},
+        "train_mean_mse": 0.46787944436073303,
+        "validation_mse_by_route": {
+          "D2 \u2192 D1 \u2192 D5 [e2_1, e1_5]": 0.05071978271007538,
+          "D2 \u2192 D3 \u2192 D4 \u2192 D5 [e2_3, e3_4, e4_5]": 0.05924290791153908
+        }
+      }
+    ]
+  },
+  "nodes-9": {
+    "nodes": 9,
+    "links": 18,
+    "train_samples": 1600,
+    "validation_samples": 380,
+    "test_samples": 560,
+    "optimization_mse": [
+      1.0664992332458496,
+      0.49231502413749695,
+      0.3028169274330139,
+      0.23755285143852234,
+      0.2159852385520935,
+      0.199863463640213,
+      0.19982290267944336,
+      0.1972622275352478,
+      0.1850481629371643,
+      0.198059543967247,
+      0.18141795694828033,
+      0.17265349626541138,
+      0.18159744143486023,
+      0.1789485365152359,
+      0.16901043057441711,
+      0.16739924252033234,
+      0.17355060577392578,
+      0.17565760016441345
+    ],
+    "changed_scalars": 2664,
+    "nonzero_scalars": 2664,
+    "scalars": 2664,
+    "inquiries": [
+      {
+        "source": "D1",
+        "target": "D2",
+        "available": true,
+        "paths": 1,
+        "chosen": {
+          "source": "D1",
+          "target": "D2",
+          "edges": [
+            "e1_2"
+          ],
+          "nodes": [
+            "D1",
+            "D2"
+          ]
+        },
+        "validation": 0.15705177187919617,
+        "test_mse": 0.14610420167446136,
+        "direct_test_mse": {
+          "D1 \u2192 D2 [e1_2]": 0.14610420167446136
+        },
+        "train_mean_mse": 0.5211380124092102,
+        "validation_mse_by_route": {
+          "D1 \u2192 D2 [e1_2]": 0.15705177187919617
+        }
+      },
+      {
+        "source": "D1",
+        "target": "D3",
+        "available": true,
+        "paths": 1,
+        "chosen": {
+          "source": "D1",
+          "target": "D3",
+          "edges": [
+            "e1_2",
+            "e2_3"
+          ],
+          "nodes": [
+            "D1",
+            "D2",
+            "D3"
+          ]
+        },
+        "validation": 0.10457190126180649,
+        "test_mse": 0.10278568416833878,
+        "direct_test_mse": {},
+        "train_mean_mse": 0.561199963092804,
+        "validation_mse_by_route": {
+          "D1 \u2192 D2 \u2192 D3 [e1_2, e2_3]": 0.10457190126180649
+        }
+      },
+      {
+        "source": "D1",
+        "target": "D4",
+        "available": true,
+        "paths": 1,
+        "chosen": {
+          "source": "D1",
+          "target": "D4",
+          "edges": [
+            "e1_2",
+            "e2_3",
+            "e3_4"
+          ],
+          "nodes": [
+            "D1",
+            "D2",
+            "D3",
+            "D4"
+          ]
+        },
+        "validation": 0.14110277593135834,
+        "test_mse": 0.13056188821792603,
+        "direct_test_mse": {},
+        "train_mean_mse": 0.5474638938903809,
+        "validation_mse_by_route": {
+          "D1 \u2192 D2 \u2192 D3 \u2192 D4 [e1_2, e2_3, e3_4]": 0.14110277593135834
+        }
+      },
+      {
+        "source": "D2",
+        "target": "D5",
+        "available": true,
+        "paths": 1,
+        "chosen": {
+          "source": "D2",
+          "target": "D5",
+          "edges": [
+            "e2_3",
+            "e3_4",
+            "e4_5"
+          ],
+          "nodes": [
+            "D2",
+            "D3",
+            "D4",
+            "D5"
+          ]
+        },
+        "validation": 0.10084696114063263,
+        "test_mse": 0.09603775292634964,
+        "direct_test_mse": {},
+        "train_mean_mse": 0.5899621248245239,
+        "validation_mse_by_route": {
+          "D2 \u2192 D3 \u2192 D4 \u2192 D5 [e2_3, e3_4, e4_5]": 0.10084696114063263
+        }
+      }
+    ]
+  },
+  "nodes-15": {
+    "nodes": 15,
+    "links": 30,
+    "train_samples": 1600,
+    "validation_samples": 380,
+    "test_samples": 560,
+    "optimization_mse": [
+      1.061972737312317,
+      0.498742938041687,
+      0.3055652379989624,
+      0.24500669538974762,
+      0.2106434851884842,
+      0.2029217630624771,
+      0.19815593957901,
+      0.19516700506210327,
+      0.18489967286586761,
+      0.1787731647491455,
+      0.17568998038768768,
+      0.1811438500881195,
+      0.17335480451583862,
+      0.16816987097263336,
+      0.16284306347370148,
+      0.16622082889080048,
+      0.1664101779460907,
+      0.16546694934368134
+    ],
+    "changed_scalars": 4440,
+    "nonzero_scalars": 4440,
+    "scalars": 4440,
+    "inquiries": [
+      {
+        "source": "D1",
+        "target": "D2",
+        "available": true,
+        "paths": 1,
+        "chosen": {
+          "source": "D1",
+          "target": "D2",
+          "edges": [
+            "e1_2"
+          ],
+          "nodes": [
+            "D1",
+            "D2"
+          ]
+        },
+        "validation": 0.027264369651675224,
+        "test_mse": 0.025989416986703873,
+        "direct_test_mse": {
+          "D1 \u2192 D2 [e1_2]": 0.025989416986703873
+        },
+        "train_mean_mse": 0.411563515663147,
+        "validation_mse_by_route": {
+          "D1 \u2192 D2 [e1_2]": 0.027264369651675224
+        }
+      },
+      {
+        "source": "D1",
+        "target": "D3",
+        "available": true,
+        "paths": 1,
+        "chosen": {
+          "source": "D1",
+          "target": "D3",
+          "edges": [
+            "e1_2",
+            "e2_3"
+          ],
+          "nodes": [
+            "D1",
+            "D2",
+            "D3"
+          ]
+        },
+        "validation": 0.05945630744099617,
+        "test_mse": 0.05223624408245087,
+        "direct_test_mse": {},
+        "train_mean_mse": 0.4841172397136688,
+        "validation_mse_by_route": {
+          "D1 \u2192 D2 \u2192 D3 [e1_2, e2_3]": 0.05945630744099617
+        }
+      },
+      {
+        "source": "D1",
+        "target": "D4",
+        "available": true,
+        "paths": 1,
+        "chosen": {
+          "source": "D1",
+          "target": "D4",
+          "edges": [
+            "e1_2",
+            "e2_3",
+            "e3_4"
+          ],
+          "nodes": [
+            "D1",
+            "D2",
+            "D3",
+            "D4"
+          ]
+        },
+        "validation": 0.11691627651453018,
+        "test_mse": 0.10778341442346573,
+        "direct_test_mse": {},
+        "train_mean_mse": 0.40708258748054504,
+        "validation_mse_by_route": {
+          "D1 \u2192 D2 \u2192 D3 \u2192 D4 [e1_2, e2_3, e3_4]": 0.11691627651453018
+        }
+      },
+      {
+        "source": "D2",
+        "target": "D5",
+        "available": true,
+        "paths": 1,
+        "chosen": {
+          "source": "D2",
+          "target": "D5",
+          "edges": [
+            "e2_3",
+            "e3_4",
+            "e4_5"
+          ],
+          "nodes": [
+            "D2",
+            "D3",
+            "D4",
+            "D5"
+          ]
+        },
+        "validation": 0.13591261208057404,
+        "test_mse": 0.10090616345405579,
+        "direct_test_mse": {},
+        "train_mean_mse": 0.545762300491333,
+        "validation_mse_by_route": {
+          "D2 \u2192 D3 \u2192 D4 \u2192 D5 [e2_3, e3_4, e4_5]": 0.13591261208057404
+        }
+      }
+    ]
+  }
+}

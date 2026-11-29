@@ -1,0 +1,418 @@
+{
+  "complete5-7": {
+    "data_nodes": 5,
+    "state_coordinates": 10,
+    "calibration_rows": 300,
+    "min_joint_calibration_rows": 230,
+    "results": {
+      "sparse_precise": {
+        "rows": 320,
+        "visible_fraction": 0.20000000298023224,
+        "noise_sigma": 0.0,
+        "test_drive_scale": 0.9,
+        "mse": {
+          "unconditioned": 0.0002396661651772547,
+          "clamped": 0.00024112721539779614,
+          "bias_corrected": 0.00023861324603018373,
+          "conditional": 0.00019183818959618294
+        },
+        "conditional_gain_vs_unconditioned": {
+          "mean_mse_reduction": 4.7827975581071766e-05,
+          "interval95": [
+            3.586229064794111e-05,
+            6.133289056435844e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "conditional_gain_vs_clamped": {
+          "mean_mse_reduction": 4.928902580161321e-05,
+          "interval95": [
+            3.718554914591721e-05,
+            6.307726756432431e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "nominal_gaussian_95_marginal_coverage": 0.942578136920929,
+        "mean_interval_radius": 0.02155964821577072
+      },
+      "mixed_noise": {
+        "rows": 320,
+        "visible_fraction": 0.4000000059604645,
+        "noise_sigma": 0.02,
+        "test_drive_scale": 0.9,
+        "mse": {
+          "unconditioned": 0.00023447156173403983,
+          "clamped": 0.0002414790279431145,
+          "bias_corrected": 0.0002328346051626795,
+          "conditional": 0.00021026974106064245
+        },
+        "conditional_gain_vs_unconditioned": {
+          "mean_mse_reduction": 2.4201820673397377e-05,
+          "interval95": [
+            1.496915740894167e-05,
+            3.342695260080575e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "conditional_gain_vs_clamped": {
+          "mean_mse_reduction": 3.120928688247204e-05,
+          "interval95": [
+            2.0674482617231148e-05,
+            4.169154310833534e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "nominal_gaussian_95_marginal_coverage": 0.9302083253860474,
+        "mean_interval_radius": 0.022255992516875267
+      },
+      "expanded_drive": {
+        "rows": 320,
+        "visible_fraction": 0.4000000059604645,
+        "noise_sigma": 0.02,
+        "test_drive_scale": 1.5,
+        "mse": {
+          "unconditioned": 0.00034784340807902936,
+          "clamped": 0.00035843363979211064,
+          "bias_corrected": 0.0003361918232545946,
+          "conditional": 0.0003074848710468814
+        },
+        "conditional_gain_vs_unconditioned": {
+          "mean_mse_reduction": 4.035853703214798e-05,
+          "interval95": [
+            2.2848719051573596e-05,
+            6.247061180147285e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "conditional_gain_vs_clamped": {
+          "mean_mse_reduction": 5.0948768745229245e-05,
+          "interval95": [
+            3.218781022386708e-05,
+            7.479647067107466e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "nominal_gaussian_95_marginal_coverage": 0.8786458373069763,
+        "mean_interval_radius": 0.022446636110544205
+      }
+    }
+  },
+  "sensor6-7": {
+    "data_nodes": 6,
+    "state_coordinates": 12,
+    "calibration_rows": 300,
+    "min_joint_calibration_rows": 221,
+    "results": {
+      "sparse_precise": {
+        "rows": 320,
+        "visible_fraction": 0.3333333432674408,
+        "noise_sigma": 0.0,
+        "test_drive_scale": 0.9,
+        "mse": {
+          "unconditioned": 9.62774641351416e-05,
+          "clamped": 9.422611865232966e-05,
+          "bias_corrected": 9.51845511210081e-05,
+          "conditional": 8.051622218374632e-05
+        },
+        "conditional_gain_vs_unconditioned": {
+          "mean_mse_reduction": 1.5761241951395277e-05,
+          "interval95": [
+            1.0370611061887302e-05,
+            2.2011618900172894e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "conditional_gain_vs_clamped": {
+          "mean_mse_reduction": 1.3709896468583337e-05,
+          "interval95": [
+            8.222195020408663e-06,
+            1.9929062856967053e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "nominal_gaussian_95_marginal_coverage": 0.954296886920929,
+        "mean_interval_radius": 0.016107982024550438
+      },
+      "mixed_noise": {
+        "rows": 320,
+        "visible_fraction": 0.5,
+        "noise_sigma": 0.02,
+        "test_drive_scale": 0.9,
+        "mse": {
+          "unconditioned": 0.0001137628450884165,
+          "clamped": 0.00013296004147420604,
+          "bias_corrected": 0.0001119488569898408,
+          "conditional": 0.00010795332813486879
+        },
+        "conditional_gain_vs_unconditioned": {
+          "mean_mse_reduction": 5.8095169535477e-06,
+          "interval95": [
+            2.5619291025513747e-06,
+            1.0139175223606857e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "conditional_gain_vs_clamped": {
+          "mean_mse_reduction": 2.500671333933724e-05,
+          "interval95": [
+            1.9950971945483787e-05,
+            3.026897545311158e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "nominal_gaussian_95_marginal_coverage": 0.948437511920929,
+        "mean_interval_radius": 0.016722599044442177
+      },
+      "expanded_drive": {
+        "rows": 320,
+        "visible_fraction": 0.5,
+        "noise_sigma": 0.02,
+        "test_drive_scale": 1.5,
+        "mse": {
+          "unconditioned": 0.0006323798937685865,
+          "clamped": 0.0006034514976803962,
+          "bias_corrected": 0.0006283986741706827,
+          "conditional": 0.0005935585109156704
+        },
+        "conditional_gain_vs_unconditioned": {
+          "mean_mse_reduction": 3.882138285291603e-05,
+          "interval95": [
+            2.799293435373329e-05,
+            5.1083125151265563e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "conditional_gain_vs_clamped": {
+          "mean_mse_reduction": 9.892986764725719e-06,
+          "interval95": [
+            -7.89450099738076e-06,
+            2.6743697170665834e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "nominal_gaussian_95_marginal_coverage": 0.7354166507720947,
+        "mean_interval_radius": 0.01697814092040062
+      }
+    }
+  },
+  "mixed8-23": {
+    "data_nodes": 8,
+    "state_coordinates": 16,
+    "calibration_rows": 300,
+    "min_joint_calibration_rows": 230,
+    "results": {
+      "sparse_precise": {
+        "rows": 320,
+        "visible_fraction": 0.25,
+        "noise_sigma": 0.0,
+        "test_drive_scale": 0.9,
+        "mse": {
+          "unconditioned": 0.0003611655356564825,
+          "clamped": 0.0003610403491222769,
+          "bias_corrected": 0.0003616860447607451,
+          "conditional": 0.0003511633520304258
+        },
+        "conditional_gain_vs_unconditioned": {
+          "mean_mse_reduction": 1.0002183626056648e-05,
+          "interval95": [
+            4.295272306933384e-06,
+            1.5754807648988844e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "conditional_gain_vs_clamped": {
+          "mean_mse_reduction": 9.876997091851081e-06,
+          "interval95": [
+            4.1897105745647435e-06,
+            1.5484954828650644e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "nominal_gaussian_95_marginal_coverage": 0.9502604007720947,
+        "mean_interval_radius": 0.035467322915792465
+      },
+      "mixed_noise": {
+        "rows": 320,
+        "visible_fraction": 0.5,
+        "noise_sigma": 0.02,
+        "test_drive_scale": 0.9,
+        "mse": {
+          "unconditioned": 0.00038354215317326634,
+          "clamped": 0.000382161568978745,
+          "bias_corrected": 0.0003814972121062965,
+          "conditional": 0.000366483023441333
+        },
+        "conditional_gain_vs_unconditioned": {
+          "mean_mse_reduction": 1.7059129731933353e-05,
+          "interval95": [
+            1.0244188494965556e-05,
+            2.3930907928360057e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "conditional_gain_vs_clamped": {
+          "mean_mse_reduction": 1.5678545537411992e-05,
+          "interval95": [
+            8.983501349035805e-06,
+            2.2475589953359077e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "nominal_gaussian_95_marginal_coverage": 0.946093738079071,
+        "mean_interval_radius": 0.035991184413433075
+      },
+      "expanded_drive": {
+        "rows": 320,
+        "visible_fraction": 0.5,
+        "noise_sigma": 0.02,
+        "test_drive_scale": 1.5,
+        "mse": {
+          "unconditioned": 0.0010370538814981956,
+          "clamped": 0.0010370327824375635,
+          "bias_corrected": 0.001030586508329634,
+          "conditional": 0.0010121589090431372
+        },
+        "conditional_gain_vs_unconditioned": {
+          "mean_mse_reduction": 2.489497245505845e-05,
+          "interval95": [
+            1.0596268741096539e-05,
+            4.006189179506238e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "conditional_gain_vs_clamped": {
+          "mean_mse_reduction": 2.487387339442648e-05,
+          "interval95": [
+            1.0790139353957784e-05,
+            3.956795070536146e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "nominal_gaussian_95_marginal_coverage": 0.8277343511581421,
+        "mean_interval_radius": 0.03529774397611618
+      }
+    }
+  },
+  "ring32-7": {
+    "data_nodes": 32,
+    "state_coordinates": 64,
+    "calibration_rows": 300,
+    "min_joint_calibration_rows": 220,
+    "results": {
+      "sparse_precise": {
+        "rows": 320,
+        "visible_fraction": 0.25,
+        "noise_sigma": 0.0,
+        "test_drive_scale": 0.9,
+        "mse": {
+          "unconditioned": 0.0003833231166026962,
+          "clamped": 0.0003923137787296582,
+          "bias_corrected": 0.00038091601109044857,
+          "conditional": 0.0003086970827325786
+        },
+        "conditional_gain_vs_unconditioned": {
+          "mean_mse_reduction": 7.462603387011768e-05,
+          "interval95": [
+            6.0749073506940474e-05,
+            8.909387498192701e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "conditional_gain_vs_clamped": {
+          "mean_mse_reduction": 8.361669599707967e-05,
+          "interval95": [
+            6.782024580274992e-05,
+            0.00010041198748979241
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "nominal_gaussian_95_marginal_coverage": 0.9370442628860474,
+        "mean_interval_radius": 0.025100816041231155
+      },
+      "mixed_noise": {
+        "rows": 320,
+        "visible_fraction": 0.5,
+        "noise_sigma": 0.02,
+        "test_drive_scale": 0.9,
+        "mse": {
+          "unconditioned": 0.0003937545546364163,
+          "clamped": 0.00042063865814725434,
+          "bias_corrected": 0.0003952005759060739,
+          "conditional": 0.00033034196982271167
+        },
+        "conditional_gain_vs_unconditioned": {
+          "mean_mse_reduction": 6.341258481370459e-05,
+          "interval95": [
+            5.023606499008793e-05,
+            7.712720902219417e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "conditional_gain_vs_clamped": {
+          "mean_mse_reduction": 9.029668832454263e-05,
+          "interval95": [
+            7.408462219871126e-05,
+            0.00010767952541982596
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "nominal_gaussian_95_marginal_coverage": 0.9415038824081421,
+        "mean_interval_radius": 0.025945598259568214
+      },
+      "expanded_drive": {
+        "rows": 320,
+        "visible_fraction": 0.5,
+        "noise_sigma": 0.02,
+        "test_drive_scale": 1.5,
+        "mse": {
+          "unconditioned": 0.0005514023570867721,
+          "clamped": 0.0005784948433756653,
+          "bias_corrected": 0.0005535613354595625,
+          "conditional": 0.0004930761036348486
+        },
+        "conditional_gain_vs_unconditioned": {
+          "mean_mse_reduction": 5.832625345192355e-05,
+          "interval95": [
+            3.970193913232834e-05,
+            7.731907093784685e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "conditional_gain_vs_clamped": {
+          "mean_mse_reduction": 8.541873974081682e-05,
+          "interval95": [
+            6.199385560137217e-05,
+            0.00010974305587751587
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "nominal_gaussian_95_marginal_coverage": 0.8765624761581421,
+        "mean_interval_radius": 0.02610044553875923
+      }
+    }
+  }
+}

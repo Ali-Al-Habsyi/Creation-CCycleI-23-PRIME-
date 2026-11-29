@@ -1,0 +1,2049 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "torch": "2.15.0+cpu",
+  "torch_threads": 1,
+  "quick": false,
+  "records": [
+    {
+      "case": "ring3",
+      "seed": 7,
+      "name": "ring3",
+      "data_nodes": 3,
+      "edges": 3,
+      "state_width": 6,
+      "drive_width": 9,
+      "node_bounds": {
+        "D1": 0.8036,
+        "D2": 0.8036,
+        "D3": 0.8036
+      },
+      "contraction_bound": 0.8036,
+      "strongly_connected": true,
+      "in_degree": {
+        "D1": 1,
+        "D2": 1,
+        "D3": 1
+      },
+      "out_degree": {
+        "D1": 1,
+        "D2": 1,
+        "D3": 1
+      },
+      "normalized_rmse_goal": 0.15,
+      "meets_goal": true,
+      "metrics": {
+        "crystal": {
+          "mse": 0.00030514881123462704,
+          "rmse": 0.017468509130278607,
+          "mae": 0.011673712933922312,
+          "normalized_rmse": 0.041536799732526476,
+          "r2_vs_train_mean": 0.99827469426798,
+          "measured_coordinates": 1920,
+          "samples": 320
+        },
+        "initial": {
+          "mse": 0.6764558645190724,
+          "rmse": 0.8224693699579775,
+          "mae": 0.6849324436649719,
+          "normalized_rmse": 1.9556760826753434,
+          "r2_vs_train_mean": -2.824668940348377,
+          "measured_coordinates": 1920,
+          "samples": 320
+        },
+        "mean": {
+          "mse": 0.17686651447993199,
+          "rmse": 0.4205550076743017,
+          "mae": 0.34049058744179395,
+          "normalized_rmse": 1.0,
+          "r2_vs_train_mean": 0.0,
+          "measured_coordinates": 1920,
+          "samples": 320
+        },
+        "local": {
+          "mse": 0.014929193502655147,
+          "rmse": 0.12218507888713395,
+          "mae": 0.09638626332355973,
+          "normalized_rmse": 0.2905329306689888,
+          "r2_vs_train_mean": 0.9155906161968885,
+          "measured_coordinates": 1920,
+          "samples": 320
+        },
+        "ridge": {
+          "mse": 0.007214724370624285,
+          "rmse": 0.08493953361435584,
+          "mae": 0.06027325270424626,
+          "normalized_rmse": 0.201970092055442,
+          "r2_vs_train_mean": 0.9592080819151163,
+          "measured_coordinates": 1920,
+          "samples": 320
+        },
+        "dense": {
+          "mse": 0.00026669431499198545,
+          "rmse": 0.01633077815022865,
+          "mae": 0.011956471332208214,
+          "normalized_rmse": 0.03883149136789259,
+          "r2_vs_train_mean": 0.9984921152781453,
+          "measured_coordinates": 1920,
+          "samples": 320
+        }
+      },
+      "paired_mse_reduction": {
+        "initial": {
+          "mean_mse_reduction": 0.6761507157078377,
+          "interval95": [
+            0.6399489886985338,
+            0.7130676598541812
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "mean": {
+          "mean_mse_reduction": 0.17656136566869735,
+          "interval95": [
+            0.16572757792830572,
+            0.18747954362672303
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "local": {
+          "mean_mse_reduction": 0.01462404469142052,
+          "interval95": [
+            0.013532985589779398,
+            0.015677894340363742
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "ridge": {
+          "mean_mse_reduction": 0.006909575559389658,
+          "interval95": [
+            0.005706319030408487,
+            0.008208536914927532
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "dense": {
+          "mean_mse_reduction": -3.845449624264166e-05,
+          "interval95": [
+            -7.226892292113667e-05,
+            -2.9236629727467883e-06
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        }
+      },
+      "params": {
+        "scalars": 60,
+        "changed_scalars": 60,
+        "nonzero_scalars": 60,
+        "tensors": 18,
+        "changed_tensors": 18
+      },
+      "effective_weights": {
+        "scalars": 24,
+        "changed_scalars": 24,
+        "nonzero_scalars": 24,
+        "tensors": 6,
+        "changed_tensors": 6
+      },
+      "selected_validation_step": 248
+    },
+    {
+      "case": "ring3",
+      "seed": 23,
+      "name": "ring3",
+      "data_nodes": 3,
+      "edges": 3,
+      "state_width": 6,
+      "drive_width": 9,
+      "node_bounds": {
+        "D1": 0.8036,
+        "D2": 0.8036,
+        "D3": 0.8036
+      },
+      "contraction_bound": 0.8036,
+      "strongly_connected": true,
+      "in_degree": {
+        "D1": 1,
+        "D2": 1,
+        "D3": 1
+      },
+      "out_degree": {
+        "D1": 1,
+        "D2": 1,
+        "D3": 1
+      },
+      "normalized_rmse_goal": 0.15,
+      "meets_goal": true,
+      "metrics": {
+        "crystal": {
+          "mse": 2.5467016696684757e-05,
+          "rmse": 0.005046485578765162,
+          "mae": 0.0033789394557970807,
+          "normalized_rmse": 0.012087875369062032,
+          "r2_vs_train_mean": 0.999853883269062,
+          "measured_coordinates": 1920,
+          "samples": 320
+        },
+        "initial": {
+          "mse": 0.3645579894978034,
+          "rmse": 0.6037863773701784,
+          "mae": 0.4717065030776818,
+          "normalized_rmse": 1.4462529150779935,
+          "r2_vs_train_mean": -1.091647494371594,
+          "measured_coordinates": 1920,
+          "samples": 320
+        },
+        "mean": {
+          "mse": 0.17429226983934484,
+          "rmse": 0.41748325695690464,
+          "mae": 0.34651728326183123,
+          "normalized_rmse": 1.0,
+          "r2_vs_train_mean": 0.0,
+          "measured_coordinates": 1920,
+          "samples": 320
+        },
+        "local": {
+          "mse": 0.016082645803885593,
+          "rmse": 0.12681737185372355,
+          "mae": 0.09715037710217682,
+          "normalized_rmse": 0.30376636605288937,
+          "r2_vs_train_mean": 0.907725994855022,
+          "measured_coordinates": 1920,
+          "samples": 320
+        },
+        "ridge": {
+          "mse": 0.0058056535503037635,
+          "rmse": 0.07619483939417264,
+          "mae": 0.055920695860671304,
+          "normalized_rmse": 0.18250992854077017,
+          "r2_vs_train_mean": 0.966690125984043,
+          "measured_coordinates": 1920,
+          "samples": 320
+        },
+        "dense": {
+          "mse": 0.0002030338697827808,
+          "rmse": 0.014248995395563183,
+          "mae": 0.010170722982911684,
+          "normalized_rmse": 0.034130699035516195,
+          "r2_vs_train_mean": 0.998835095383347,
+          "measured_coordinates": 1920,
+          "samples": 320
+        }
+      },
+      "paired_mse_reduction": {
+        "initial": {
+          "mean_mse_reduction": 0.36453252248110674,
+          "interval95": [
+            0.34331136080838714,
+            0.3872855658834009
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "mean": {
+          "mean_mse_reduction": 0.17426680282264814,
+          "interval95": [
+            0.1641450672410706,
+            0.1842388159143187
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "local": {
+          "mean_mse_reduction": 0.01605717878718891,
+          "interval95": [
+            0.015017159483593926,
+            0.01710447989495352
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "ridge": {
+          "mean_mse_reduction": 0.0057801865336070775,
+          "interval95": [
+            0.0047660748780639734,
+            0.007109504467217484
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "dense": {
+          "mean_mse_reduction": 0.00017756685308609605,
+          "interval95": [
+            0.0001498180148069725,
+            0.00021040420150820446
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        }
+      },
+      "params": {
+        "scalars": 60,
+        "changed_scalars": 60,
+        "nonzero_scalars": 60,
+        "tensors": 18,
+        "changed_tensors": 18
+      },
+      "effective_weights": {
+        "scalars": 24,
+        "changed_scalars": 24,
+        "nonzero_scalars": 24,
+        "tensors": 6,
+        "changed_tensors": 6
+      },
+      "selected_validation_step": 248
+    },
+    {
+      "case": "complete5",
+      "seed": 7,
+      "name": "complete5",
+      "data_nodes": 5,
+      "edges": 20,
+      "state_width": 10,
+      "drive_width": 15,
+      "node_bounds": {
+        "D1": 0.8036,
+        "D2": 0.8036,
+        "D3": 0.8036,
+        "D4": 0.8036,
+        "D5": 0.8036
+      },
+      "contraction_bound": 0.8036,
+      "strongly_connected": true,
+      "in_degree": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 4,
+        "D4": 4,
+        "D5": 4
+      },
+      "out_degree": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 4,
+        "D4": 4,
+        "D5": 4
+      },
+      "normalized_rmse_goal": 0.15,
+      "meets_goal": true,
+      "metrics": {
+        "crystal": {
+          "mse": 0.00022537177187764636,
+          "rmse": 0.015012387281097113,
+          "mae": 0.009319081432186066,
+          "normalized_rmse": 0.03327472465307144,
+          "r2_vs_train_mean": 0.9988927926992622,
+          "measured_coordinates": 3200,
+          "samples": 320
+        },
+        "initial": {
+          "mse": 0.3786312820972356,
+          "rmse": 0.6153302219924157,
+          "mae": 0.49546274819877,
+          "normalized_rmse": 1.3638699378140904,
+          "r2_vs_train_mean": -0.8601412072730108,
+          "measured_coordinates": 3200,
+          "samples": 320
+        },
+        "mean": {
+          "mse": 0.20354975236117348,
+          "rmse": 0.45116488378548864,
+          "mae": 0.37914019590767567,
+          "normalized_rmse": 1.0,
+          "r2_vs_train_mean": 0.0,
+          "measured_coordinates": 3200,
+          "samples": 320
+        },
+        "local": {
+          "mse": 0.0048861381740642916,
+          "rmse": 0.06990091683278762,
+          "mae": 0.05385146428161534,
+          "normalized_rmse": 0.1549343030563141,
+          "r2_vs_train_mean": 0.9759953617364542,
+          "measured_coordinates": 3200,
+          "samples": 320
+        },
+        "ridge": {
+          "mse": 0.008065165647815559,
+          "rmse": 0.08980626730810917,
+          "mae": 0.06289924824770424,
+          "normalized_rmse": 0.1990542050936938,
+          "r2_vs_train_mean": 0.9603774234345177,
+          "measured_coordinates": 3200,
+          "samples": 320
+        },
+        "dense": {
+          "mse": 0.0002244266977978823,
+          "rmse": 0.014980877737899148,
+          "mae": 0.0109033282054952,
+          "normalized_rmse": 0.033204884237005405,
+          "r2_vs_train_mean": 0.9988974356628071,
+          "measured_coordinates": 3200,
+          "samples": 320
+        }
+      },
+      "paired_mse_reduction": {
+        "initial": {
+          "mean_mse_reduction": 0.378405910325358,
+          "interval95": [
+            0.36213652678465796,
+            0.3946951548718323
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "mean": {
+          "mean_mse_reduction": 0.20332438058929583,
+          "interval95": [
+            0.19467355855677793,
+            0.2118262479284208
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "local": {
+          "mean_mse_reduction": 0.004660766402186646,
+          "interval95": [
+            0.0042642968063986335,
+            0.005065131271792286
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "ridge": {
+          "mean_mse_reduction": 0.007839793875937914,
+          "interval95": [
+            0.0067937278859300084,
+            0.009045289170574015
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "dense": {
+          "mean_mse_reduction": -9.450740797640346e-07,
+          "interval95": [
+            -3.0865969191285844e-05,
+            2.7844539358872167e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        }
+      },
+      "params": {
+        "scalars": 136,
+        "changed_scalars": 136,
+        "nonzero_scalars": 136,
+        "tensors": 22,
+        "changed_tensors": 22
+      },
+      "effective_weights": {
+        "scalars": 84,
+        "changed_scalars": 84,
+        "nonzero_scalars": 84,
+        "tensors": 6,
+        "changed_tensors": 6
+      },
+      "selected_validation_step": 248
+    },
+    {
+      "case": "complete5",
+      "seed": 23,
+      "name": "complete5",
+      "data_nodes": 5,
+      "edges": 20,
+      "state_width": 10,
+      "drive_width": 15,
+      "node_bounds": {
+        "D1": 0.8036,
+        "D2": 0.8036,
+        "D3": 0.8036,
+        "D4": 0.8036,
+        "D5": 0.8036
+      },
+      "contraction_bound": 0.8036,
+      "strongly_connected": true,
+      "in_degree": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 4,
+        "D4": 4,
+        "D5": 4
+      },
+      "out_degree": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 4,
+        "D4": 4,
+        "D5": 4
+      },
+      "normalized_rmse_goal": 0.15,
+      "meets_goal": true,
+      "metrics": {
+        "crystal": {
+          "mse": 0.00011090375149418279,
+          "rmse": 0.010531085010300829,
+          "mae": 0.007494380221251049,
+          "normalized_rmse": 0.02500505578773032,
+          "r2_vs_train_mean": 0.9993747471850525,
+          "measured_coordinates": 3200,
+          "samples": 320
+        },
+        "initial": {
+          "mse": 0.4163582978109642,
+          "rmse": 0.6452583186685501,
+          "mae": 0.5118801761994837,
+          "normalized_rmse": 1.5321042646623992,
+          "r2_vs_train_mean": -1.347343477796711,
+          "measured_coordinates": 3200,
+          "samples": 320
+        },
+        "mean": {
+          "mse": 0.17737425381042699,
+          "rmse": 0.4211582289477756,
+          "mae": 0.3421085146116093,
+          "normalized_rmse": 1.0,
+          "r2_vs_train_mean": 0.0,
+          "measured_coordinates": 3200,
+          "samples": 320
+        },
+        "local": {
+          "mse": 0.0034101057212961717,
+          "rmse": 0.058396110498013236,
+          "mae": 0.04497340342582902,
+          "normalized_rmse": 0.13865598837736223,
+          "r2_vs_train_mean": 0.9807745168870968,
+          "measured_coordinates": 3200,
+          "samples": 320
+        },
+        "ridge": {
+          "mse": 0.006272881131640277,
+          "rmse": 0.07920152228107914,
+          "mae": 0.0585020106023876,
+          "normalized_rmse": 0.18805645203456367,
+          "r2_vs_train_mean": 0.9646347708481718,
+          "measured_coordinates": 3200,
+          "samples": 320
+        },
+        "dense": {
+          "mse": 0.00012873660679019088,
+          "rmse": 0.011346215527222762,
+          "mae": 0.008445297238067724,
+          "normalized_rmse": 0.026940505366760178,
+          "r2_vs_train_mean": 0.9992742091705835,
+          "measured_coordinates": 3200,
+          "samples": 320
+        }
+      },
+      "paired_mse_reduction": {
+        "initial": {
+          "mean_mse_reduction": 0.4162473940594699,
+          "interval95": [
+            0.39632819622636734,
+            0.4355661901813157
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "mean": {
+          "mean_mse_reduction": 0.17726335005893282,
+          "interval95": [
+            0.16889865553450073,
+            0.18590305729647535
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "local": {
+          "mean_mse_reduction": 0.003299201969801989,
+          "interval95": [
+            0.003031618079703111,
+            0.0035754877504526306
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "ridge": {
+          "mean_mse_reduction": 0.006161977380146095,
+          "interval95": [
+            0.005493059670087211,
+            0.006895869090985967
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "dense": {
+          "mean_mse_reduction": 1.7832855296008105e-05,
+          "interval95": [
+            3.888272468414106e-06,
+            3.216225730061066e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        }
+      },
+      "params": {
+        "scalars": 136,
+        "changed_scalars": 136,
+        "nonzero_scalars": 136,
+        "tensors": 22,
+        "changed_tensors": 22
+      },
+      "effective_weights": {
+        "scalars": 84,
+        "changed_scalars": 84,
+        "nonzero_scalars": 84,
+        "tensors": 6,
+        "changed_tensors": 6
+      },
+      "selected_validation_step": 248
+    },
+    {
+      "case": "mixed8",
+      "seed": 7,
+      "name": "mixed8",
+      "data_nodes": 8,
+      "edges": 17,
+      "state_width": 16,
+      "drive_width": 24,
+      "node_bounds": {
+        "D1": 0.7875279999999999,
+        "D2": 0.7875279999999999,
+        "D3": 0.7875279999999999,
+        "D4": 0.7875279999999999,
+        "D5": 0.7875279999999999,
+        "D6": 0.7875279999999999,
+        "D7": 0.7875279999999999,
+        "D8": 0.8036
+      },
+      "contraction_bound": 0.8036,
+      "strongly_connected": true,
+      "in_degree": {
+        "D1": 3,
+        "D2": 2,
+        "D3": 2,
+        "D4": 3,
+        "D5": 2,
+        "D6": 2,
+        "D7": 2,
+        "D8": 1
+      },
+      "out_degree": {
+        "D1": 2,
+        "D2": 2,
+        "D3": 3,
+        "D4": 2,
+        "D5": 2,
+        "D6": 3,
+        "D7": 1,
+        "D8": 2
+      },
+      "normalized_rmse_goal": 0.15,
+      "meets_goal": true,
+      "metrics": {
+        "crystal": {
+          "mse": 0.0004383739798419344,
+          "rmse": 0.020937382354103733,
+          "mae": 0.012940663095628224,
+          "normalized_rmse": 0.050822571163220906,
+          "r2_vs_train_mean": 0.9974170662603593,
+          "measured_coordinates": 5120,
+          "samples": 320
+        },
+        "initial": {
+          "mse": 0.45161450894209254,
+          "rmse": 0.6720226997223328,
+          "mae": 0.5240665500210525,
+          "normalized_rmse": 1.631241236478824,
+          "r2_vs_train_mean": -1.6609479715889628,
+          "measured_coordinates": 5120,
+          "samples": 320
+        },
+        "mean": {
+          "mse": 0.1697194059275104,
+          "rmse": 0.4119701517434369,
+          "mae": 0.33829239924784815,
+          "normalized_rmse": 1.0,
+          "r2_vs_train_mean": 0.0,
+          "measured_coordinates": 5120,
+          "samples": 320
+        },
+        "local": {
+          "mse": 0.001367148399157706,
+          "rmse": 0.036974969900700476,
+          "mae": 0.026292808063698204,
+          "normalized_rmse": 0.0897515748270215,
+          "r2_vs_train_mean": 0.9919446548160695,
+          "measured_coordinates": 5120,
+          "samples": 320
+        },
+        "ridge": {
+          "mse": 0.0055129607747319235,
+          "rmse": 0.07424931497819978,
+          "mae": 0.04925780264376271,
+          "normalized_rmse": 0.18022984107945791,
+          "r2_vs_train_mean": 0.9675172043844733,
+          "measured_coordinates": 5120,
+          "samples": 320
+        },
+        "dense": {
+          "mse": 0.000239623290163693,
+          "rmse": 0.015479770352421027,
+          "mae": 0.01150658044634838,
+          "normalized_rmse": 0.03757498033998682,
+          "r2_vs_train_mean": 0.9985881208524496,
+          "measured_coordinates": 5120,
+          "samples": 320
+        }
+      },
+      "paired_mse_reduction": {
+        "initial": {
+          "mean_mse_reduction": 0.4511761349622506,
+          "interval95": [
+            0.4367494260508968,
+            0.4670964380327917
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "mean": {
+          "mean_mse_reduction": 0.16928103194766844,
+          "interval95": [
+            0.16294303232792778,
+            0.17580873058716937
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "local": {
+          "mean_mse_reduction": 0.0009287744193157716,
+          "interval95": [
+            0.0008348259460162942,
+            0.0010253066468514952
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "ridge": {
+          "mean_mse_reduction": 0.005074586794889989,
+          "interval95": [
+            0.0043550065850224825,
+            0.005917442424481204
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "dense": {
+          "mean_mse_reduction": -0.0001987506896782414,
+          "interval95": [
+            -0.0002394392715981822,
+            -0.00016090724542977496
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        }
+      },
+      "params": {
+        "scalars": 541,
+        "changed_scalars": 541,
+        "nonzero_scalars": 541,
+        "tensors": 142,
+        "changed_tensors": 142
+      },
+      "effective_weights": {
+        "scalars": 292,
+        "changed_scalars": 292,
+        "nonzero_scalars": 292,
+        "tensors": 56,
+        "changed_tensors": 56
+      },
+      "selected_validation_step": 248
+    },
+    {
+      "case": "mixed8",
+      "seed": 23,
+      "name": "mixed8",
+      "data_nodes": 8,
+      "edges": 17,
+      "state_width": 16,
+      "drive_width": 24,
+      "node_bounds": {
+        "D1": 0.7875279999999999,
+        "D2": 0.7875279999999999,
+        "D3": 0.7875279999999999,
+        "D4": 0.7875279999999999,
+        "D5": 0.7875279999999999,
+        "D6": 0.7875279999999999,
+        "D7": 0.7875279999999999,
+        "D8": 0.8036
+      },
+      "contraction_bound": 0.8036,
+      "strongly_connected": true,
+      "in_degree": {
+        "D1": 3,
+        "D2": 2,
+        "D3": 2,
+        "D4": 3,
+        "D5": 2,
+        "D6": 2,
+        "D7": 2,
+        "D8": 1
+      },
+      "out_degree": {
+        "D1": 2,
+        "D2": 2,
+        "D3": 3,
+        "D4": 2,
+        "D5": 2,
+        "D6": 3,
+        "D7": 1,
+        "D8": 2
+      },
+      "normalized_rmse_goal": 0.15,
+      "meets_goal": true,
+      "metrics": {
+        "crystal": {
+          "mse": 0.0003824854892463621,
+          "rmse": 0.019557236237422764,
+          "mae": 0.01361117480030316,
+          "normalized_rmse": 0.05067600771246628,
+          "r2_vs_train_mean": 0.997431942242326,
+          "measured_coordinates": 5120,
+          "samples": 320
+        },
+        "initial": {
+          "mse": 0.5076423128241841,
+          "rmse": 0.7124902194586141,
+          "mae": 0.572065000213297,
+          "normalized_rmse": 1.8461790519895853,
+          "r2_vs_train_mean": -2.4083770920051637,
+          "measured_coordinates": 5120,
+          "samples": 320
+        },
+        "mean": {
+          "mse": 0.14893959767976725,
+          "rmse": 0.3859269330841879,
+          "mae": 0.30909631600243304,
+          "normalized_rmse": 1.0,
+          "r2_vs_train_mean": 0.0,
+          "measured_coordinates": 5120,
+          "samples": 320
+        },
+        "local": {
+          "mse": 0.0016098943523876503,
+          "rmse": 0.04012348878634123,
+          "mae": 0.02901298678148123,
+          "normalized_rmse": 0.10396654223038769,
+          "r2_vs_train_mean": 0.989190958096657,
+          "measured_coordinates": 5120,
+          "samples": 320
+        },
+        "ridge": {
+          "mse": 0.005791753667142257,
+          "rmse": 0.07610357197360881,
+          "mae": 0.0537075512783531,
+          "normalized_rmse": 0.19719684077350266,
+          "r2_vs_train_mean": 0.9611134059889499,
+          "measured_coordinates": 5120,
+          "samples": 320
+        },
+        "dense": {
+          "mse": 0.00026036458781414633,
+          "rmse": 0.016135816924288227,
+          "mae": 0.011789063027458723,
+          "normalized_rmse": 0.04181054894338842,
+          "r2_vs_train_mean": 0.9982518779970525,
+          "measured_coordinates": 5120,
+          "samples": 320
+        }
+      },
+      "paired_mse_reduction": {
+        "initial": {
+          "mean_mse_reduction": 0.5072598273349378,
+          "interval95": [
+            0.48861697187863945,
+            0.5257050903729955
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "mean": {
+          "mean_mse_reduction": 0.14855711219052087,
+          "interval95": [
+            0.14302864128806184,
+            0.15393353977409674
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "local": {
+          "mean_mse_reduction": 0.0012274088631412882,
+          "interval95": [
+            0.0011318099636192745,
+            0.0013255081888740039
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "ridge": {
+          "mean_mse_reduction": 0.005409268177895896,
+          "interval95": [
+            0.004891990891503665,
+            0.005974368722063233
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "dense": {
+          "mean_mse_reduction": -0.00012212090143221585,
+          "interval95": [
+            -0.000161988275880515,
+            -8.448924775424764e-05
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        }
+      },
+      "params": {
+        "scalars": 541,
+        "changed_scalars": 541,
+        "nonzero_scalars": 541,
+        "tensors": 142,
+        "changed_tensors": 142
+      },
+      "effective_weights": {
+        "scalars": 292,
+        "changed_scalars": 292,
+        "nonzero_scalars": 292,
+        "tensors": 56,
+        "changed_tensors": 56
+      },
+      "selected_validation_step": 248
+    },
+    {
+      "case": "bidirectional12",
+      "seed": 7,
+      "name": "bidirectional12",
+      "data_nodes": 12,
+      "edges": 24,
+      "state_width": 24,
+      "drive_width": 36,
+      "node_bounds": {
+        "D1": 0.8036,
+        "D2": 0.8036,
+        "D3": 0.8036,
+        "D4": 0.8036,
+        "D5": 0.8036,
+        "D6": 0.8036,
+        "D7": 0.8036,
+        "D8": 0.8036,
+        "D9": 0.8036,
+        "D10": 0.8036,
+        "D11": 0.8036,
+        "D12": 0.8036
+      },
+      "contraction_bound": 0.8036,
+      "strongly_connected": true,
+      "in_degree": {
+        "D1": 2,
+        "D2": 2,
+        "D3": 2,
+        "D4": 2,
+        "D5": 2,
+        "D6": 2,
+        "D7": 2,
+        "D8": 2,
+        "D9": 2,
+        "D10": 2,
+        "D11": 2,
+        "D12": 2
+      },
+      "out_degree": {
+        "D1": 2,
+        "D2": 2,
+        "D3": 2,
+        "D4": 2,
+        "D5": 2,
+        "D6": 2,
+        "D7": 2,
+        "D8": 2,
+        "D9": 2,
+        "D10": 2,
+        "D11": 2,
+        "D12": 2
+      },
+      "normalized_rmse_goal": 0.15,
+      "meets_goal": true,
+      "metrics": {
+        "crystal": {
+          "mse": 5.7698565557574855e-05,
+          "rmse": 0.00759595718508042,
+          "mae": 0.005041976355770809,
+          "normalized_rmse": 0.018954566438971025,
+          "r2_vs_train_mean": 0.9996407244111106,
+          "measured_coordinates": 7680,
+          "samples": 320
+        },
+        "initial": {
+          "mse": 0.39273052171340134,
+          "rmse": 0.6266821536579779,
+          "mae": 0.4947324483182456,
+          "normalized_rmse": 1.5637908729868428,
+          "r2_vs_train_mean": -1.4454418944369518,
+          "measured_coordinates": 7680,
+          "samples": 320
+        },
+        "mean": {
+          "mse": 0.1605969549335071,
+          "rmse": 0.4007454989560171,
+          "mae": 0.325049765800577,
+          "normalized_rmse": 1.0,
+          "r2_vs_train_mean": 0.0,
+          "measured_coordinates": 7680,
+          "samples": 320
+        },
+        "local": {
+          "mse": 0.006772412860939931,
+          "rmse": 0.08229467091458553,
+          "mae": 0.06427691589457633,
+          "normalized_rmse": 0.20535394939923607,
+          "r2_vs_train_mean": 0.957829755466136,
+          "measured_coordinates": 7680,
+          "samples": 320
+        },
+        "ridge": {
+          "mse": 0.00569084726728788,
+          "rmse": 0.07543770454678403,
+          "mae": 0.05296677583836148,
+          "normalized_rmse": 0.18824342317831877,
+          "r2_vs_train_mean": 0.9645644136301084,
+          "measured_coordinates": 7680,
+          "samples": 320
+        },
+        "dense": {
+          "mse": 0.0009325241330690908,
+          "rmse": 0.030537258113149106,
+          "mae": 0.022883093184388296,
+          "normalized_rmse": 0.07620112563385435,
+          "r2_vs_train_mean": 0.9941933884521336,
+          "measured_coordinates": 7680,
+          "samples": 320
+        }
+      },
+      "paired_mse_reduction": {
+        "initial": {
+          "mean_mse_reduction": 0.39267282314784374,
+          "interval95": [
+            0.38265625620069377,
+            0.4027742550017589
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "mean": {
+          "mean_mse_reduction": 0.16053925636794952,
+          "interval95": [
+            0.15563894582471396,
+            0.1657590411874645
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "local": {
+          "mean_mse_reduction": 0.006714714295382357,
+          "interval95": [
+            0.006421952546222565,
+            0.007032141379872565
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "ridge": {
+          "mean_mse_reduction": 0.005633148701730305,
+          "interval95": [
+            0.005135107119184725,
+            0.0061588770713137606
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "dense": {
+          "mean_mse_reduction": 0.0008748255675115158,
+          "interval95": [
+            0.000814347299188293,
+            0.0009388016341042385
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        }
+      },
+      "params": {
+        "scalars": 198,
+        "changed_scalars": 198,
+        "nonzero_scalars": 198,
+        "tensors": 62,
+        "changed_tensors": 62
+      },
+      "effective_weights": {
+        "scalars": 52,
+        "changed_scalars": 52,
+        "nonzero_scalars": 52,
+        "tensors": 13,
+        "changed_tensors": 13
+      },
+      "selected_validation_step": 248
+    },
+    {
+      "case": "bidirectional12",
+      "seed": 23,
+      "name": "bidirectional12",
+      "data_nodes": 12,
+      "edges": 24,
+      "state_width": 24,
+      "drive_width": 36,
+      "node_bounds": {
+        "D1": 0.8036,
+        "D2": 0.8036,
+        "D3": 0.8036,
+        "D4": 0.8036,
+        "D5": 0.8036,
+        "D6": 0.8036,
+        "D7": 0.8036,
+        "D8": 0.8036,
+        "D9": 0.8036,
+        "D10": 0.8036,
+        "D11": 0.8036,
+        "D12": 0.8036
+      },
+      "contraction_bound": 0.8036,
+      "strongly_connected": true,
+      "in_degree": {
+        "D1": 2,
+        "D2": 2,
+        "D3": 2,
+        "D4": 2,
+        "D5": 2,
+        "D6": 2,
+        "D7": 2,
+        "D8": 2,
+        "D9": 2,
+        "D10": 2,
+        "D11": 2,
+        "D12": 2
+      },
+      "out_degree": {
+        "D1": 2,
+        "D2": 2,
+        "D3": 2,
+        "D4": 2,
+        "D5": 2,
+        "D6": 2,
+        "D7": 2,
+        "D8": 2,
+        "D9": 2,
+        "D10": 2,
+        "D11": 2,
+        "D12": 2
+      },
+      "normalized_rmse_goal": 0.15,
+      "meets_goal": true,
+      "metrics": {
+        "crystal": {
+          "mse": 0.0002714823836478696,
+          "rmse": 0.016476722478935838,
+          "mae": 0.009820749242328475,
+          "normalized_rmse": 0.04604489090104729,
+          "r2_vs_train_mean": 0.9978798680219106,
+          "measured_coordinates": 7680,
+          "samples": 320
+        },
+        "initial": {
+          "mse": 0.4066210054836418,
+          "rmse": 0.6376684134278895,
+          "mae": 0.5244366470489088,
+          "normalized_rmse": 1.7819910825631273,
+          "r2_vs_train_mean": -2.1754922183345067,
+          "measured_coordinates": 7680,
+          "samples": 320
+        },
+        "mean": {
+          "mse": 0.128049756549839,
+          "rmse": 0.357840406535985,
+          "mae": 0.2834901982590964,
+          "normalized_rmse": 1.0,
+          "r2_vs_train_mean": 0.0,
+          "measured_coordinates": 7680,
+          "samples": 320
+        },
+        "local": {
+          "mse": 0.0048577914045406555,
+          "rmse": 0.06969785796235531,
+          "mae": 0.04733644589841788,
+          "normalized_rmse": 0.19477358255053956,
+          "r2_vs_train_mean": 0.9620632515404282,
+          "measured_coordinates": 7680,
+          "samples": 320
+        },
+        "ridge": {
+          "mse": 0.004257847171740507,
+          "rmse": 0.06525218135618538,
+          "mae": 0.04500784500983172,
+          "normalized_rmse": 0.1823499531197395,
+          "r2_vs_train_mean": 0.9667484945972288,
+          "measured_coordinates": 7680,
+          "samples": 320
+        },
+        "dense": {
+          "mse": 0.0007794814400745021,
+          "rmse": 0.02791919483213121,
+          "mae": 0.02077842640128817,
+          "normalized_rmse": 0.07802135902537774,
+          "r2_vs_train_mean": 0.9939126675358331,
+          "measured_coordinates": 7680,
+          "samples": 320
+        }
+      },
+      "paired_mse_reduction": {
+        "initial": {
+          "mean_mse_reduction": 0.40634952309999395,
+          "interval95": [
+            0.39611423846260424,
+            0.41627754588748395
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "mean": {
+          "mean_mse_reduction": 0.1277782741661911,
+          "interval95": [
+            0.12374327496960753,
+            0.13181844165825374
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "local": {
+          "mean_mse_reduction": 0.004586309020892786,
+          "interval95": [
+            0.004301035521326945,
+            0.0048763494269416455
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "ridge": {
+          "mean_mse_reduction": 0.003986364788092636,
+          "interval95": [
+            0.003633687550960228,
+            0.004353183789511458
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "dense": {
+          "mean_mse_reduction": 0.0005079990564266325,
+          "interval95": [
+            0.00044573810778440786,
+            0.00057221471211427
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        }
+      },
+      "params": {
+        "scalars": 198,
+        "changed_scalars": 198,
+        "nonzero_scalars": 198,
+        "tensors": 62,
+        "changed_tensors": 62
+      },
+      "effective_weights": {
+        "scalars": 52,
+        "changed_scalars": 52,
+        "nonzero_scalars": 52,
+        "tensors": 13,
+        "changed_tensors": 13
+      },
+      "selected_validation_step": 248
+    },
+    {
+      "case": "sensor6",
+      "seed": 7,
+      "name": "sensor6",
+      "data_nodes": 6,
+      "edges": 6,
+      "state_width": 12,
+      "drive_width": 18,
+      "node_bounds": {
+        "D1": 0.8036,
+        "D2": 0.8036,
+        "D3": 0.8036,
+        "D4": 0.8036,
+        "D5": 0.8036,
+        "D6": 0.8036
+      },
+      "contraction_bound": 0.8036,
+      "strongly_connected": true,
+      "in_degree": {
+        "D1": 1,
+        "D2": 1,
+        "D3": 1,
+        "D4": 1,
+        "D5": 1,
+        "D6": 1
+      },
+      "out_degree": {
+        "D1": 1,
+        "D2": 1,
+        "D3": 1,
+        "D4": 1,
+        "D5": 1,
+        "D6": 1
+      },
+      "normalized_rmse_goal": 0.15,
+      "meets_goal": true,
+      "metrics": {
+        "crystal": {
+          "mse": 0.00011111634434643374,
+          "rmse": 0.010541173765119032,
+          "mae": 0.006727560535485584,
+          "normalized_rmse": 0.0645005825900555,
+          "r2_vs_train_mean": 0.9958396748455435,
+          "measured_coordinates": 3840,
+          "samples": 320
+        },
+        "initial": {
+          "mse": 0.14020473009972942,
+          "rmse": 0.3744392208352771,
+          "mae": 0.3019000306490246,
+          "normalized_rmse": 2.291163055139059,
+          "r2_vs_train_mean": -4.249428145234148,
+          "measured_coordinates": 3840,
+          "samples": 320
+        },
+        "mean": {
+          "mse": 0.02670857209980453,
+          "rmse": 0.1634275744781294,
+          "mae": 0.12543226806204377,
+          "normalized_rmse": 1.0,
+          "r2_vs_train_mean": 0.0,
+          "measured_coordinates": 3840,
+          "samples": 320
+        },
+        "local": {
+          "mse": 0.004498936183058861,
+          "rmse": 0.06707410963299372,
+          "mae": 0.0473042067824584,
+          "normalized_rmse": 0.41042100665802805,
+          "r2_vs_train_mean": 0.8315545972938109,
+          "measured_coordinates": 3840,
+          "samples": 320
+        },
+        "ridge": {
+          "mse": 0.001222030326944127,
+          "rmse": 0.03495755035674163,
+          "mae": 0.024746252070887445,
+          "normalized_rmse": 0.21390239969216338,
+          "r2_vs_train_mean": 0.954245763405934,
+          "measured_coordinates": 3840,
+          "samples": 320
+        },
+        "dense": {
+          "mse": 0.0004502980113517314,
+          "rmse": 0.021220226467965213,
+          "mae": 0.015341829081050189,
+          "normalized_rmse": 0.12984483515543455,
+          "r2_vs_train_mean": 0.983140318783458,
+          "measured_coordinates": 3840,
+          "samples": 320
+        }
+      },
+      "paired_mse_reduction": {
+        "initial": {
+          "mean_mse_reduction": 0.140093613755383,
+          "interval95": [
+            0.1352999801757284,
+            0.14467375584881945
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "mean": {
+          "mean_mse_reduction": 0.026597455755458098,
+          "interval95": [
+            0.025000498599590994,
+            0.028260407018113026
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "local": {
+          "mean_mse_reduction": 0.004387819838712429,
+          "interval95": [
+            0.004069505415693503,
+            0.004709091290702945
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "ridge": {
+          "mean_mse_reduction": 0.0011109139825976934,
+          "interval95": [
+            0.0009807408359557106,
+            0.0012527692784148378
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "dense": {
+          "mean_mse_reduction": 0.0003391816670052977,
+          "interval95": [
+            0.00029853917379961474,
+            0.0003804882616133819
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        }
+      },
+      "params": {
+        "scalars": 1348,
+        "changed_scalars": 1348,
+        "nonzero_scalars": 1348,
+        "tensors": 62,
+        "changed_tensors": 62
+      },
+      "effective_weights": {
+        "scalars": 48,
+        "changed_scalars": 48,
+        "nonzero_scalars": 48,
+        "tensors": 12,
+        "changed_tensors": 12
+      },
+      "selected_validation_step": 248
+    },
+    {
+      "case": "sensor6",
+      "seed": 23,
+      "name": "sensor6",
+      "data_nodes": 6,
+      "edges": 6,
+      "state_width": 12,
+      "drive_width": 18,
+      "node_bounds": {
+        "D1": 0.8036,
+        "D2": 0.8036,
+        "D3": 0.8036,
+        "D4": 0.8036,
+        "D5": 0.8036,
+        "D6": 0.8036
+      },
+      "contraction_bound": 0.8036,
+      "strongly_connected": true,
+      "in_degree": {
+        "D1": 1,
+        "D2": 1,
+        "D3": 1,
+        "D4": 1,
+        "D5": 1,
+        "D6": 1
+      },
+      "out_degree": {
+        "D1": 1,
+        "D2": 1,
+        "D3": 1,
+        "D4": 1,
+        "D5": 1,
+        "D6": 1
+      },
+      "normalized_rmse_goal": 0.15,
+      "meets_goal": true,
+      "metrics": {
+        "crystal": {
+          "mse": 8.365327288314377e-05,
+          "rmse": 0.009146216315129648,
+          "mae": 0.006380798801395334,
+          "normalized_rmse": 0.08387350882497778,
+          "r2_vs_train_mean": 0.9929652345173864,
+          "measured_coordinates": 3840,
+          "samples": 320
+        },
+        "initial": {
+          "mse": 0.11135471345847299,
+          "rmse": 0.3336985367940246,
+          "mae": 0.26618766603520877,
+          "normalized_rmse": 3.060114281834483,
+          "r2_vs_train_mean": -8.364299417887374,
+          "measured_coordinates": 3840,
+          "samples": 320
+        },
+        "mean": {
+          "mse": 0.011891408901958743,
+          "rmse": 0.10904773680346944,
+          "mae": 0.08061663138311512,
+          "normalized_rmse": 1.0,
+          "r2_vs_train_mean": 0.0,
+          "measured_coordinates": 3840,
+          "samples": 320
+        },
+        "local": {
+          "mse": 0.0012744353094190405,
+          "rmse": 0.03569923401725926,
+          "mae": 0.025262298524952105,
+          "normalized_rmse": 0.3273725348523093,
+          "r2_vs_train_mean": 0.8928272234243735,
+          "measured_coordinates": 3840,
+          "samples": 320
+        },
+        "ridge": {
+          "mse": 0.0008161983850580402,
+          "rmse": 0.02856918593621527,
+          "mae": 0.019394287020380336,
+          "normalized_rmse": 0.2619878850645373,
+          "r2_vs_train_mean": 0.9313623480794108,
+          "measured_coordinates": 3840,
+          "samples": 320
+        },
+        "dense": {
+          "mse": 0.0003139192168888467,
+          "rmse": 0.017717765572691346,
+          "mae": 0.012483489781182773,
+          "normalized_rmse": 0.1624771507603415,
+          "r2_vs_train_mean": 0.9736011754808013,
+          "measured_coordinates": 3840,
+          "samples": 320
+        }
+      },
+      "paired_mse_reduction": {
+        "initial": {
+          "mean_mse_reduction": 0.11127106018558983,
+          "interval95": [
+            0.10851301917787558,
+            0.11409857819600164
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "mean": {
+          "mean_mse_reduction": 0.011807755629075599,
+          "interval95": [
+            0.011094668508611641,
+            0.012563840858148628
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "local": {
+          "mean_mse_reduction": 0.0011907820365358967,
+          "interval95": [
+            0.0011057384427466711,
+            0.0012745340840656463
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "ridge": {
+          "mean_mse_reduction": 0.0007325451121748965,
+          "interval95": [
+            0.000626311740876377,
+            0.0008569472705658975
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "dense": {
+          "mean_mse_reduction": 0.00023026594400570293,
+          "interval95": [
+            0.00020309610202051622,
+            0.00026088773866117325
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        }
+      },
+      "params": {
+        "scalars": 1348,
+        "changed_scalars": 1348,
+        "nonzero_scalars": 1348,
+        "tensors": 62,
+        "changed_tensors": 62
+      },
+      "effective_weights": {
+        "scalars": 48,
+        "changed_scalars": 48,
+        "nonzero_scalars": 48,
+        "tensors": 12,
+        "changed_tensors": 12
+      },
+      "selected_validation_step": 248
+    },
+    {
+      "case": "ring32",
+      "seed": 7,
+      "name": "ring32",
+      "data_nodes": 32,
+      "edges": 32,
+      "state_width": 64,
+      "drive_width": 96,
+      "node_bounds": {
+        "D1": 0.8036,
+        "D2": 0.8036,
+        "D3": 0.8036,
+        "D4": 0.8036,
+        "D5": 0.8036,
+        "D6": 0.8036,
+        "D7": 0.8036,
+        "D8": 0.8036,
+        "D9": 0.8036,
+        "D10": 0.8036,
+        "D11": 0.8036,
+        "D12": 0.8036,
+        "D13": 0.8036,
+        "D14": 0.8036,
+        "D15": 0.8036,
+        "D16": 0.8036,
+        "D17": 0.8036,
+        "D18": 0.8036,
+        "D19": 0.8036,
+        "D20": 0.8036,
+        "D21": 0.8036,
+        "D22": 0.8036,
+        "D23": 0.8036,
+        "D24": 0.8036,
+        "D25": 0.8036,
+        "D26": 0.8036,
+        "D27": 0.8036,
+        "D28": 0.8036,
+        "D29": 0.8036,
+        "D30": 0.8036,
+        "D31": 0.8036,
+        "D32": 0.8036
+      },
+      "contraction_bound": 0.8036,
+      "strongly_connected": true,
+      "in_degree": {
+        "D1": 1,
+        "D2": 1,
+        "D3": 1,
+        "D4": 1,
+        "D5": 1,
+        "D6": 1,
+        "D7": 1,
+        "D8": 1,
+        "D9": 1,
+        "D10": 1,
+        "D11": 1,
+        "D12": 1,
+        "D13": 1,
+        "D14": 1,
+        "D15": 1,
+        "D16": 1,
+        "D17": 1,
+        "D18": 1,
+        "D19": 1,
+        "D20": 1,
+        "D21": 1,
+        "D22": 1,
+        "D23": 1,
+        "D24": 1,
+        "D25": 1,
+        "D26": 1,
+        "D27": 1,
+        "D28": 1,
+        "D29": 1,
+        "D30": 1,
+        "D31": 1,
+        "D32": 1
+      },
+      "out_degree": {
+        "D1": 1,
+        "D2": 1,
+        "D3": 1,
+        "D4": 1,
+        "D5": 1,
+        "D6": 1,
+        "D7": 1,
+        "D8": 1,
+        "D9": 1,
+        "D10": 1,
+        "D11": 1,
+        "D12": 1,
+        "D13": 1,
+        "D14": 1,
+        "D15": 1,
+        "D16": 1,
+        "D17": 1,
+        "D18": 1,
+        "D19": 1,
+        "D20": 1,
+        "D21": 1,
+        "D22": 1,
+        "D23": 1,
+        "D24": 1,
+        "D25": 1,
+        "D26": 1,
+        "D27": 1,
+        "D28": 1,
+        "D29": 1,
+        "D30": 1,
+        "D31": 1,
+        "D32": 1
+      },
+      "normalized_rmse_goal": 0.15,
+      "meets_goal": true,
+      "metrics": {
+        "crystal": {
+          "mse": 0.00036803842338774116,
+          "rmse": 0.019184327545883416,
+          "mae": 0.011140836167362523,
+          "normalized_rmse": 0.047105461488884504,
+          "r2_vs_train_mean": 0.9977810754979192,
+          "measured_coordinates": 20480,
+          "samples": 320
+        },
+        "initial": {
+          "mse": 0.47883402006670545,
+          "rmse": 0.6919783378594343,
+          "mae": 0.5572055731097862,
+          "normalized_rmse": 1.6990931200074488,
+          "r2_vs_train_mean": -1.8869174304566467,
+          "measured_coordinates": 20480,
+          "samples": 320
+        },
+        "mean": {
+          "mse": 0.16586342754907418,
+          "rmse": 0.40726333931385744,
+          "mae": 0.33393955167177863,
+          "normalized_rmse": 1.0,
+          "r2_vs_train_mean": 0.0,
+          "measured_coordinates": 20480,
+          "samples": 320
+        },
+        "local": {
+          "mse": 0.014943105472983617,
+          "rmse": 0.1222419955374732,
+          "mae": 0.09331761930363883,
+          "normalized_rmse": 0.3001546757030036,
+          "r2_vs_train_mean": 0.9099071706536247,
+          "measured_coordinates": 20480,
+          "samples": 320
+        },
+        "ridge": {
+          "mse": 0.008178459904993806,
+          "rmse": 0.09043483789444091,
+          "mae": 0.06477996490341979,
+          "normalized_rmse": 0.22205494372953447,
+          "r2_vs_train_mean": 0.9506916019652732,
+          "measured_coordinates": 20480,
+          "samples": 320
+        },
+        "dense": {
+          "mse": 0.013814985162827378,
+          "rmse": 0.11753716502803434,
+          "mae": 0.08883904793420924,
+          "normalized_rmse": 0.2886023702159313,
+          "r2_vs_train_mean": 0.9167086719057466,
+          "measured_coordinates": 20480,
+          "samples": 320
+        }
+      },
+      "paired_mse_reduction": {
+        "initial": {
+          "mean_mse_reduction": 0.47846598164331766,
+          "interval95": [
+            0.47000217830531127,
+            0.48691906146335057
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "mean": {
+          "mean_mse_reduction": 0.16549538912568645,
+          "interval95": [
+            0.16238337232533023,
+            0.16857589202787496
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "local": {
+          "mean_mse_reduction": 0.014575067049595877,
+          "interval95": [
+            0.014248986070985785,
+            0.01488988137101619
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "ridge": {
+          "mean_mse_reduction": 0.007810421481606064,
+          "interval95": [
+            0.007409782452693051,
+            0.008258703243205637
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "dense": {
+          "mean_mse_reduction": 0.013446946739439636,
+          "interval95": [
+            0.012960524610622125,
+            0.013934359453105474
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        }
+      },
+      "params": {
+        "scalars": 454,
+        "changed_scalars": 454,
+        "nonzero_scalars": 454,
+        "tensors": 130,
+        "changed_tensors": 130
+      },
+      "effective_weights": {
+        "scalars": 132,
+        "changed_scalars": 132,
+        "nonzero_scalars": 132,
+        "tensors": 33,
+        "changed_tensors": 33
+      },
+      "selected_validation_step": 248
+    },
+    {
+      "case": "ring32",
+      "seed": 23,
+      "name": "ring32",
+      "data_nodes": 32,
+      "edges": 32,
+      "state_width": 64,
+      "drive_width": 96,
+      "node_bounds": {
+        "D1": 0.8036,
+        "D2": 0.8036,
+        "D3": 0.8036,
+        "D4": 0.8036,
+        "D5": 0.8036,
+        "D6": 0.8036,
+        "D7": 0.8036,
+        "D8": 0.8036,
+        "D9": 0.8036,
+        "D10": 0.8036,
+        "D11": 0.8036,
+        "D12": 0.8036,
+        "D13": 0.8036,
+        "D14": 0.8036,
+        "D15": 0.8036,
+        "D16": 0.8036,
+        "D17": 0.8036,
+        "D18": 0.8036,
+        "D19": 0.8036,
+        "D20": 0.8036,
+        "D21": 0.8036,
+        "D22": 0.8036,
+        "D23": 0.8036,
+        "D24": 0.8036,
+        "D25": 0.8036,
+        "D26": 0.8036,
+        "D27": 0.8036,
+        "D28": 0.8036,
+        "D29": 0.8036,
+        "D30": 0.8036,
+        "D31": 0.8036,
+        "D32": 0.8036
+      },
+      "contraction_bound": 0.8036,
+      "strongly_connected": true,
+      "in_degree": {
+        "D1": 1,
+        "D2": 1,
+        "D3": 1,
+        "D4": 1,
+        "D5": 1,
+        "D6": 1,
+        "D7": 1,
+        "D8": 1,
+        "D9": 1,
+        "D10": 1,
+        "D11": 1,
+        "D12": 1,
+        "D13": 1,
+        "D14": 1,
+        "D15": 1,
+        "D16": 1,
+        "D17": 1,
+        "D18": 1,
+        "D19": 1,
+        "D20": 1,
+        "D21": 1,
+        "D22": 1,
+        "D23": 1,
+        "D24": 1,
+        "D25": 1,
+        "D26": 1,
+        "D27": 1,
+        "D28": 1,
+        "D29": 1,
+        "D30": 1,
+        "D31": 1,
+        "D32": 1
+      },
+      "out_degree": {
+        "D1": 1,
+        "D2": 1,
+        "D3": 1,
+        "D4": 1,
+        "D5": 1,
+        "D6": 1,
+        "D7": 1,
+        "D8": 1,
+        "D9": 1,
+        "D10": 1,
+        "D11": 1,
+        "D12": 1,
+        "D13": 1,
+        "D14": 1,
+        "D15": 1,
+        "D16": 1,
+        "D17": 1,
+        "D18": 1,
+        "D19": 1,
+        "D20": 1,
+        "D21": 1,
+        "D22": 1,
+        "D23": 1,
+        "D24": 1,
+        "D25": 1,
+        "D26": 1,
+        "D27": 1,
+        "D28": 1,
+        "D29": 1,
+        "D30": 1,
+        "D31": 1,
+        "D32": 1
+      },
+      "normalized_rmse_goal": 0.15,
+      "meets_goal": true,
+      "metrics": {
+        "crystal": {
+          "mse": 9.676037773010009e-05,
+          "rmse": 0.009836685301975462,
+          "mae": 0.006892595425840397,
+          "normalized_rmse": 0.02542941889796326,
+          "r2_vs_train_mean": 0.9993533446545119,
+          "measured_coordinates": 20480,
+          "samples": 320
+        },
+        "initial": {
+          "mse": 0.4750420272820152,
+          "rmse": 0.6892329267250769,
+          "mae": 0.5550172973886675,
+          "normalized_rmse": 1.7817783403563152,
+          "r2_vs_train_mean": -2.174734054162905,
+          "measured_coordinates": 20480,
+          "samples": 320
+        },
+        "mean": {
+          "mse": 0.14963206970332243,
+          "rmse": 0.3868230470167496,
+          "mae": 0.31092601863365416,
+          "normalized_rmse": 1.0,
+          "r2_vs_train_mean": 0.0,
+          "measured_coordinates": 20480,
+          "samples": 320
+        },
+        "local": {
+          "mse": 0.012401469358453696,
+          "rmse": 0.11136188467538476,
+          "mae": 0.07595197685003541,
+          "normalized_rmse": 0.28788844287905824,
+          "r2_vs_train_mean": 0.9171202444566712,
+          "measured_coordinates": 20480,
+          "samples": 320
+        },
+        "ridge": {
+          "mse": 0.006236376874350447,
+          "rmse": 0.07897073429030813,
+          "mae": 0.05542770271345319,
+          "normalized_rmse": 0.20415209202074422,
+          "r2_vs_train_mean": 0.9583219233235536,
+          "measured_coordinates": 20480,
+          "samples": 320
+        },
+        "dense": {
+          "mse": 0.012084213709735513,
+          "rmse": 0.10992822071577213,
+          "mae": 0.08348144921189941,
+          "normalized_rmse": 0.28418219018633656,
+          "r2_vs_train_mean": 0.9192404827808969,
+          "measured_coordinates": 20480,
+          "samples": 320
+        }
+      },
+      "paired_mse_reduction": {
+        "initial": {
+          "mean_mse_reduction": 0.4749452669042852,
+          "interval95": [
+            0.466888703148607,
+            0.48355015942244045
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "mean": {
+          "mean_mse_reduction": 0.14953530932559234,
+          "interval95": [
+            0.14679156815329325,
+            0.15244857720674096
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "local": {
+          "mean_mse_reduction": 0.012304708980723594,
+          "interval95": [
+            0.011938417909927545,
+            0.012690044449844446
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "ridge": {
+          "mean_mse_reduction": 0.006139616496620347,
+          "interval95": [
+            0.00582046111900188,
+            0.006483754753835888
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        },
+        "dense": {
+          "mean_mse_reduction": 0.011987453332005413,
+          "interval95": [
+            0.01154248313250921,
+            0.012459185194558442
+          ],
+          "episodes": 320,
+          "resamples": 4000
+        }
+      },
+      "params": {
+        "scalars": 454,
+        "changed_scalars": 454,
+        "nonzero_scalars": 454,
+        "tensors": 130,
+        "changed_tensors": 130
+      },
+      "effective_weights": {
+        "scalars": 132,
+        "changed_scalars": 132,
+        "nonzero_scalars": 132,
+        "tensors": 33,
+        "changed_tensors": 33
+      },
+      "selected_validation_step": 248
+    }
+  ]
+}

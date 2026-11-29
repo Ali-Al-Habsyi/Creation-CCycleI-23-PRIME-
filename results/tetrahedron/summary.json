@@ -1,0 +1,164 @@
+{
+  "case": "tetrahedron",
+  "seed": 7,
+  "name": "tetrahedron",
+  "data_nodes": 9,
+  "edges": 21,
+  "state_width": 20,
+  "drive_width": 29,
+  "node_bounds": {
+    "LEM1__D1": 0.8036,
+    "LEM1__D2": 0.8036,
+    "LOOM__D1": 0.8036,
+    "LOOM__D2": 0.8036,
+    "LOOM__D3": 0.8036,
+    "LAGIM__D1": 0.8036,
+    "LAGIM__D2": 0.8036,
+    "LEM2__D1": 0.8036,
+    "LEM2__D2": 0.8036
+  },
+  "contraction_bound": 0.8036,
+  "strongly_connected": true,
+  "in_degree": {
+    "LEM1__D1": 4,
+    "LEM1__D2": 1,
+    "LOOM__D1": 4,
+    "LOOM__D2": 1,
+    "LOOM__D3": 1,
+    "LAGIM__D1": 4,
+    "LAGIM__D2": 1,
+    "LEM2__D1": 4,
+    "LEM2__D2": 1
+  },
+  "out_degree": {
+    "LEM1__D1": 4,
+    "LEM1__D2": 1,
+    "LOOM__D1": 4,
+    "LOOM__D2": 1,
+    "LOOM__D3": 1,
+    "LAGIM__D1": 4,
+    "LAGIM__D2": 1,
+    "LEM2__D1": 4,
+    "LEM2__D2": 1
+  },
+  "normalized_rmse_goal": 0.15,
+  "meets_goal": true,
+  "metrics": {
+    "crystal": {
+      "mse": 0.00012353426193795528,
+      "rmse": 0.011114596796013577,
+      "mae": 0.0068872026880399066,
+      "normalized_rmse": 0.03480898996790606,
+      "r2_vs_train_mean": 0.9987883342174142,
+      "measured_coordinates": 6400,
+      "samples": 320
+    },
+    "initial": {
+      "mse": 0.3080351844167971,
+      "rmse": 0.555009175074428,
+      "mae": 0.45733995770974617,
+      "normalized_rmse": 1.7381925014311588,
+      "r2_vs_train_mean": -2.0213131720315087,
+      "measured_coordinates": 6400,
+      "samples": 320
+    },
+    "mean": {
+      "mse": 0.1019540732381862,
+      "rmse": 0.3193024792233631,
+      "mae": 0.2437920122226933,
+      "normalized_rmse": 1.0,
+      "r2_vs_train_mean": 0.0,
+      "measured_coordinates": 6400,
+      "samples": 320
+    },
+    "local": {
+      "mse": 0.004205407923122529,
+      "rmse": 0.0648491165947735,
+      "mae": 0.044587175935048434,
+      "normalized_rmse": 0.20309618876904906,
+      "r2_vs_train_mean": 0.9587519381074868,
+      "measured_coordinates": 6400,
+      "samples": 320
+    },
+    "ridge": {
+      "mse": 0.004253995162194514,
+      "rmse": 0.06522265834964498,
+      "mae": 0.042807113743365335,
+      "normalized_rmse": 0.20426605677564905,
+      "r2_vs_train_mean": 0.9582753780493273,
+      "measured_coordinates": 6400,
+      "samples": 320
+    },
+    "dense": {
+      "mse": 0.0005227564230294074,
+      "rmse": 0.022863867193224495,
+      "mae": 0.01663253394435742,
+      "normalized_rmse": 0.07160566760657826,
+      "r2_vs_train_mean": 0.9948726283666163,
+      "measured_coordinates": 6400,
+      "samples": 320
+    }
+  },
+  "paired_mse_reduction": {
+    "initial": {
+      "mean_mse_reduction": 0.3079116501548592,
+      "interval95": [
+        0.29842726205410136,
+        0.3179770339780105
+      ],
+      "episodes": 320,
+      "resamples": 4000
+    },
+    "mean": {
+      "mean_mse_reduction": 0.10183053897624825,
+      "interval95": [
+        0.0977793495302082,
+        0.10583650081575678
+      ],
+      "episodes": 320,
+      "resamples": 4000
+    },
+    "local": {
+      "mean_mse_reduction": 0.004081873661184574,
+      "interval95": [
+        0.003845694185235547,
+        0.004324425101272807
+      ],
+      "episodes": 320,
+      "resamples": 4000
+    },
+    "ridge": {
+      "mean_mse_reduction": 0.0041304609002565575,
+      "interval95": [
+        0.0037035093789792627,
+        0.0045997499306317914
+      ],
+      "episodes": 320,
+      "resamples": 4000
+    },
+    "dense": {
+      "mean_mse_reduction": 0.0003992221610914522,
+      "interval95": [
+        0.00036305697020104017,
+        0.0004385525154796664
+      ],
+      "episodes": 320,
+      "resamples": 4000
+    }
+  },
+  "params": {
+    "scalars": 1006,
+    "changed_scalars": 1006,
+    "nonzero_scalars": 1006,
+    "tensors": 93,
+    "changed_tensors": 93
+  },
+  "effective_weights": {
+    "scalars": 200,
+    "changed_scalars": 200,
+    "nonzero_scalars": 200,
+    "tensors": 30,
+    "changed_tensors": 30
+  },
+  "selected_validation_step": 415
+}

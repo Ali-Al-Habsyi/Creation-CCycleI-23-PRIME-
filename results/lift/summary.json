@@ -1,0 +1,347 @@
+{
+  "base-4": {
+    "original_nodes": 4,
+    "lifted_nodes": 12,
+    "lifted_links": 36,
+    "train_networks": 840,
+    "test_networks": 300,
+    "query_role": "P11",
+    "calibrated_observation_noise": 0.025408606911867283,
+    "target_interlink": "e4_3",
+    "metrics": {
+      "active": {
+        "coefficient_mse": 0.0010441906447639616,
+        "prediction_mse": 0.003139655219485736,
+        "measured_interlinks": 3.0
+      },
+      "random": {
+        "coefficient_mse": 0.0014220637444908714,
+        "prediction_mse": 0.004393022749650591,
+        "measured_interlinks": 3.0
+      },
+      "nearest": {
+        "coefficient_mse": 0.0010844248658419102,
+        "prediction_mse": 0.003153380980854902,
+        "measured_interlinks": 3.0
+      },
+      "prior": {
+        "coefficient_mse": 0.05223252267976929,
+        "prediction_mse": 0.1492439775004487,
+        "measured_interlinks": 0.0
+      }
+    },
+    "paired_mse_gain_from_active": {
+      "random": {
+        "mean_mse_reduction": 0.0012533675301648545,
+        "interval95": [
+          0.00073610751936074,
+          0.0018630521133436466
+        ],
+        "episodes": 300,
+        "resamples": 4000
+      },
+      "nearest": {
+        "mean_mse_reduction": 1.3725761369165619e-05,
+        "interval95": [
+          -0.0002931872373781792,
+          0.0003187637915999957
+        ],
+        "episodes": 300,
+        "resamples": 4000
+      },
+      "prior": {
+        "mean_mse_reduction": 0.14610432228096296,
+        "interval95": [
+          0.12573269243645924,
+          0.16881353590750117
+        ],
+        "episodes": 300,
+        "resamples": 4000
+      }
+    },
+    "first_network_plans": {
+      "active": [
+        {
+          "tick": 0,
+          "link_node": "P3",
+          "remaining_risk": 0.011020347654048183
+        },
+        {
+          "tick": 1,
+          "link_node": "P2",
+          "remaining_risk": 0.0028934300255182024
+        },
+        {
+          "tick": 2,
+          "link_node": "P9",
+          "remaining_risk": 0.0026701967637957954
+        }
+      ],
+      "random": [
+        {
+          "tick": 0,
+          "link_node": "P3",
+          "remaining_risk": 0.011020347654048183
+        },
+        {
+          "tick": 1,
+          "link_node": "P2",
+          "remaining_risk": 0.0028934300255182024
+        },
+        {
+          "tick": 2,
+          "link_node": "P9",
+          "remaining_risk": 0.0026701967637957954
+        }
+      ],
+      "nearest": [
+        {
+          "tick": 0,
+          "link_node": "P0",
+          "remaining_risk": 0.019535865890175388
+        },
+        {
+          "tick": 1,
+          "link_node": "P3",
+          "remaining_risk": 0.0032316387198898927
+        },
+        {
+          "tick": 2,
+          "link_node": "P1",
+          "remaining_risk": 0.002811800006650583
+        }
+      ],
+      "prior": []
+    }
+  },
+  "base-5": {
+    "original_nodes": 5,
+    "lifted_nodes": 20,
+    "lifted_links": 80,
+    "train_networks": 840,
+    "test_networks": 300,
+    "query_role": "P19",
+    "calibrated_observation_noise": 0.025609066253223768,
+    "target_interlink": "e5_4",
+    "metrics": {
+      "active": {
+        "coefficient_mse": 0.0010051877391739695,
+        "prediction_mse": 0.0029088090101315315,
+        "measured_interlinks": 3.0
+      },
+      "random": {
+        "coefficient_mse": 0.001745713337093436,
+        "prediction_mse": 0.005345950144419818,
+        "measured_interlinks": 3.0
+      },
+      "nearest": {
+        "coefficient_mse": 0.0012777806431967678,
+        "prediction_mse": 0.003970139679821593,
+        "measured_interlinks": 3.0
+      },
+      "prior": {
+        "coefficient_mse": 0.06511912718972383,
+        "prediction_mse": 0.2121159103639095,
+        "measured_interlinks": 0.0
+      }
+    },
+    "paired_mse_gain_from_active": {
+      "random": {
+        "mean_mse_reduction": 0.0024371411342882857,
+        "interval95": [
+          0.0016570692516610212,
+          0.0032866507935689427
+        ],
+        "episodes": 300,
+        "resamples": 4000
+      },
+      "nearest": {
+        "mean_mse_reduction": 0.0010613306696900609,
+        "interval95": [
+          0.0005529947945688481,
+          0.0016331777669420162
+        ],
+        "episodes": 300,
+        "resamples": 4000
+      },
+      "prior": {
+        "mean_mse_reduction": 0.209207101353778,
+        "interval95": [
+          0.1791189713065615,
+          0.24324616669579768
+        ],
+        "episodes": 300,
+        "resamples": 4000
+      }
+    },
+    "first_network_plans": {
+      "active": [
+        {
+          "tick": 0,
+          "link_node": "P4",
+          "remaining_risk": 0.009083833129766947
+        },
+        {
+          "tick": 1,
+          "link_node": "P3",
+          "remaining_risk": 0.003250185159839582
+        },
+        {
+          "tick": 2,
+          "link_node": "P17",
+          "remaining_risk": 0.0027467773297917626
+        }
+      ],
+      "random": [
+        {
+          "tick": 0,
+          "link_node": "P6",
+          "remaining_risk": 0.02183987122199114
+        },
+        {
+          "tick": 1,
+          "link_node": "P12",
+          "remaining_risk": 0.0045741862975959965
+        },
+        {
+          "tick": 2,
+          "link_node": "P1",
+          "remaining_risk": 0.003079735111433966
+        }
+      ],
+      "nearest": [
+        {
+          "tick": 0,
+          "link_node": "P0",
+          "remaining_risk": 0.03741856764804283
+        },
+        {
+          "tick": 1,
+          "link_node": "P4",
+          "remaining_risk": 0.004554424903618371
+        },
+        {
+          "tick": 2,
+          "link_node": "P1",
+          "remaining_risk": 0.00324604814651509
+        }
+      ],
+      "prior": []
+    }
+  },
+  "base-6": {
+    "original_nodes": 6,
+    "lifted_nodes": 30,
+    "lifted_links": 150,
+    "train_networks": 840,
+    "test_networks": 300,
+    "query_role": "P29",
+    "calibrated_observation_noise": 0.025578386604858193,
+    "target_interlink": "e6_5",
+    "metrics": {
+      "active": {
+        "coefficient_mse": 0.0011851281831222465,
+        "prediction_mse": 0.0034775202105219124,
+        "measured_interlinks": 3.0
+      },
+      "random": {
+        "coefficient_mse": 0.0015682588527062508,
+        "prediction_mse": 0.00461632168623026,
+        "measured_interlinks": 3.0
+      },
+      "nearest": {
+        "coefficient_mse": 0.0018503682199349492,
+        "prediction_mse": 0.005307891052859239,
+        "measured_interlinks": 3.0
+      },
+      "prior": {
+        "coefficient_mse": 0.06707509963233432,
+        "prediction_mse": 0.201723954953128,
+        "measured_interlinks": 0.0
+      }
+    },
+    "paired_mse_gain_from_active": {
+      "random": {
+        "mean_mse_reduction": 0.0011388014757083471,
+        "interval95": [
+          0.0005596870849601732,
+          0.001754520209005713
+        ],
+        "episodes": 300,
+        "resamples": 4000
+      },
+      "nearest": {
+        "mean_mse_reduction": 0.001830370842337326,
+        "interval95": [
+          0.0011938189175731426,
+          0.0024652570829132537
+        ],
+        "episodes": 300,
+        "resamples": 4000
+      },
+      "prior": {
+        "mean_mse_reduction": 0.19824643474260611,
+        "interval95": [
+          0.1757990722456119,
+          0.22145668041930355
+        ],
+        "episodes": 300,
+        "resamples": 4000
+      }
+    },
+    "first_network_plans": {
+      "active": [
+        {
+          "tick": 0,
+          "link_node": "P8",
+          "remaining_risk": 0.011280279561099858
+        },
+        {
+          "tick": 1,
+          "link_node": "P21",
+          "remaining_risk": 0.004403963354258519
+        },
+        {
+          "tick": 2,
+          "link_node": "P5",
+          "remaining_risk": 0.0028755962480458614
+        }
+      ],
+      "random": [
+        {
+          "tick": 0,
+          "link_node": "P5",
+          "remaining_risk": 0.016316214935328317
+        },
+        {
+          "tick": 1,
+          "link_node": "P0",
+          "remaining_risk": 0.00672360735972316
+        },
+        {
+          "tick": 2,
+          "link_node": "P8",
+          "remaining_risk": 0.0036122861687659263
+        }
+      ],
+      "nearest": [
+        {
+          "tick": 0,
+          "link_node": "P0",
+          "remaining_risk": 0.04559277884923241
+        },
+        {
+          "tick": 1,
+          "link_node": "P5",
+          "remaining_risk": 0.00672360735972315
+        },
+        {
+          "tick": 2,
+          "link_node": "P1",
+          "remaining_risk": 0.004069944795979296
+        }
+      ],
+      "prior": []
+    }
+  }
+}

@@ -1,0 +1,926 @@
+{
+  "bidirectional12-23": {
+    "case": "bidirectional12",
+    "seed": 23,
+    "training_scale": 0.9,
+    "shifted_scale": 1.6,
+    "calibration_rows": 240,
+    "alpha": 0.1,
+    "joint_cutoff": 0.2917649745941162,
+    "results": {
+      "matched": {
+        "point_error": {
+          "mse": 0.00027148238325310354,
+          "rmse": 0.01647672246695633,
+          "mae": 0.009820749234082389,
+          "normalized_rmse": 0.04604489086757006,
+          "r2_vs_train_mean": 0.9978798680249935,
+          "measured_coordinates": 7680,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.890625,
+        "coverage_95_wilson": [
+          0.8516840755960396,
+          0.9202986128169995
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.1994849294424057,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.9781249761581421,
+          "D2": 1.0,
+          "D3": 0.9375,
+          "D4": 1.0,
+          "D5": 1.0,
+          "D6": 1.0,
+          "D7": 1.0,
+          "D8": 1.0,
+          "D9": 1.0,
+          "D10": 1.0,
+          "D11": 0.9593750238418579,
+          "D12": 1.0
+        }
+      },
+      "expanded_drive_scale": {
+        "point_error": {
+          "mse": 0.0005581275791701766,
+          "rmse": 0.023624723896168112,
+          "mae": 0.012929106848847976,
+          "normalized_rmse": 0.04521288776607629,
+          "r2_vs_train_mean": 0.9979557947798522,
+          "measured_coordinates": 7680,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.6625,
+        "coverage_95_wilson": [
+          0.6090358081009469,
+          0.7121089902788774
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.1994849294424057,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.8812500238418579,
+          "D2": 1.0,
+          "D3": 0.8031250238418579,
+          "D4": 1.0,
+          "D5": 0.9937499761581421,
+          "D6": 1.0,
+          "D7": 1.0,
+          "D8": 1.0,
+          "D9": 1.0,
+          "D10": 1.0,
+          "D11": 0.875,
+          "D12": 1.0
+        }
+      }
+    }
+  },
+  "bidirectional12-7": {
+    "case": "bidirectional12",
+    "seed": 7,
+    "training_scale": 0.9,
+    "shifted_scale": 1.6,
+    "calibration_rows": 240,
+    "alpha": 0.1,
+    "joint_cutoff": 0.11451710015535355,
+    "results": {
+      "matched": {
+        "point_error": {
+          "mse": 5.769856516519937e-05,
+          "rmse": 0.007595957159252504,
+          "mae": 0.00504197636413816,
+          "normalized_rmse": 0.018954566374521354,
+          "r2_vs_train_mean": 0.9996407244135539,
+          "measured_coordinates": 7680,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.940625,
+        "coverage_95_wilson": [
+          0.9091338878775519,
+          0.9616625846523565
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.08922646194696426,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.949999988079071,
+          "D2": 1.0,
+          "D3": 1.0,
+          "D4": 0.9906250238418579,
+          "D5": 1.0,
+          "D6": 1.0,
+          "D7": 1.0,
+          "D8": 1.0,
+          "D9": 1.0,
+          "D10": 1.0,
+          "D11": 1.0,
+          "D12": 1.0
+        }
+      },
+      "expanded_drive_scale": {
+        "point_error": {
+          "mse": 0.0001258955017881677,
+          "rmse": 0.011220316474510321,
+          "mae": 0.0069220126204830494,
+          "normalized_rmse": 0.01959655036536022,
+          "r2_vs_train_mean": 0.9996159752137779,
+          "measured_coordinates": 7680,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.696875,
+        "coverage_95_wilson": [
+          0.644427571769134,
+          0.7446517031910379
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.08922646194696426,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.846875011920929,
+          "D2": 0.987500011920929,
+          "D3": 0.9593750238418579,
+          "D4": 0.9125000238418579,
+          "D5": 1.0,
+          "D6": 0.984375,
+          "D7": 1.0,
+          "D8": 1.0,
+          "D9": 1.0,
+          "D10": 0.9624999761581421,
+          "D11": 1.0,
+          "D12": 1.0
+        }
+      }
+    }
+  },
+  "complete5-23": {
+    "case": "complete5",
+    "seed": 23,
+    "training_scale": 0.9,
+    "shifted_scale": 1.6,
+    "calibration_rows": 240,
+    "alpha": 0.1,
+    "joint_cutoff": 0.13788992166519165,
+    "results": {
+      "matched": {
+        "point_error": {
+          "mse": 0.00011090375149418279,
+          "rmse": 0.010531085010300829,
+          "mae": 0.007494380221251049,
+          "normalized_rmse": 0.02500505578773032,
+          "r2_vs_train_mean": 0.9993747471850525,
+          "measured_coordinates": 3200,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.828125,
+        "coverage_95_wilson": [
+          0.7829587893863698,
+          0.8655066688805831
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.11265125125646591,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.828125,
+          "D2": 1.0,
+          "D3": 1.0,
+          "D4": 1.0,
+          "D5": 1.0
+        }
+      },
+      "expanded_drive_scale": {
+        "point_error": {
+          "mse": 0.0002217935442860758,
+          "rmse": 0.014892734614102131,
+          "mae": 0.009762360807853839,
+          "normalized_rmse": 0.024805519281348234,
+          "r2_vs_train_mean": 0.9993846862131827,
+          "measured_coordinates": 3200,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.6625,
+        "coverage_95_wilson": [
+          0.6090358081009469,
+          0.7121089902788774
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.11265125125646591,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.6937500238418579,
+          "D2": 0.987500011920929,
+          "D3": 1.0,
+          "D4": 0.9624999761581421,
+          "D5": 1.0
+        }
+      }
+    }
+  },
+  "complete5-7": {
+    "case": "complete5",
+    "seed": 7,
+    "training_scale": 0.9,
+    "shifted_scale": 1.6,
+    "calibration_rows": 240,
+    "alpha": 0.1,
+    "joint_cutoff": 0.13801607489585876,
+    "results": {
+      "matched": {
+        "point_error": {
+          "mse": 0.00022537177187764636,
+          "rmse": 0.015012387281097113,
+          "mae": 0.009319081432186066,
+          "normalized_rmse": 0.03327472465307144,
+          "r2_vs_train_mean": 0.9988927926992622,
+          "measured_coordinates": 3200,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.915625,
+        "coverage_95_wilson": [
+          0.8800234967697741,
+          0.9413660837016998
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.11940459161996841,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.9781249761581421,
+          "D2": 0.996874988079071,
+          "D3": 1.0,
+          "D4": 0.9375,
+          "D5": 1.0
+        }
+      },
+      "expanded_drive_scale": {
+        "point_error": {
+          "mse": 0.0004112090656780158,
+          "rmse": 0.020278290501864693,
+          "mae": 0.011532201159570831,
+          "normalized_rmse": 0.03250347820205066,
+          "r2_vs_train_mean": 0.9989435239047688,
+          "measured_coordinates": 3200,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.728125,
+        "coverage_95_wilson": [
+          0.6768850017571303,
+          0.7739528882760848
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.11940459161996841,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.9281250238418579,
+          "D2": 0.9281250238418579,
+          "D3": 1.0,
+          "D4": 0.8374999761581421,
+          "D5": 0.9906250238418579
+        }
+      }
+    }
+  },
+  "mixed8-23": {
+    "case": "mixed8",
+    "seed": 23,
+    "training_scale": 0.9,
+    "shifted_scale": 1.6,
+    "calibration_rows": 240,
+    "alpha": 0.1,
+    "joint_cutoff": 0.2543923556804657,
+    "results": {
+      "matched": {
+        "point_error": {
+          "mse": 0.0003824854892463621,
+          "rmse": 0.019557236237422764,
+          "mae": 0.01361117480030316,
+          "normalized_rmse": 0.05067600771246628,
+          "r2_vs_train_mean": 0.997431942242326,
+          "measured_coordinates": 5120,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.8875,
+        "coverage_95_wilson": [
+          0.8481832315884408,
+          0.9176235953172942
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.18761293590068817,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.940625011920929,
+          "D2": 1.0,
+          "D3": 0.996874988079071,
+          "D4": 1.0,
+          "D5": 0.965624988079071,
+          "D6": 0.981249988079071,
+          "D7": 1.0,
+          "D8": 1.0
+        }
+      },
+      "expanded_drive_scale": {
+        "point_error": {
+          "mse": 0.00121749094801457,
+          "rmse": 0.034892562932730666,
+          "mae": 0.022045190840913165,
+          "normalized_rmse": 0.06260617013487058,
+          "r2_vs_train_mean": 0.9960804674610436,
+          "measured_coordinates": 5120,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.475,
+        "coverage_95_wilson": [
+          0.4209070898916483,
+          0.5296860180499171
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.18761293590068817,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.734375,
+          "D2": 0.984375,
+          "D3": 0.953125,
+          "D4": 0.965624988079071,
+          "D5": 0.846875011920929,
+          "D6": 0.831250011920929,
+          "D7": 0.9906250238418579,
+          "D8": 1.0
+        }
+      }
+    }
+  },
+  "mixed8-7": {
+    "case": "mixed8",
+    "seed": 7,
+    "training_scale": 0.9,
+    "shifted_scale": 1.6,
+    "calibration_rows": 240,
+    "alpha": 0.1,
+    "joint_cutoff": 0.23326435685157776,
+    "results": {
+      "matched": {
+        "point_error": {
+          "mse": 0.0004383739646789864,
+          "rmse": 0.020937381992001444,
+          "mae": 0.012940663387757923,
+          "normalized_rmse": 0.050822570284268176,
+          "r2_vs_train_mean": 0.9974170663497006,
+          "measured_coordinates": 5120,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.871875,
+        "coverage_95_wilson": [
+          0.8307953978905382,
+          0.904132121478675
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.18682169914245605,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 1.0,
+          "D2": 1.0,
+          "D3": 0.996874988079071,
+          "D4": 1.0,
+          "D5": 0.909375011920929,
+          "D6": 0.9468749761581421,
+          "D7": 1.0,
+          "D8": 1.0
+        }
+      },
+      "expanded_drive_scale": {
+        "point_error": {
+          "mse": 0.0013562166738033763,
+          "rmse": 0.0368268471879331,
+          "mae": 0.021135554887951002,
+          "normalized_rmse": 0.06292747308667661,
+          "r2_vs_train_mean": 0.9960401331309255,
+          "measured_coordinates": 5120,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.5125,
+        "coverage_95_wilson": [
+          0.4579117723205233,
+          0.566791673708694
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.18682169914245605,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.996874988079071,
+          "D2": 0.981249988079071,
+          "D3": 0.921875,
+          "D4": 1.0,
+          "D5": 0.699999988079071,
+          "D6": 0.796875,
+          "D7": 0.96875,
+          "D8": 1.0
+        }
+      }
+    }
+  },
+  "ring3-23": {
+    "case": "ring3",
+    "seed": 23,
+    "training_scale": 0.9,
+    "shifted_scale": 1.6,
+    "calibration_rows": 240,
+    "alpha": 0.1,
+    "joint_cutoff": 0.030938105657696724,
+    "results": {
+      "matched": {
+        "point_error": {
+          "mse": 2.5467016696684757e-05,
+          "rmse": 0.005046485578765162,
+          "mae": 0.0033789394557970807,
+          "normalized_rmse": 0.012087875369062032,
+          "r2_vs_train_mean": 0.999853883269062,
+          "measured_coordinates": 1920,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.86875,
+        "coverage_95_wilson": [
+          0.8273393941854477,
+          0.9014122636764614
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.025466864928603172,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.981249988079071,
+          "D2": 0.909375011920929,
+          "D3": 0.971875011920929
+        }
+      },
+      "expanded_drive_scale": {
+        "point_error": {
+          "mse": 5.035210898269504e-05,
+          "rmse": 0.007095921996660832,
+          "mae": 0.004492923170376647,
+          "normalized_rmse": 0.012028737984236666,
+          "r2_vs_train_mean": 0.9998553094625066,
+          "measured_coordinates": 1920,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.625,
+        "coverage_95_wilson": [
+          0.5707688455023089,
+          0.6762656147898637
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.025466864928603172,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.893750011920929,
+          "D2": 0.8218749761581421,
+          "D3": 0.890625
+        }
+      }
+    }
+  },
+  "ring3-7": {
+    "case": "ring3",
+    "seed": 7,
+    "training_scale": 0.9,
+    "shifted_scale": 1.6,
+    "calibration_rows": 240,
+    "alpha": 0.1,
+    "joint_cutoff": 0.18391236662864685,
+    "results": {
+      "matched": {
+        "point_error": {
+          "mse": 0.00030514874391996056,
+          "rmse": 0.017468507203535183,
+          "mae": 0.011673713223020361,
+          "normalized_rmse": 0.04153679515109625,
+          "r2_vs_train_mean": 0.9982746946485759,
+          "measured_coordinates": 1920,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.875,
+        "coverage_95_wilson": [
+          0.8342582877301691,
+          0.9068450931463486
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.14889399707317352,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.8999999761581421,
+          "D2": 1.0,
+          "D3": 0.971875011920929
+        }
+      },
+      "expanded_drive_scale": {
+        "point_error": {
+          "mse": 0.0007327744244630021,
+          "rmse": 0.027069806509522783,
+          "mae": 0.015804412638438712,
+          "normalized_rmse": 0.04570292971078444,
+          "r2_vs_train_mean": 0.9979112422158511,
+          "measured_coordinates": 1920,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.64375,
+        "coverage_95_wilson": [
+          0.5898593092726426,
+          0.6942303200633558
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.14889399707317352,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.7281249761581421,
+          "D2": 1.0,
+          "D3": 0.8843749761581421
+        }
+      }
+    }
+  },
+  "ring32-23": {
+    "case": "ring32",
+    "seed": 23,
+    "training_scale": 0.9,
+    "shifted_scale": 1.6,
+    "calibration_rows": 240,
+    "alpha": 0.1,
+    "joint_cutoff": 0.18357893824577332,
+    "results": {
+      "matched": {
+        "point_error": {
+          "mse": 9.676037604766022e-05,
+          "rmse": 0.009836685216456822,
+          "mae": 0.00689259546149259,
+          "normalized_rmse": 0.02542941867688378,
+          "r2_vs_train_mean": 0.9993533446657558,
+          "measured_coordinates": 20480,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.9,
+        "coverage_95_wilson": [
+          0.8622383524817492,
+          0.9282719204532031
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.13748155534267426,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 1.0,
+          "D2": 1.0,
+          "D3": 1.0,
+          "D4": 1.0,
+          "D5": 1.0,
+          "D6": 1.0,
+          "D7": 1.0,
+          "D8": 1.0,
+          "D9": 1.0,
+          "D10": 1.0,
+          "D11": 1.0,
+          "D12": 0.996874988079071,
+          "D13": 0.940625011920929,
+          "D14": 0.9750000238418579,
+          "D15": 1.0,
+          "D16": 1.0,
+          "D17": 1.0,
+          "D18": 1.0,
+          "D19": 1.0,
+          "D20": 1.0,
+          "D21": 0.971875011920929,
+          "D22": 1.0,
+          "D23": 1.0,
+          "D24": 0.996874988079071,
+          "D25": 1.0,
+          "D26": 1.0,
+          "D27": 1.0,
+          "D28": 1.0,
+          "D29": 1.0,
+          "D30": 1.0,
+          "D31": 1.0,
+          "D32": 1.0
+        }
+      },
+      "expanded_drive_scale": {
+        "point_error": {
+          "mse": 0.0001891085898353428,
+          "rmse": 0.013751675891881062,
+          "mae": 0.008803053474103706,
+          "normalized_rmse": 0.02471759021810239,
+          "r2_vs_train_mean": 0.99938904073381,
+          "measured_coordinates": 20480,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.51875,
+        "coverage_95_wilson": [
+          0.46410866422521657,
+          0.5729465048186093
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.13748155534267426,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 1.0,
+          "D2": 1.0,
+          "D3": 1.0,
+          "D4": 1.0,
+          "D5": 1.0,
+          "D6": 1.0,
+          "D7": 1.0,
+          "D8": 1.0,
+          "D9": 1.0,
+          "D10": 1.0,
+          "D11": 1.0,
+          "D12": 0.9624999761581421,
+          "D13": 0.753125011920929,
+          "D14": 0.878125011920929,
+          "D15": 1.0,
+          "D16": 0.996874988079071,
+          "D17": 1.0,
+          "D18": 1.0,
+          "D19": 1.0,
+          "D20": 1.0,
+          "D21": 0.846875011920929,
+          "D22": 1.0,
+          "D23": 1.0,
+          "D24": 0.949999988079071,
+          "D25": 1.0,
+          "D26": 1.0,
+          "D27": 1.0,
+          "D28": 1.0,
+          "D29": 0.956250011920929,
+          "D30": 1.0,
+          "D31": 1.0,
+          "D32": 1.0
+        }
+      }
+    }
+  },
+  "ring32-7": {
+    "case": "ring32",
+    "seed": 7,
+    "training_scale": 0.9,
+    "shifted_scale": 1.6,
+    "calibration_rows": 240,
+    "alpha": 0.1,
+    "joint_cutoff": 0.4488637447357178,
+    "results": {
+      "matched": {
+        "point_error": {
+          "mse": 0.00036803842338774116,
+          "rmse": 0.019184327545883416,
+          "mae": 0.011140836167362523,
+          "normalized_rmse": 0.047105461488884504,
+          "r2_vs_train_mean": 0.9977810754979192,
+          "measured_coordinates": 20480,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.903125,
+        "coverage_95_wilson": [
+          0.8657748321223941,
+          0.9309113023198623
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.35986384749412537,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 1.0,
+          "D2": 1.0,
+          "D3": 1.0,
+          "D4": 1.0,
+          "D5": 1.0,
+          "D6": 1.0,
+          "D7": 1.0,
+          "D8": 1.0,
+          "D9": 1.0,
+          "D10": 1.0,
+          "D11": 1.0,
+          "D12": 1.0,
+          "D13": 1.0,
+          "D14": 1.0,
+          "D15": 1.0,
+          "D16": 1.0,
+          "D17": 1.0,
+          "D18": 1.0,
+          "D19": 0.9906250238418579,
+          "D20": 1.0,
+          "D21": 1.0,
+          "D22": 1.0,
+          "D23": 1.0,
+          "D24": 1.0,
+          "D25": 1.0,
+          "D26": 1.0,
+          "D27": 0.971875011920929,
+          "D28": 0.9375,
+          "D29": 1.0,
+          "D30": 1.0,
+          "D31": 1.0,
+          "D32": 1.0
+        }
+      },
+      "expanded_drive_scale": {
+        "point_error": {
+          "mse": 0.0006001489496204589,
+          "rmse": 0.024497937660555406,
+          "mae": 0.01343467716582154,
+          "normalized_rmse": 0.041973173905653235,
+          "r2_vs_train_mean": 0.9982382526722858,
+          "measured_coordinates": 20480,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.725,
+        "coverage_95_wilson": [
+          0.6736263799674704,
+          0.7710356485584402
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.35986384749412537,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 1.0,
+          "D2": 1.0,
+          "D3": 1.0,
+          "D4": 1.0,
+          "D5": 1.0,
+          "D6": 1.0,
+          "D7": 1.0,
+          "D8": 1.0,
+          "D9": 1.0,
+          "D10": 1.0,
+          "D11": 0.9937499761581421,
+          "D12": 1.0,
+          "D13": 1.0,
+          "D14": 1.0,
+          "D15": 1.0,
+          "D16": 1.0,
+          "D17": 1.0,
+          "D18": 1.0,
+          "D19": 0.9375,
+          "D20": 1.0,
+          "D21": 1.0,
+          "D22": 1.0,
+          "D23": 1.0,
+          "D24": 1.0,
+          "D25": 1.0,
+          "D26": 1.0,
+          "D27": 0.9375,
+          "D28": 0.84375,
+          "D29": 1.0,
+          "D30": 1.0,
+          "D31": 0.984375,
+          "D32": 1.0
+        }
+      }
+    }
+  },
+  "sensor6-23": {
+    "case": "sensor6",
+    "seed": 23,
+    "training_scale": 0.9,
+    "shifted_scale": 1.6,
+    "calibration_rows": 240,
+    "alpha": 0.1,
+    "joint_cutoff": 0.3120136857032776,
+    "results": {
+      "matched": {
+        "point_error": {
+          "mse": 8.365327288314377e-05,
+          "rmse": 0.009146216315129648,
+          "mae": 0.006380798801395334,
+          "normalized_rmse": 0.08387350882497778,
+          "r2_vs_train_mean": 0.9929652345173864,
+          "measured_coordinates": 3840,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.94375,
+        "coverage_95_wilson": [
+          0.9128459298904129,
+          0.9641264041467997
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.06186004355549812,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.9906250238418579,
+          "D2": 0.9906250238418579,
+          "D3": 1.0,
+          "D4": 0.96875,
+          "D5": 0.9750000238418579,
+          "D6": 0.9937499761581421
+        }
+      },
+      "expanded_drive_scale": {
+        "point_error": {
+          "mse": 0.0007209210406315436,
+          "rmse": 0.0268499728236649,
+          "mae": 0.016288582747317076,
+          "normalized_rmse": 0.1684342708388156,
+          "r2_vs_train_mean": 0.9716298964069965,
+          "measured_coordinates": 3840,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.228125,
+        "coverage_95_wilson": [
+          0.1855336848480616,
+          0.2771663640164631
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.06186004355549812,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.6812499761581421,
+          "D2": 0.7093750238418579,
+          "D3": 0.921875,
+          "D4": 0.640625,
+          "D5": 0.7124999761581421,
+          "D6": 0.7562500238418579
+        }
+      }
+    }
+  },
+  "sensor6-7": {
+    "case": "sensor6",
+    "seed": 7,
+    "training_scale": 0.9,
+    "shifted_scale": 1.6,
+    "calibration_rows": 240,
+    "alpha": 0.1,
+    "joint_cutoff": 0.3048064708709717,
+    "results": {
+      "matched": {
+        "point_error": {
+          "mse": 0.00011111634434643374,
+          "rmse": 0.010541173765119032,
+          "mae": 0.006727560535485584,
+          "normalized_rmse": 0.0645005825900555,
+          "r2_vs_train_mean": 0.9958396748455435,
+          "measured_coordinates": 3840,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.9,
+        "coverage_95_wilson": [
+          0.8622383524817492,
+          0.9282719204532031
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.08784375339746475,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.9593750238418579,
+          "D2": 0.934374988079071,
+          "D3": 1.0,
+          "D4": 0.9750000238418579,
+          "D5": 1.0,
+          "D6": 1.0
+        }
+      },
+      "expanded_drive_scale": {
+        "point_error": {
+          "mse": 0.0006376326862632939,
+          "rmse": 0.025251389788748142,
+          "mae": 0.015495851282139483,
+          "normalized_rmse": 0.11131725763053614,
+          "r2_vs_train_mean": 0.9876084681536168,
+          "measured_coordinates": 3840,
+          "samples": 320
+        },
+        "simultaneous_coverage": 0.409375,
+        "coverage_95_wilson": [
+          0.35688441529495185,
+          0.46401560099322303
+        ],
+        "test_scenarios": 320,
+        "nominal_coverage": 0.9,
+        "mean_full_width": 0.08784375339746475,
+        "unbounded": false,
+        "per_domain_marginal_coverage": {
+          "D1": 0.690625011920929,
+          "D2": 0.6187499761581421,
+          "D3": 0.9937499761581421,
+          "D4": 0.8687499761581421,
+          "D5": 0.987500011920929,
+          "D6": 0.8531249761581421
+        }
+      }
+    }
+  }
+}

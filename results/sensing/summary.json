@@ -1,0 +1,737 @@
+{
+  "bidirectional-5": {
+    "train_scenarios": 1500,
+    "test_scenarios": 240,
+    "scored_nodes": [
+      "D4",
+      "D5"
+    ],
+    "steps": 5,
+    "noise": 0.1,
+    "move_cost": 0.0002,
+    "test": {
+      "lookahead": {
+        "mse": 0.06556185823909508,
+        "motion": 4.0,
+        "cost": 0.0663618582390951,
+        "paired_vs_lookahead": {
+          "mean_mse_reduction": 0.0,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "episodes": 240,
+          "resamples": 4000
+        }
+      },
+      "greedy": {
+        "mse": 0.0658705795992427,
+        "motion": 5.0,
+        "cost": 0.06687057959924268,
+        "paired_vs_lookahead": {
+          "mean_mse_reduction": 0.0005087213601475919,
+          "interval95": [
+            -0.005062174528314672,
+            0.0066012219742123315
+          ],
+          "episodes": 240,
+          "resamples": 4000
+        }
+      },
+      "stay": {
+        "mse": 0.2589081998696782,
+        "motion": 0.0,
+        "cost": 0.2589081998696782,
+        "paired_vs_lookahead": {
+          "mean_mse_reduction": 0.19254634163058312,
+          "interval95": [
+            0.172009743969152,
+            0.21402125077016446
+          ],
+          "episodes": 240,
+          "resamples": 4000
+        }
+      },
+      "random": {
+        "mse": 0.1122537409671501,
+        "motion": 2.691666666666667,
+        "cost": 0.11279207430048345,
+        "paired_vs_lookahead": {
+          "mean_mse_reduction": 0.04643021606138835,
+          "interval95": [
+            0.03495488635976246,
+            0.058185513725870976
+          ],
+          "episodes": 240,
+          "resamples": 4000
+        }
+      },
+      "prior": {
+        "mse": 0.31097260158577644,
+        "motion": 0.0,
+        "cost": 0.31097260158577644,
+        "paired_vs_lookahead": {
+          "mean_mse_reduction": 0.2446107433466814,
+          "interval95": [
+            0.22115090752602845,
+            0.26884540815439345
+          ],
+          "episodes": 240,
+          "resamples": 4000
+        }
+      }
+    },
+    "first_scenario_traces": {
+      "lookahead": [
+        {
+          "step": 1,
+          "observed": "D2",
+          "belief_risk": 0.19135456290017,
+          "test_mse": 0.14621252539082732
+        },
+        {
+          "step": 2,
+          "observed": "D2",
+          "belief_risk": 0.1859693754506288,
+          "test_mse": 0.1444500111109393
+        },
+        {
+          "step": 3,
+          "observed": "D3",
+          "belief_risk": 0.08672054701433013,
+          "test_mse": 0.019687224115003798
+        },
+        {
+          "step": 4,
+          "observed": "D2",
+          "belief_risk": 0.08473213586064338,
+          "test_mse": 0.030719241518074262
+        },
+        {
+          "step": 5,
+          "observed": "D1",
+          "belief_risk": 0.07874860859007989,
+          "test_mse": 0.00976036540771356
+        }
+      ],
+      "greedy": [
+        {
+          "step": 1,
+          "observed": "D2",
+          "belief_risk": 0.19135456290017,
+          "test_mse": 0.14621252539082732
+        },
+        {
+          "step": 2,
+          "observed": "D3",
+          "belief_risk": 0.09110225456080476,
+          "test_mse": 0.03309436171724704
+        },
+        {
+          "step": 3,
+          "observed": "D2",
+          "belief_risk": 0.08672054701433013,
+          "test_mse": 0.028917977639268188
+        },
+        {
+          "step": 4,
+          "observed": "D1",
+          "belief_risk": 0.08040651540854381,
+          "test_mse": 0.01175585854881805
+        },
+        {
+          "step": 5,
+          "observed": "D2",
+          "belief_risk": 0.0787486085900799,
+          "test_mse": 0.02232088280569815
+        }
+      ],
+      "stay": [
+        {
+          "step": 1,
+          "observed": "D1",
+          "belief_risk": 0.26041080087971896,
+          "test_mse": 0.2486719834349111
+        },
+        {
+          "step": 2,
+          "observed": "D1",
+          "belief_risk": 0.2578005258583128,
+          "test_mse": 0.24517211169305325
+        },
+        {
+          "step": 3,
+          "observed": "D1",
+          "belief_risk": 0.25683618314706647,
+          "test_mse": 0.24273526804232426
+        },
+        {
+          "step": 4,
+          "observed": "D1",
+          "belief_risk": 0.2563340712585161,
+          "test_mse": 0.24246089132889959
+        },
+        {
+          "step": 5,
+          "observed": "D1",
+          "belief_risk": 0.2560260924913357,
+          "test_mse": 0.24389073200067418
+        }
+      ],
+      "random": [
+        {
+          "step": 1,
+          "observed": "D2",
+          "belief_risk": 0.19135456290017,
+          "test_mse": 0.14621252539082732
+        },
+        {
+          "step": 2,
+          "observed": "D2",
+          "belief_risk": 0.1859693754506288,
+          "test_mse": 0.1444500111109393
+        },
+        {
+          "step": 3,
+          "observed": "D1",
+          "belief_risk": 0.16151462335998468,
+          "test_mse": 0.23359103344685733
+        },
+        {
+          "step": 4,
+          "observed": "D1",
+          "belief_risk": 0.1601074004111911,
+          "test_mse": 0.23919098987759466
+        },
+        {
+          "step": 5,
+          "observed": "D2",
+          "belief_risk": 0.15745591943176968,
+          "test_mse": 0.22497488326709825
+        }
+      ],
+      "prior": [
+        {
+          "step": 1,
+          "observed": null,
+          "belief_risk": 0.3023688828593477,
+          "test_mse": 0.4571922348437083
+        },
+        {
+          "step": 2,
+          "observed": null,
+          "belief_risk": 0.3023688828593477,
+          "test_mse": 0.4571922348437083
+        },
+        {
+          "step": 3,
+          "observed": null,
+          "belief_risk": 0.3023688828593477,
+          "test_mse": 0.4571922348437083
+        },
+        {
+          "step": 4,
+          "observed": null,
+          "belief_risk": 0.3023688828593477,
+          "test_mse": 0.4571922348437083
+        },
+        {
+          "step": 5,
+          "observed": null,
+          "belief_risk": 0.3023688828593477,
+          "test_mse": 0.4571922348437083
+        }
+      ]
+    }
+  },
+  "clustered-9": {
+    "train_scenarios": 1500,
+    "test_scenarios": 240,
+    "scored_nodes": [
+      "D8",
+      "D9"
+    ],
+    "steps": 5,
+    "noise": 0.1,
+    "move_cost": 0.0002,
+    "test": {
+      "lookahead": {
+        "mse": 0.03903254419069701,
+        "motion": 3.0,
+        "cost": 0.03963254419069702,
+        "paired_vs_lookahead": {
+          "mean_mse_reduction": 0.0,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "episodes": 240,
+          "resamples": 4000
+        }
+      },
+      "greedy": {
+        "mse": 0.02841185342825033,
+        "motion": 4.0,
+        "cost": 0.02921185342825033,
+        "paired_vs_lookahead": {
+          "mean_mse_reduction": -0.01042069076244668,
+          "interval95": [
+            -0.014935144874622176,
+            -0.0060453347376657396
+          ],
+          "episodes": 240,
+          "resamples": 4000
+        }
+      },
+      "stay": {
+        "mse": 0.13284407408073667,
+        "motion": 0.0,
+        "cost": 0.13284407408073667,
+        "paired_vs_lookahead": {
+          "mean_mse_reduction": 0.09321152989003968,
+          "interval95": [
+            0.07718955393825466,
+            0.10853931260832349
+          ],
+          "episodes": 240,
+          "resamples": 4000
+        }
+      },
+      "random": {
+        "mse": 0.07145837349399976,
+        "motion": 3.4,
+        "cost": 0.07213837349399976,
+        "paired_vs_lookahead": {
+          "mean_mse_reduction": 0.032505829303302765,
+          "interval95": [
+            0.020075620939908966,
+            0.04464476976939097
+          ],
+          "episodes": 240,
+          "resamples": 4000
+        }
+      },
+      "prior": {
+        "mse": 0.16490174219261047,
+        "motion": 0.0,
+        "cost": 0.16490174219261047,
+        "paired_vs_lookahead": {
+          "mean_mse_reduction": 0.12526919800191344,
+          "interval95": [
+            0.10959318283861748,
+            0.14097215354039952
+          ],
+          "episodes": 240,
+          "resamples": 4000
+        }
+      }
+    },
+    "first_scenario_traces": {
+      "lookahead": [
+        {
+          "step": 1,
+          "observed": "D3",
+          "belief_risk": 0.12747601905584083,
+          "test_mse": 0.005198376443563423
+        },
+        {
+          "step": 2,
+          "observed": "D4",
+          "belief_risk": 0.06695314018091367,
+          "test_mse": 0.014906873107577552
+        },
+        {
+          "step": 3,
+          "observed": "D5",
+          "belief_risk": 0.04160200108129536,
+          "test_mse": 0.012502079320020853
+        },
+        {
+          "step": 4,
+          "observed": "D5",
+          "belief_risk": 0.038458002179972375,
+          "test_mse": 0.01768464986806053
+        },
+        {
+          "step": 5,
+          "observed": "D5",
+          "belief_risk": 0.0372191336564349,
+          "test_mse": 0.009625535906572611
+        }
+      ],
+      "greedy": [
+        {
+          "step": 1,
+          "observed": "D2",
+          "belief_risk": 0.11926146506039435,
+          "test_mse": 0.013289160827678876
+        },
+        {
+          "step": 2,
+          "observed": "D3",
+          "belief_risk": 0.09198796184983912,
+          "test_mse": 0.03854449982722846
+        },
+        {
+          "step": 3,
+          "observed": "D4",
+          "belief_risk": 0.047226571342102105,
+          "test_mse": 0.010494803789783527
+        },
+        {
+          "step": 4,
+          "observed": "D5",
+          "belief_risk": 0.03128833990891391,
+          "test_mse": 0.039397536659243226
+        },
+        {
+          "step": 5,
+          "observed": "D5",
+          "belief_risk": 0.029135396200280706,
+          "test_mse": 0.027417860438948498
+        }
+      ],
+      "stay": [
+        {
+          "step": 1,
+          "observed": "D1",
+          "belief_risk": 0.12460027673154486,
+          "test_mse": 0.01001669151950654
+        },
+        {
+          "step": 2,
+          "observed": "D1",
+          "belief_risk": 0.12318019562978128,
+          "test_mse": 0.012617746594239695
+        },
+        {
+          "step": 3,
+          "observed": "D1",
+          "belief_risk": 0.12263226722776463,
+          "test_mse": 0.008573290442708903
+        },
+        {
+          "step": 4,
+          "observed": "D1",
+          "belief_risk": 0.12234154339796298,
+          "test_mse": 0.010151848808258795
+        },
+        {
+          "step": 5,
+          "observed": "D1",
+          "belief_risk": 0.12216131324636087,
+          "test_mse": 0.00955753813553828
+        }
+      ],
+      "random": [
+        {
+          "step": 1,
+          "observed": "D2",
+          "belief_risk": 0.11926146506039435,
+          "test_mse": 0.013289160827678876
+        },
+        {
+          "step": 2,
+          "observed": "D1",
+          "belief_risk": 0.09294075292781441,
+          "test_mse": 0.010607195109271987
+        },
+        {
+          "step": 3,
+          "observed": "D2",
+          "belief_risk": 0.08887104514725727,
+          "test_mse": 0.005556835576813511
+        },
+        {
+          "step": 4,
+          "observed": "D2",
+          "belief_risk": 0.08714493936225616,
+          "test_mse": 0.006414889280505706
+        },
+        {
+          "step": 5,
+          "observed": "D2",
+          "belief_risk": 0.08618810682327535,
+          "test_mse": 0.005764105046983087
+        }
+      ],
+      "prior": [
+        {
+          "step": 1,
+          "observed": null,
+          "belief_risk": 0.14627738402283053,
+          "test_mse": 0.008311900888566062
+        },
+        {
+          "step": 2,
+          "observed": null,
+          "belief_risk": 0.14627738402283053,
+          "test_mse": 0.008311900888566062
+        },
+        {
+          "step": 3,
+          "observed": null,
+          "belief_risk": 0.14627738402283053,
+          "test_mse": 0.008311900888566062
+        },
+        {
+          "step": 4,
+          "observed": null,
+          "belief_risk": 0.14627738402283053,
+          "test_mse": 0.008311900888566062
+        },
+        {
+          "step": 5,
+          "observed": null,
+          "belief_risk": 0.14627738402283053,
+          "test_mse": 0.008311900888566062
+        }
+      ]
+    }
+  },
+  "clustered-15": {
+    "train_scenarios": 1500,
+    "test_scenarios": 240,
+    "scored_nodes": [
+      "D14",
+      "D15"
+    ],
+    "steps": 5,
+    "noise": 0.1,
+    "move_cost": 0.0002,
+    "test": {
+      "lookahead": {
+        "mse": 0.0365561178192064,
+        "motion": 4.0,
+        "cost": 0.037356117819206405,
+        "paired_vs_lookahead": {
+          "mean_mse_reduction": 0.0,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "episodes": 240,
+          "resamples": 4000
+        }
+      },
+      "greedy": {
+        "mse": 0.03509840913302379,
+        "motion": 5.0,
+        "cost": 0.03609840913302379,
+        "paired_vs_lookahead": {
+          "mean_mse_reduction": -0.00125770868618261,
+          "interval95": [
+            -0.0044744971857474895,
+            0.002015561963605839
+          ],
+          "episodes": 240,
+          "resamples": 4000
+        }
+      },
+      "stay": {
+        "mse": 0.17655561919239735,
+        "motion": 0.0,
+        "cost": 0.17655561919239735,
+        "paired_vs_lookahead": {
+          "mean_mse_reduction": 0.13919950137319095,
+          "interval95": [
+            0.12315916623508313,
+            0.15482925091781802
+          ],
+          "episodes": 240,
+          "resamples": 4000
+        }
+      },
+      "random": {
+        "mse": 0.05149709698092438,
+        "motion": 3.9458333333333333,
+        "cost": 0.05228626364759105,
+        "paired_vs_lookahead": {
+          "mean_mse_reduction": 0.014930145828384644,
+          "interval95": [
+            0.008667930251548725,
+            0.022175420034657504
+          ],
+          "episodes": 240,
+          "resamples": 4000
+        }
+      },
+      "prior": {
+        "mse": 0.26180203758074316,
+        "motion": 0.0,
+        "cost": 0.26180203758074316,
+        "paired_vs_lookahead": {
+          "mean_mse_reduction": 0.2244459197615368,
+          "interval95": [
+            0.20649704977398609,
+            0.24187629721700316
+          ],
+          "episodes": 240,
+          "resamples": 4000
+        }
+      }
+    },
+    "first_scenario_traces": {
+      "lookahead": [
+        {
+          "step": 1,
+          "observed": "D1",
+          "belief_risk": 0.19695502180096275,
+          "test_mse": 0.1788390996919716
+        },
+        {
+          "step": 2,
+          "observed": "D3",
+          "belief_risk": 0.11711796436562295,
+          "test_mse": 0.12648702111642313
+        },
+        {
+          "step": 3,
+          "observed": "D5",
+          "belief_risk": 0.09887796394656995,
+          "test_mse": 0.1297357966319389
+        },
+        {
+          "step": 4,
+          "observed": "D4",
+          "belief_risk": 0.05753857079407215,
+          "test_mse": 0.04756574563282676
+        },
+        {
+          "step": 5,
+          "observed": "D2",
+          "belief_risk": 0.04120243756717395,
+          "test_mse": 0.04689732356780427
+        }
+      ],
+      "greedy": [
+        {
+          "step": 1,
+          "observed": "D4",
+          "belief_risk": 0.10900869884514947,
+          "test_mse": 0.25391135674711945
+        },
+        {
+          "step": 2,
+          "observed": "D2",
+          "belief_risk": 0.07113960714151951,
+          "test_mse": 0.21452616264491506
+        },
+        {
+          "step": 3,
+          "observed": "D5",
+          "belief_risk": 0.05375515563099164,
+          "test_mse": 0.07531520281950882
+        },
+        {
+          "step": 4,
+          "observed": "D1",
+          "belief_risk": 0.04720940449402782,
+          "test_mse": 0.06601975198840007
+        },
+        {
+          "step": 5,
+          "observed": "D3",
+          "belief_risk": 0.041202437567173955,
+          "test_mse": 0.052913871311533
+        }
+      ],
+      "stay": [
+        {
+          "step": 1,
+          "observed": "D1",
+          "belief_risk": 0.19695502180096275,
+          "test_mse": 0.1788390996919716
+        },
+        {
+          "step": 2,
+          "observed": "D1",
+          "belief_risk": 0.19269257441587787,
+          "test_mse": 0.15920289819972128
+        },
+        {
+          "step": 3,
+          "observed": "D1",
+          "belief_risk": 0.19115559290898093,
+          "test_mse": 0.1591932632645499
+        },
+        {
+          "step": 4,
+          "observed": "D1",
+          "belief_risk": 0.19036324554967646,
+          "test_mse": 0.15723883678953482
+        },
+        {
+          "step": 5,
+          "observed": "D1",
+          "belief_risk": 0.1898799099518991,
+          "test_mse": 0.1564031555323464
+        }
+      ],
+      "random": [
+        {
+          "step": 1,
+          "observed": "D2",
+          "belief_risk": 0.11031804442482146,
+          "test_mse": 0.21944349686970877
+        },
+        {
+          "step": 2,
+          "observed": "D3",
+          "belief_risk": 0.07286529409279023,
+          "test_mse": 0.11431520980829234
+        },
+        {
+          "step": 3,
+          "observed": "D5",
+          "belief_risk": 0.052618596167287784,
+          "test_mse": 0.08284868034446569
+        },
+        {
+          "step": 4,
+          "observed": "D4",
+          "belief_risk": 0.047456926403966336,
+          "test_mse": 0.04572407642672079
+        },
+        {
+          "step": 5,
+          "observed": "D4",
+          "belief_risk": 0.04636428947279912,
+          "test_mse": 0.029672006067907424
+        }
+      ],
+      "prior": [
+        {
+          "step": 1,
+          "observed": null,
+          "belief_risk": 0.2730089974656013,
+          "test_mse": 0.20376959937955602
+        },
+        {
+          "step": 2,
+          "observed": null,
+          "belief_risk": 0.2730089974656013,
+          "test_mse": 0.20376959937955602
+        },
+        {
+          "step": 3,
+          "observed": null,
+          "belief_risk": 0.2730089974656013,
+          "test_mse": 0.20376959937955602
+        },
+        {
+          "step": 4,
+          "observed": null,
+          "belief_risk": 0.2730089974656013,
+          "test_mse": 0.20376959937955602
+        },
+        {
+          "step": 5,
+          "observed": null,
+          "belief_risk": 0.2730089974656013,
+          "test_mse": 0.20376959937955602
+        }
+      ]
+    }
+  }
+}

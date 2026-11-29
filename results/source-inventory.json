@@ -1,0 +1,573 @@
+{
+  "counting_rule": "Physical lines in Python source, including tests and reproduction tools. Generated data and reports are excluded.",
+  "python_files": 69,
+  "python_physical_lines": 10012,
+  "python_nonblank_lines": 8696,
+  "runtime_python_physical_lines": 7525,
+  "categories": {
+    "equilibrium implementation": {
+      "files": 34,
+      "physical_lines": 5066,
+      "nonblank_lines": 4366
+    },
+    "CrossDL support library": {
+      "files": 7,
+      "physical_lines": 915,
+      "nonblank_lines": 794
+    },
+    "field and operator support library": {
+      "files": 5,
+      "physical_lines": 736,
+      "nonblank_lines": 651
+    },
+    "team sensing support library": {
+      "files": 6,
+      "physical_lines": 603,
+      "nonblank_lines": 527
+    },
+    "adaptation support library": {
+      "files": 3,
+      "physical_lines": 205,
+      "nonblank_lines": 180
+    },
+    "verification code": {
+      "files": 9,
+      "physical_lines": 1302,
+      "nonblank_lines": 1136
+    },
+    "report generation": {
+      "files": 2,
+      "physical_lines": 684,
+      "nonblank_lines": 605
+    },
+    "experiment tooling": {
+      "files": 2,
+      "physical_lines": 339,
+      "nonblank_lines": 297
+    },
+    "runnable examples": {
+      "files": 1,
+      "physical_lines": 162,
+      "nonblank_lines": 140
+    }
+  },
+  "baseline_proposal_revision": "8a7104767d033f96ef2d8926c4c575bdb7a8a9ad",
+  "original_pages": 237,
+  "proposal_pdfs": [
+    {
+      "path": "CREATION_CONSTRUCTION_CYCLE_2_PRIME (1).pdf",
+      "pages": 34,
+      "bytes": 2287965,
+      "sha256": "7da75ab8d86ea1101cf75d220c32a6920f6a63702f305639ec8d206aff6f622b"
+    },
+    {
+      "path": "CREATION__CONSTRUCTION_CYCLE_2 (1).pdf",
+      "pages": 30,
+      "bytes": 544941,
+      "sha256": "7783e298a993100a2bae0b5c4144ed7e337bf4b802816fa467380780d43197e1"
+    },
+    {
+      "path": "CROSSDL_DERIVATIVES (2).pdf",
+      "pages": 114,
+      "bytes": 492026,
+      "sha256": "fea5847a3c3a6102dff334a1b7aa23a990ca3e019930be6b5242ccb4f9a2f000"
+    },
+    {
+      "path": "Creation Notes - Expanded Proposal Style.pdf",
+      "pages": 23,
+      "bytes": 835397,
+      "sha256": "05b042b318f8245e434fbfcf00e39771fbba61e104144449e7e328e6e2406509"
+    },
+    {
+      "path": "WORMPROPAGATION_PRIME (1).pdf",
+      "pages": 36,
+      "bytes": 2505737,
+      "sha256": "46dda6a774b757cadd954d692453864f7044c9bd979b06e842e68f99cff30afd"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "src/creation_prime/__init__.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 7,
+      "nonblank_lines": 5,
+      "sha256": "c44d7d852f26be31e618f07e606d69d786a57c2456e28f2a60e19e61bd09f5a9"
+    },
+    {
+      "path": "src/creation_prime/__main__.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 6,
+      "nonblank_lines": 4,
+      "sha256": "de94348c15c951c1e50fa56e773a0df5000103098b932c49c0607899e5c17496"
+    },
+    {
+      "path": "src/creation_prime/ablation.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 82,
+      "nonblank_lines": 70,
+      "sha256": "b1dbf9a3f444f92d986457dfc4c8d72bfcc55cb9a54c2c038d69a2d57d1baa19"
+    },
+    {
+      "path": "src/creation_prime/accelerate.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 113,
+      "nonblank_lines": 98,
+      "sha256": "ddf09169db5e8b253a89465e5fe8c52db030201578c5e425fbd531ebbf12e664"
+    },
+    {
+      "path": "src/creation_prime/assembly.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 108,
+      "nonblank_lines": 96,
+      "sha256": "86fee663f456e3ba4bccb1f86e0d22fb4f7db39fc60cc6bf0bb14dc5d2b19595"
+    },
+    {
+      "path": "src/creation_prime/benchmark.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 220,
+      "nonblank_lines": 197,
+      "sha256": "319879426bb8947a2575223fd98d3a45b89f185414e105657b6e0f460308b370"
+    },
+    {
+      "path": "src/creation_prime/checkpoint.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 54,
+      "nonblank_lines": 43,
+      "sha256": "7f6317dcbb2ac317217e828ebd9b19fdf31e53dee96f1cbf8ac272a4e97d2d5c"
+    },
+    {
+      "path": "src/creation_prime/cli.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 496,
+      "nonblank_lines": 403,
+      "sha256": "b404ce2f6e159da01ffe2bb07c5771d63184540d0f07f9b0896d0953eb2345fb"
+    },
+    {
+      "path": "src/creation_prime/compose.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 80,
+      "nonblank_lines": 69,
+      "sha256": "afedc4b11bba80c5887b76c85376ce27e13b33ed1acf318ba2345b4d886177fa"
+    },
+    {
+      "path": "src/creation_prime/dataset.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 162,
+      "nonblank_lines": 134,
+      "sha256": "ef79379d6fa778a447f767f3295d099a23851b817a5efea92320037492c9baa6"
+    },
+    {
+      "path": "src/creation_prime/deep_switch.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 130,
+      "nonblank_lines": 111,
+      "sha256": "2709fabfe511223880d576f30c97203362096b6a2a4677ad4ff1ea8f3d96aedf"
+    },
+    {
+      "path": "src/creation_prime/diagnostics.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 196,
+      "nonblank_lines": 175,
+      "sha256": "32f3b69454e98a02b9df6af0aeaf7ca41c3c1967083a0d1c4fa8ad3ac8f73e81"
+    },
+    {
+      "path": "src/creation_prime/edit.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 96,
+      "nonblank_lines": 83,
+      "sha256": "e8977908c23c0c27d39fbeb56c3a6aa63101f1007e7288e4dc89430339bf76b5"
+    },
+    {
+      "path": "src/creation_prime/growth.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 78,
+      "nonblank_lines": 73,
+      "sha256": "ee17366ed7a6d24c2602076d65735db0cc25544fb9e0c4f591bb2abbedcafb48"
+    },
+    {
+      "path": "src/creation_prime/higher_order.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 147,
+      "nonblank_lines": 128,
+      "sha256": "43b0bea69b317c262a843f2c468e9e06f89f17eb6a4765fdf67494538d32ca93"
+    },
+    {
+      "path": "src/creation_prime/identification.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 158,
+      "nonblank_lines": 138,
+      "sha256": "f1600d5c98b55c4556b4281d3964c303ac3e15e6c2f38f1bbedeba722b09d5fa"
+    },
+    {
+      "path": "src/creation_prime/interlinks.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 272,
+      "nonblank_lines": 239,
+      "sha256": "67a8febf3021be8826e67b5da2334531df0586ea15bc6bc79ead7aba954ff533"
+    },
+    {
+      "path": "src/creation_prime/layers.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 141,
+      "nonblank_lines": 110,
+      "sha256": "c5ae2af2662d0ff72495b042b78aefad921e9e9265dfcf5ab38cb83a7d654620"
+    },
+    {
+      "path": "src/creation_prime/metrics.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 99,
+      "nonblank_lines": 84,
+      "sha256": "9095a29929b180290610ba320d42666a3cdf2c7d3872c8d1f94bace97e7161bd"
+    },
+    {
+      "path": "src/creation_prime/model.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 125,
+      "nonblank_lines": 109,
+      "sha256": "b09d981eeaf4271395d7f43f78c25a84fdefc06d8b46db086efad3ecf46393f4"
+    },
+    {
+      "path": "src/creation_prime/observations.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 213,
+      "nonblank_lines": 182,
+      "sha256": "604ced7d1453e334ebe6ad43ae4c65d024931fc814ddd43defe2797f9ca7f584"
+    },
+    {
+      "path": "src/creation_prime/packed.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 141,
+      "nonblank_lines": 122,
+      "sha256": "8291bd2a064867209c1e7b2f00e9796f71298824b68138f653800e486d1228af"
+    },
+    {
+      "path": "src/creation_prime/planning.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 62,
+      "nonblank_lines": 51,
+      "sha256": "eb3bc261f173a057b18ecc32b6c9574a79d0fe21cfc0cc5372f14f4b19cdc6cc"
+    },
+    {
+      "path": "src/creation_prime/regimes.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 91,
+      "nonblank_lines": 76,
+      "sha256": "2c82d34cb8b6c64811944690fa52e740635a4a38a2ca1383421d1bf251c0da00"
+    },
+    {
+      "path": "src/creation_prime/schema.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 274,
+      "nonblank_lines": 231,
+      "sha256": "c9c58c3337b913a054be2674847c9ecd499a56c5ad2c009d7579735fe4c16514"
+    },
+    {
+      "path": "src/creation_prime/sensing.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 186,
+      "nonblank_lines": 163,
+      "sha256": "f0eac2b0dfd4b62a935dc0da3178542c6c3a043eab520f8fec2bdd4639088edc"
+    },
+    {
+      "path": "src/creation_prime/solve.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 133,
+      "nonblank_lines": 112,
+      "sha256": "7c9f696e074b330a0a3320812ae00e443fd699ad99f0ca6670c9e0e688edc0e9"
+    },
+    {
+      "path": "src/creation_prime/synchronize.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 203,
+      "nonblank_lines": 174,
+      "sha256": "ac0baed8e92295f06d02d122ccf4f5aab29108a814e30ead4f22889fdedbb3d5"
+    },
+    {
+      "path": "src/creation_prime/temporal.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 192,
+      "nonblank_lines": 168,
+      "sha256": "3d1ba265afb1061863dad8dcc7ec0b3f38a6c44fe5cdb8ac58961e7df9d5d740"
+    },
+    {
+      "path": "src/creation_prime/topology.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 163,
+      "nonblank_lines": 144,
+      "sha256": "cdd0ead8490b6fa09351b7d53dd16de52618d919d0c10dc30997a1a7cf1b456a"
+    },
+    {
+      "path": "src/creation_prime/training.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 112,
+      "nonblank_lines": 100,
+      "sha256": "d67f6b8a5448a2425fa87631e87dd8f9960a731701c8cc71c38f9cb372d55beb"
+    },
+    {
+      "path": "src/creation_prime/transfigure.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 260,
+      "nonblank_lines": 243,
+      "sha256": "131077c24cbe37dd7f2666e16e7470180fc8183f1acfebb3022fd9da4f10277f"
+    },
+    {
+      "path": "src/creation_prime/uncertainty.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 128,
+      "nonblank_lines": 109,
+      "sha256": "d2973c5d37aae447adfff88531d6e2e48141697ec3285ff38cdcc1f09a51269a"
+    },
+    {
+      "path": "src/creation_prime/verification.py",
+      "category": "equilibrium implementation",
+      "physical_lines": 138,
+      "nonblank_lines": 122,
+      "sha256": "20b059ac6b473f3f501f80f9da72b5a916a9012c6299f838ef262e71c86736f6"
+    },
+    {
+      "path": "src/crossdl/__init__.py",
+      "category": "CrossDL support library",
+      "physical_lines": 1,
+      "nonblank_lines": 1,
+      "sha256": "560322b16026a1e2060ea5d33df98b9b312a64ef189b86aca545457aca03fedd"
+    },
+    {
+      "path": "src/crossdl/__main__.py",
+      "category": "CrossDL support library",
+      "physical_lines": 37,
+      "nonblank_lines": 29,
+      "sha256": "b80674b1aee0ab24e22ccccea0c7fbe6881605f26187a6aeb0fdea8fd1424287"
+    },
+    {
+      "path": "src/crossdl/experiment.py",
+      "category": "CrossDL support library",
+      "physical_lines": 151,
+      "nonblank_lines": 136,
+      "sha256": "969e282cf3e27304ab7a0e93e8281648427b163f394400fca75395641607edf6"
+    },
+    {
+      "path": "src/crossdl/observer.py",
+      "category": "CrossDL support library",
+      "physical_lines": 184,
+      "nonblank_lines": 158,
+      "sha256": "503b389f9d63addee2d7b5c2b6acfd89df594dea20df019819bdf6a81710c054"
+    },
+    {
+      "path": "src/crossdl/star.py",
+      "category": "CrossDL support library",
+      "physical_lines": 117,
+      "nonblank_lines": 103,
+      "sha256": "4df2e428c02af7458498f33fc0f4c7e316d032f40fc00dde844dcf608189976a"
+    },
+    {
+      "path": "src/crossdl/walker.py",
+      "category": "CrossDL support library",
+      "physical_lines": 269,
+      "nonblank_lines": 240,
+      "sha256": "151045494b2941369072d9908d38e95f9c056e73eae89723e177a7c4bb7d539f"
+    },
+    {
+      "path": "src/crossdl/world.py",
+      "category": "CrossDL support library",
+      "physical_lines": 156,
+      "nonblank_lines": 127,
+      "sha256": "737030f8cb34b71fa78447d8a008951cb8e6c4e8cc62b26a538deb2a0dffc1eb"
+    },
+    {
+      "path": "src/prime_solution/__init__.py",
+      "category": "field and operator support library",
+      "physical_lines": 1,
+      "nonblank_lines": 1,
+      "sha256": "8a5327b23696bc2324330b89c727b646fe529b628e61b50f06c1f6a167380d03"
+    },
+    {
+      "path": "src/prime_solution/__main__.py",
+      "category": "field and operator support library",
+      "physical_lines": 213,
+      "nonblank_lines": 190,
+      "sha256": "71753231ff780f2139b12661913a09f6dedf031b5300c2bd97fe3baeb389a4bc"
+    },
+    {
+      "path": "src/prime_solution/active.py",
+      "category": "field and operator support library",
+      "physical_lines": 247,
+      "nonblank_lines": 221,
+      "sha256": "0b1cb8d9a779aad4cce0ad42de89a6de44e0106dca5128c81e62adc6542ab64e"
+    },
+    {
+      "path": "src/prime_solution/equilibrium.py",
+      "category": "field and operator support library",
+      "physical_lines": 208,
+      "nonblank_lines": 183,
+      "sha256": "f5a075e2a9ceec2474975f97ca25a642839b7dfff1186718a5710c105f87c387"
+    },
+    {
+      "path": "src/prime_solution/routing.py",
+      "category": "field and operator support library",
+      "physical_lines": 67,
+      "nonblank_lines": 56,
+      "sha256": "be9df836688ac55af50ead5985a71903fb2d5e20bc15d1701328a2e639eb7cea"
+    },
+    {
+      "path": "src/prime_team/__init__.py",
+      "category": "team sensing support library",
+      "physical_lines": 1,
+      "nonblank_lines": 1,
+      "sha256": "7e8ed61b86b33253add135fa33f567272157ea20e08c69b70938cecf13ae9375"
+    },
+    {
+      "path": "src/prime_team/__main__.py",
+      "category": "team sensing support library",
+      "physical_lines": 210,
+      "nonblank_lines": 190,
+      "sha256": "7115c5245fb449123df87c27543fd839af4761926c42c31611f51e5ae903d56c"
+    },
+    {
+      "path": "src/prime_team/coordinator.py",
+      "category": "team sensing support library",
+      "physical_lines": 191,
+      "nonblank_lines": 163,
+      "sha256": "a57e87e0e71925dccfb6575b81800e43f93d1dacd7d87a0fa9f4caea0fc99c0f"
+    },
+    {
+      "path": "src/prime_team/evidence.py",
+      "category": "team sensing support library",
+      "physical_lines": 21,
+      "nonblank_lines": 18,
+      "sha256": "53ad9465010695132145d600d0770821711625e243ad26dc8cd09ff9a9f4507e"
+    },
+    {
+      "path": "src/prime_team/identification.py",
+      "category": "team sensing support library",
+      "physical_lines": 87,
+      "nonblank_lines": 76,
+      "sha256": "2376dce57778693bd4cca04290ea6fc54d6eb5af9a98c2d74d72f4e03e2fa9f3"
+    },
+    {
+      "path": "src/prime_team/simulator.py",
+      "category": "team sensing support library",
+      "physical_lines": 93,
+      "nonblank_lines": 79,
+      "sha256": "2194f585d23b0528d85734dfcfab7233c914bb736db6e7f1d328aa26d613e0fd"
+    },
+    {
+      "path": "src/prime_adaptation/__init__.py",
+      "category": "adaptation support library",
+      "physical_lines": 1,
+      "nonblank_lines": 1,
+      "sha256": "f1de6fae8c7239e3742d4c228b9349d1423451873713a60b5a0ffea0a5c04b58"
+    },
+    {
+      "path": "src/prime_adaptation/__main__.py",
+      "category": "adaptation support library",
+      "physical_lines": 158,
+      "nonblank_lines": 142,
+      "sha256": "002e6a5a921c382f1368bb9047336c553b439d25b3cabdcd79c57ddc3737d138"
+    },
+    {
+      "path": "src/prime_adaptation/mixture.py",
+      "category": "adaptation support library",
+      "physical_lines": 46,
+      "nonblank_lines": 37,
+      "sha256": "a23a2496feda7b0e8ce4748b0b6ad0fe1791f91fc3d02e37b4efad3f75abaafd"
+    },
+    {
+      "path": "tests/test_crossdl.py",
+      "category": "verification code",
+      "physical_lines": 150,
+      "nonblank_lines": 132,
+      "sha256": "19c893ea65f50b5831d8063f037599946db24031b86c4fd5b0291caff10e429b"
+    },
+    {
+      "path": "tests/test_crystal_evidence.py",
+      "category": "verification code",
+      "physical_lines": 207,
+      "nonblank_lines": 180,
+      "sha256": "cafabbd190be602083531686d94ecd389b5e67126f2b98788b24e454d232689c"
+    },
+    {
+      "path": "tests/test_crystal_graph.py",
+      "category": "verification code",
+      "physical_lines": 126,
+      "nonblank_lines": 110,
+      "sha256": "a77397b4a8c2401373bd121472587456dc326371b2782ec39f8bfa43a25eba62"
+    },
+    {
+      "path": "tests/test_crystal_inference.py",
+      "category": "verification code",
+      "physical_lines": 138,
+      "nonblank_lines": 120,
+      "sha256": "714d9e0a8ce06d1882c5e6227f64f826f856bf6353d95bdb1a793a5b9fd84807"
+    },
+    {
+      "path": "tests/test_crystal_observations.py",
+      "category": "verification code",
+      "physical_lines": 229,
+      "nonblank_lines": 201,
+      "sha256": "1305509df6dbe0fbeb5f0809d3f8928d32c88d990d5a727ca1c7b32e36d3a0d3"
+    },
+    {
+      "path": "tests/test_crystal_studies.py",
+      "category": "verification code",
+      "physical_lines": 139,
+      "nonblank_lines": 122,
+      "sha256": "f358c13147d3bc1df1f6f6e0f3a6da4a80bf0ed9c2fcf299c5a69432f3adca64"
+    },
+    {
+      "path": "tests/test_prime_adaptation.py",
+      "category": "verification code",
+      "physical_lines": 82,
+      "nonblank_lines": 72,
+      "sha256": "91958f3f4c078675f3fe47afe5f276f5cc4979a4ab86a0de97050fb949a280b3"
+    },
+    {
+      "path": "tests/test_prime_solution.py",
+      "category": "verification code",
+      "physical_lines": 120,
+      "nonblank_lines": 104,
+      "sha256": "0fa4427fb68fa8929bdb234362d9ba500c7782ee55ac77c9fda5cbdcd55a8275"
+    },
+    {
+      "path": "tests/test_prime_team.py",
+      "category": "verification code",
+      "physical_lines": 111,
+      "nonblank_lines": 95,
+      "sha256": "44b1fe886b6cedc0a524e449a7cffadef2bba6f25bf1041d5ecc5e2c0273d9e7"
+    },
+    {
+      "path": "report/figures.py",
+      "category": "report generation",
+      "physical_lines": 416,
+      "nonblank_lines": 375,
+      "sha256": "aaac51a6d3c9ad4c55a8c14bd613e0dc135476e38554e0d9c52d12938fd15db1"
+    },
+    {
+      "path": "report/tables.py",
+      "category": "report generation",
+      "physical_lines": 268,
+      "nonblank_lines": 230,
+      "sha256": "de0d47de44ffe45dd45e8102a64fc5c1ace257cb1a76e836adddbdaded9ef9af"
+    },
+    {
+      "path": "scripts/audit_release.py",
+      "category": "experiment tooling",
+      "physical_lines": 238,
+      "nonblank_lines": 208,
+      "sha256": "5f4916b25cc42f089a1d8cdc5dadbf7964b89e99b63a1c927697f38fc0746b88"
+    },
+    {
+      "path": "scripts/run_studies.py",
+      "category": "experiment tooling",
+      "physical_lines": 101,
+      "nonblank_lines": 89,
+      "sha256": "19701a4bd5cfa1c35a02af3dea7455a809a2494d50ac474d2d5913aa26bf4ab3"
+    },
+    {
+      "path": "examples/local_episode_pipeline.py",
+      "category": "runnable examples",
+      "physical_lines": 162,
+      "nonblank_lines": 140,
+      "sha256": "4990c2a1cfb03a852da355180e89b838bd5b6f116ece4ad054ba4378aadd8e13"
+    }
+  ]
+}

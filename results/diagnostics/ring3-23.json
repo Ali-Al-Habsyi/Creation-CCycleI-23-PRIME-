@@ -1,0 +1,224 @@
+{
+  "graph": "ring3",
+  "certified_global_bound": 0.8036,
+  "local_jacobian_row_norm": 0.548784457057836,
+  "local_spectral_radius": 0.09587188626446984,
+  "eigenvalues_real_imag": [
+    [
+      -0.06912211821848128,
+      0.06643456441414917
+    ],
+    [
+      -0.06912211821848128,
+      -0.06643456441414917
+    ],
+    [
+      -0.02297296136276628,
+      0.09307879254767046
+    ],
+    [
+      -0.02297296136276628,
+      -0.09307879254767046
+    ],
+    [
+      0.09209507958124757,
+      0.026644228133521068
+    ],
+    [
+      0.09209507958124757,
+      -0.026644228133521068
+    ]
+  ],
+  "rayleigh": {
+    "real": 0.09423205047152482,
+    "imag": 0.0,
+    "residual": 0.0073304529867455545,
+    "converged": false,
+    "steps": 40
+  },
+  "iteration_count": 13,
+  "fixed_point_residual": 2.1249668691325496e-13,
+  "walk_expansion": [
+    {
+      "depth": 0,
+      "error_l1": 0.821021790547963,
+      "bound_l1": 6.02564112228353
+    },
+    {
+      "depth": 1,
+      "error_l1": 0.16830885652250654,
+      "bound_l1": 3.306778191717737
+    },
+    {
+      "depth": 2,
+      "error_l1": 0.027493015413186273,
+      "bound_l1": 1.8147084745525106
+    },
+    {
+      "depth": 4,
+      "error_l1": 0.00023439409319825355,
+      "bound_l1": 0.5465255531787616
+    },
+    {
+      "depth": 8,
+      "error_l1": 1.839463342756531e-08,
+      "bound_l1": 0.049569858910574666
+    },
+    {
+      "depth": 16,
+      "error_l1": 1.3600232051658168e-15,
+      "bound_l1": 0.0004077858044561218
+    },
+    {
+      "depth": 32,
+      "error_l1": 1.3322676295501878e-15,
+      "bound_l1": 2.7596940963007097e-08
+    }
+  ],
+  "sampled_walk": {
+    "draws_per_coordinate": 5000,
+    "rmse": 0.02144404627028791,
+    "direct": [
+      -1.2924052343303023,
+      0.5657787926855041,
+      -1.0999263253483387,
+      0.7229715785932308,
+      -0.1935791316903241,
+      -0.8988860575871234
+    ],
+    "estimate": [
+      -1.2814298493612335,
+      0.5669301141609588,
+      -1.1488315087661474,
+      0.7142184115823395,
+      -0.1813542532907451,
+      -0.8944684160715828
+    ],
+    "standard_error": [
+      0.014733677302475968,
+      0.00851388179300947,
+      0.024809345318721903,
+      0.010723946875258633,
+      0.017095931845676295,
+      0.015027322426090202
+    ]
+  },
+  "gradient_check": {
+    "max_implicit_vs_unrolled_error": 1.2456702336294256e-13,
+    "max_central_difference_error": 1.1947991901406496e-10,
+    "coordinates": [
+      {
+        "parameter": "drives.node_D3.weight",
+        "coordinate": 1,
+        "implicit": -0.01521698460015432,
+        "finite_difference": -0.015216984605714854,
+        "error": 5.560534671600337e-12
+      },
+      {
+        "parameter": "drives.node_D1.weight",
+        "coordinate": 0,
+        "implicit": 0.19401616578655775,
+        "finite_difference": 0.19401616579983735,
+        "error": 1.3279599642146422e-11
+      },
+      {
+        "parameter": "integrators.node_D2.layers.0.weight",
+        "coordinate": 2,
+        "implicit": 0.027126396512637783,
+        "finite_difference": 0.027126396484611345,
+        "error": 2.8026438808614884e-11
+      },
+      {
+        "parameter": "integrators.node_D3.layers.0.weight",
+        "coordinate": 3,
+        "implicit": 0.04111754391147076,
+        "finite_difference": 0.04111754379199084,
+        "error": 1.1947991901406496e-10
+      },
+      {
+        "parameter": "edge_blocks.edge_e2_3.layers.0.bias",
+        "coordinate": 0,
+        "implicit": 0.008755515506413064,
+        "finite_difference": 0.008755515490399546,
+        "error": 1.6013518636115442e-11
+      },
+      {
+        "parameter": "drives.node_D2.bias",
+        "coordinate": 0,
+        "implicit": 0.4971100341863911,
+        "finite_difference": 0.4971100342032741,
+        "error": 1.6882995002021062e-11
+      },
+      {
+        "parameter": "edge_blocks.edge_e2_3.layers.0.weight",
+        "coordinate": 2,
+        "implicit": -0.17460850399523567,
+        "finite_difference": -0.1746085039666667,
+        "error": 2.8568980514620534e-11
+      },
+      {
+        "parameter": "edge_blocks.edge_e3_1.layers.0.bias",
+        "coordinate": 1,
+        "implicit": -0.1453970686113755,
+        "finite_difference": -0.14539706860716706,
+        "error": 4.208439152719734e-12
+      },
+      {
+        "parameter": "edge_blocks.edge_e3_1.layers.0.weight",
+        "coordinate": 2,
+        "implicit": -0.04848186458418123,
+        "finite_difference": -0.04848186463402015,
+        "error": 4.9838917715039344e-11
+      },
+      {
+        "parameter": "edge_blocks.edge_e1_2.layers.0.bias",
+        "coordinate": 0,
+        "implicit": 0.032924979298419164,
+        "finite_difference": 0.032924979276316435,
+        "error": 2.2102729368977947e-11
+      },
+      {
+        "parameter": "drives.node_D2.weight",
+        "coordinate": 5,
+        "implicit": -0.16108398320164072,
+        "finite_difference": -0.1610839831522881,
+        "error": 4.9352605335784006e-11
+      },
+      {
+        "parameter": "edge_blocks.edge_e1_2.layers.0.weight",
+        "coordinate": 2,
+        "implicit": 0.012453698929078948,
+        "finite_difference": 0.012453698916559118,
+        "error": 1.2519830658308528e-11
+      },
+      {
+        "parameter": "drives.node_D3.bias",
+        "coordinate": 0,
+        "implicit": -0.42104497538673386,
+        "finite_difference": -0.42104497532946533,
+        "error": 5.726852325693699e-11
+      },
+      {
+        "parameter": "drives.node_D1.bias",
+        "coordinate": 0,
+        "implicit": 0.3967994444392972,
+        "finite_difference": 0.396799444457585,
+        "error": 1.8287815706230504e-11
+      },
+      {
+        "parameter": "integrators.node_D2.layers.0.bias",
+        "coordinate": 0,
+        "implicit": 0.4969347356536963,
+        "finite_difference": 0.49693473567202767,
+        "error": 1.833139195994704e-11
+      },
+      {
+        "parameter": "integrators.node_D1.layers.0.weight",
+        "coordinate": 0,
+        "implicit": 0.10540816553321289,
+        "finite_difference": 0.10540816555160147,
+        "error": 1.8388582323503044e-11
+      }
+    ]
+  }
+}

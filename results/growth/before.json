@@ -1,0 +1,161 @@
+{
+  "nodes": [
+    {
+      "id": "D1",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": "e5_1",
+        "op": null,
+        "children": [],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D2",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": "e1_2",
+        "op": null,
+        "children": [],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D3",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": "e2_3",
+        "op": null,
+        "children": [],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D4",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": "e3_4",
+        "op": null,
+        "children": [],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D5",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": "e4_5",
+        "op": null,
+        "children": [],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1_2",
+      "source": "D1",
+      "target": "D2",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e2_3",
+      "source": "D2",
+      "target": "D3",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e3_4",
+      "source": "D3",
+      "target": "D4",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e4_5",
+      "source": "D4",
+      "target": "D5",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e5_1",
+      "source": "D5",
+      "target": "D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    }
+  ],
+  "name": "before-growth",
+  "metadata": {
+    "pattern": "ring",
+    "aggregation": "concat"
+  }
+}

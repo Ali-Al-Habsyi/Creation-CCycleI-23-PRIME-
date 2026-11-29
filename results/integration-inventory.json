@@ -1,0 +1,57 @@
+{
+  "upstream_revisions": {
+    "Creation-CCycleI-2-PRIME": "9879774987e2a93cee65a3032c18e4292ba2f1e2",
+    "Ali-Al-Habsyi.github.io": "4ea70d512f70802e61789c25041fd25534b627d2"
+  },
+  "original_proposals": [
+    {
+      "path": "CREATION_CONSTRUCTION_CYCLE_2_PRIME (1).pdf",
+      "pages": 34,
+      "bytes": 2287965,
+      "sha256": "7da75ab8d86ea1101cf75d220c32a6920f6a63702f305639ec8d206aff6f622b"
+    },
+    {
+      "path": "CREATION__CONSTRUCTION_CYCLE_2 (1).pdf",
+      "pages": 30,
+      "bytes": 544941,
+      "sha256": "7783e298a993100a2bae0b5c4144ed7e337bf4b802816fa467380780d43197e1"
+    },
+    {
+      "path": "CROSSDL_DERIVATIVES (2).pdf",
+      "pages": 114,
+      "bytes": 492026,
+      "sha256": "fea5847a3c3a6102dff334a1b7aa23a990ca3e019930be6b5242ccb4f9a2f000"
+    },
+    {
+      "path": "Creation Notes - Expanded Proposal Style.pdf",
+      "pages": 23,
+      "bytes": 835397,
+      "sha256": "05b042b318f8245e434fbfcf00e39771fbba61e104144449e7e328e6e2406509"
+    },
+    {
+      "path": "WORMPROPAGATION_PRIME (1).pdf",
+      "pages": 36,
+      "bytes": 2505737,
+      "sha256": "46dda6a774b757cadd954d692453864f7044c9bd979b06e842e68f99cff30afd"
+    }
+  ],
+  "physical_source_lines": 15806,
+  "source_files": 96,
+  "physical_lines_by_language": {
+    "Python": 10721,
+    "Shell": 59,
+    "TeX": 99,
+    "JavaScript": 3047,
+    "HTML": 164,
+    "CSS": 1716
+  },
+  "source_files_by_language": {
+    "Python": 77,
+    "Shell": 2,
+    "TeX": 3,
+    "JavaScript": 12,
+    "HTML": 1,
+    "CSS": 1
+  },
+  "counting_rule": "Tracked code includes the runtime, website, tests, reproduction tooling and TeX. It excludes Markdown, JSON, CSV, PDFs and images."
+}

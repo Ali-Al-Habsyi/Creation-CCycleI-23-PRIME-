@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore Creation Construction Cycle PRIME research through interactive equilibrium graphs, synthetic inference benchmarks, and the original proposals."
+    />
+    <meta name="theme-color" content="#090d17" />
+    <title>Creation Cycle PRIME · Research Explorer</title>
+    <link rel="icon" href="./assets/mark.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="./assets/fonts/inter.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="./styles.css?v=3" />
+    <script type="module" src="./js/app.mjs?v=3"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar">
+      <div class="top-left">
+        <button
+          type="button"
+          class="icon-button menu-toggle"
+          id="menu-toggle"
+          aria-controls="sidebar"
+          aria-expanded="false"
+          aria-label="Open navigation"
+        ></button>
+        <div class="crumbs">
+          <span>Research</span><span class="divider">/</span
+          ><strong id="crumb">Overview</strong>
+        </div>
+      </div>
+      <div class="top-actions">
+        <a
+          class="button text-button"
+          href="https://github.com/Ali-Al-Habsyi/Creation-CCycleI-2-PRIME"
+          target="_blank"
+          rel="noopener"
+          data-icon="github"
+          >GitHub</a
+        >
+        <a
+          class="button outline"
+          href="./assets/prime-integrated-report.pdf"
+          target="_blank"
+          rel="noopener"
+          data-icon="file"
+          >Technical report</a
+        >
+      </div>
+    </header>
+    <aside class="sidebar" id="sidebar">
+      <a
+        class="brand"
+        href="#overview"
+        aria-label="Creation Cycle PRIME overview"
+      >
+        <img src="./assets/mark.svg" alt="" width="34" height="34" />
+        <span><strong>CREATION</strong><small>CYCLE PRIME</small></span>
+      </a>
+      <nav class="sidebar-nav" aria-label="Research explorer">
+        <p>WORKSPACE</p>
+        <a
+          href="#overview"
+          data-route="overview"
+          data-icon="grid"
+          aria-current="page"
+          >Overview</a
+        >
+        <a href="#lab" data-route="lab" data-icon="network">Graph lab</a>
+        <a href="#benchmarks" data-route="benchmarks" data-icon="chart"
+          >Benchmarks</a
+        >
+        <a href="#matrix" data-route="matrix" data-icon="layers"
+          >Topology matrix</a
+        >
+        <a href="#checkpoints" data-route="checkpoints" data-icon="pulse"
+          >Checkpoint inference</a
+        >
+        <a href="#studies" data-route="studies" data-icon="layers">Studies</a>
+        <a href="#documents" data-route="documents" data-icon="folder"
+          >Documents</a
+        >
+      </nav>
+      <div class="sidebar-bottom">
+        <a
+          class="source-link"
+          id="source-link"
+          href="https://github.com/Ali-Al-Habsyi/Creation-CCycleI-2-PRIME"
+          target="_blank"
+          rel="noopener"
+        >
+          <span class="source-icon" data-glyph="git"></span
+          ><span
+            ><strong>Research source</strong
+            ><small id="revision">GitHub repository</small></span
+          ><span class="external" data-glyph="external"></span>
+        </a>
+      </div>
+    </aside>
+    <button
+      id="scrim"
+      type="button"
+      aria-label="Close navigation"
+      hidden
+    ></button>
+    <main id="main" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <canvas id="hero-network" aria-hidden="true"></canvas>
+        <div class="hero-copy">
+          <p class="hero-label">
+            <span></span> CREATION ARTIFICIAL INTELLIGENCE
+          </p>
+          <h1 id="hero-title">
+            Creation Construction<br />Cycle <em>PRIME</em>
+          </h1>
+          <p>
+            Explore configurable equilibrium graphs, replay their solvers, and
+            compare held-out inference across the PRIME research suite.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#lab" data-icon-end="arrow"
+              >Open graph lab</a
+            ><a class="button glass" href="#benchmarks" data-icon="chart"
+              >View benchmarks</a
+            >
+          </div>
+        </div>
+        <div class="hero-coordinate" aria-hidden="true">
+          <span></span> EQUILIBRIUM GRAPH <small>x = F(x, u)</small>
+        </div>
+      </section>
+      <noscript
+        ><p class="notice">
+          Enable JavaScript to explore the graph and results.
+          <a href="./assets/prime-integrated-report.pdf"
+            >Read the technical report</a
+          >.
+        </p></noscript
+      >
+      <p id="load-status" class="load-note" role="status">
+        Loading the published research data…
+      </p>
+    </main>
+    <dialog id="detail-dialog" aria-labelledby="detail-title">
+      <div class="dialog-inner">
+        <button
+          class="icon-button dialog-close"
+          type="button"
+          aria-label="Close details"
+          data-glyph="x"
+        ></button>
+        <div id="dialog-content"></div>
+      </div>
+    </dialog>
+  </body>
+</html>

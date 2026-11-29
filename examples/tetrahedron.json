@@ -1,0 +1,567 @@
+{
+  "nodes": [
+    {
+      "id": "LEM1__D1",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "LEM1__e2_1",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "bridge__LOOM_LEM1",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "bridge__LAGIM_LEM1",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "bridge__LEM2_LEM1",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "LEM1__D2",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": "LEM1__e1_2",
+        "op": null,
+        "children": [],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "LOOM__D1",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "LOOM__e3_1",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "bridge__LEM1_LOOM",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "bridge__LAGIM_LOOM",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "bridge__LEM2_LOOM",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "conv",
+      "steps": 3,
+      "encoder_width": 8
+    },
+    {
+      "id": "LOOM__D2",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": "LOOM__e1_2",
+        "op": null,
+        "children": [],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "LOOM__D3",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": "LOOM__e2_3",
+        "op": null,
+        "children": [],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "gru",
+      "steps": 3,
+      "encoder_width": 8
+    },
+    {
+      "id": "LAGIM__D1",
+      "width": 3,
+      "drive": 4,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "LAGIM__e2_1",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "bridge__LEM1_LAGIM",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "bridge__LOOM_LAGIM",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "bridge__LEM2_LAGIM",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "LAGIM__D2",
+      "width": 3,
+      "drive": 4,
+      "tree": {
+        "edge": "LAGIM__e1_2",
+        "op": null,
+        "children": [],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "LEM2__D1",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "LEM2__e2_1",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "bridge__LEM1_LEM2",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "bridge__LOOM_LEM2",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "bridge__LAGIM_LEM2",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "attention",
+      "steps": 3,
+      "encoder_width": 8
+    },
+    {
+      "id": "LEM2__D2",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": "LEM2__e1_2",
+        "op": null,
+        "children": [],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "mlp",
+      "steps": 1,
+      "encoder_width": 8
+    }
+  ],
+  "edges": [
+    {
+      "id": "LEM1__e1_2",
+      "source": "LEM1__D1",
+      "target": "LEM1__D2",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "LEM1__e2_1",
+      "source": "LEM1__D2",
+      "target": "LEM1__D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "LOOM__e1_2",
+      "source": "LOOM__D1",
+      "target": "LOOM__D2",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "LOOM__e2_3",
+      "source": "LOOM__D2",
+      "target": "LOOM__D3",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "LOOM__e3_1",
+      "source": "LOOM__D3",
+      "target": "LOOM__D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "LAGIM__e1_2",
+      "source": "LAGIM__D1",
+      "target": "LAGIM__D2",
+      "width": 3,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "LAGIM__e2_1",
+      "source": "LAGIM__D2",
+      "target": "LAGIM__D1",
+      "width": 3,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "LEM2__e1_2",
+      "source": "LEM2__D1",
+      "target": "LEM2__D2",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "LEM2__e2_1",
+      "source": "LEM2__D2",
+      "target": "LEM2__D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "bridge__LEM1_LOOM",
+      "source": "LEM1__D1",
+      "target": "LOOM__D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.55,
+      "share": null
+    },
+    {
+      "id": "bridge__LEM1_LAGIM",
+      "source": "LEM1__D1",
+      "target": "LAGIM__D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.55,
+      "share": null
+    },
+    {
+      "id": "bridge__LEM1_LEM2",
+      "source": "LEM1__D1",
+      "target": "LEM2__D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.55,
+      "share": null
+    },
+    {
+      "id": "bridge__LOOM_LEM1",
+      "source": "LOOM__D1",
+      "target": "LEM1__D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.55,
+      "share": null
+    },
+    {
+      "id": "bridge__LOOM_LAGIM",
+      "source": "LOOM__D1",
+      "target": "LAGIM__D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.55,
+      "share": null
+    },
+    {
+      "id": "bridge__LOOM_LEM2",
+      "source": "LOOM__D1",
+      "target": "LEM2__D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.55,
+      "share": null
+    },
+    {
+      "id": "bridge__LAGIM_LEM1",
+      "source": "LAGIM__D1",
+      "target": "LEM1__D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.55,
+      "share": null
+    },
+    {
+      "id": "bridge__LAGIM_LOOM",
+      "source": "LAGIM__D1",
+      "target": "LOOM__D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.55,
+      "share": null
+    },
+    {
+      "id": "bridge__LAGIM_LEM2",
+      "source": "LAGIM__D1",
+      "target": "LEM2__D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.55,
+      "share": null
+    },
+    {
+      "id": "bridge__LEM2_LEM1",
+      "source": "LEM2__D1",
+      "target": "LEM1__D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.55,
+      "share": null
+    },
+    {
+      "id": "bridge__LEM2_LOOM",
+      "source": "LEM2__D1",
+      "target": "LOOM__D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.55,
+      "share": null
+    },
+    {
+      "id": "bridge__LEM2_LAGIM",
+      "source": "LEM2__D1",
+      "target": "LAGIM__D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.55,
+      "share": null
+    }
+  ],
+  "name": "tetrahedron",
+  "metadata": {
+    "clusters": {
+      "LEM1": {
+        "D1": "LEM1__D1",
+        "D2": "LEM1__D2"
+      },
+      "LOOM": {
+        "D1": "LOOM__D1",
+        "D2": "LOOM__D2",
+        "D3": "LOOM__D3"
+      },
+      "LAGIM": {
+        "D1": "LAGIM__D1",
+        "D2": "LAGIM__D2"
+      },
+      "LEM2": {
+        "D1": "LEM2__D1",
+        "D2": "LEM2__D2"
+      }
+    },
+    "bridges": 12
+  }
+}

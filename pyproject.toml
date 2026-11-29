@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "creation-ccycle-prime"
+version = "0.1.0"
+description = "Finite supervised and adaptive experiments for Creation Construction Cycle PRIME"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "torch>=2.4,<3"]
+
+[project.optional-dependencies]
+report = ["matplotlib>=3.8,<4"]
+
+[project.scripts]
+creation-prime = "creation_prime.cli:main"
+crossdl = "crossdl.__main__:main"
+prime-solution = "prime_solution.__main__:main"
+prime-team = "prime_team.__main__:main"
+prime-adaptation = "prime_adaptation.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

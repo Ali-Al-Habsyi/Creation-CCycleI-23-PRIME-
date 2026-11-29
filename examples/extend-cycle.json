@@ -1,0 +1,9 @@
+{
+  "add_nodes": [
+    {"id": "station", "width": 3, "drive": 2, "encoder": "linear"}
+  ],
+  "add_links": [
+    {"id": "grid_station", "source": "grid", "target": "station", "width": 2, "hidden": [3]},
+    {"id": "station_ocean", "source": "station", "target": "ocean", "width": 2, "limit": 0.55}
+  ]
+}

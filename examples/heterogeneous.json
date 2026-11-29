@@ -1,0 +1,96 @@
+{
+  "name": "heterogeneous-cycle",
+  "nodes": [
+    {
+      "id": "ocean",
+      "width": 2,
+      "drive": 6,
+      "encoder": "conv",
+      "steps": 3,
+      "tree": {
+        "op": "concat",
+        "children": [
+          {"edge": "atmosphere_ocean", "width": 3, "hidden": [4], "activation": "softsign"},
+          "grid_ocean"
+        ]
+      },
+      "hidden": [5]
+    },
+    {
+      "id": "atmosphere",
+      "width": 3,
+      "drive": 6,
+      "encoder": "attention",
+      "steps": 3,
+      "tree": {
+        "op": "attention",
+        "children": [
+          "ocean_atmosphere",
+          {"op": "gated", "children": ["grid_atmosphere", "grid_atmosphere_parallel"]}
+        ]
+      },
+      "activation": "blend"
+    },
+    {
+      "id": "grid",
+      "width": 2,
+      "drive": 4,
+      "encoder": "gru",
+      "steps": 2,
+      "tree": {"op": "sum", "children": ["ocean_grid", "atmosphere_grid"]},
+      "limit": 0.59
+    }
+  ],
+  "edges": [
+    {
+      "id": "atmosphere_ocean",
+      "source": "atmosphere",
+      "target": "ocean",
+      "width": 2,
+      "hidden": [4]
+    },
+    {
+      "id": "grid_ocean",
+      "source": "grid",
+      "target": "ocean",
+      "width": 3
+    },
+    {
+      "id": "ocean_atmosphere",
+      "source": "ocean",
+      "target": "atmosphere",
+      "width": 2,
+      "hidden": [3],
+      "share": "surface-reading"
+    },
+    {
+      "id": "grid_atmosphere",
+      "source": "grid",
+      "target": "atmosphere",
+      "width": 2,
+      "hidden": [3],
+      "share": "surface-reading"
+    },
+    {
+      "id": "grid_atmosphere_parallel",
+      "source": "grid",
+      "target": "atmosphere",
+      "width": 2,
+      "activation": "softsign"
+    },
+    {
+      "id": "ocean_grid",
+      "source": "ocean",
+      "target": "grid",
+      "width": 2,
+      "limit": 0.55
+    },
+    {
+      "id": "atmosphere_grid",
+      "source": "atmosphere",
+      "target": "grid",
+      "width": 2,
+      "limit": 0.62
+    }
+  ]
+}

@@ -1,0 +1,540 @@
+{
+  "5": {
+    "winner": "dense",
+    "settings": {
+      "budgets": [
+        36,
+        54,
+        86
+      ],
+      "survival_fraction": 0.58,
+      "size_cost": 2e-07,
+      "seed": 179,
+      "learning_rate": 0.019
+    },
+    "rungs": [
+      {
+        "rung": 1,
+        "candidates": [
+          {
+            "name": "clustered",
+            "budget": 36,
+            "validation_mse": 0.01850607618689537,
+            "sizes": {
+              "nodes": 5,
+              "edges": 7,
+              "parameters": 264
+            },
+            "objective": 0.01855887618689537,
+            "selected_step": 36
+          },
+          {
+            "name": "dense",
+            "budget": 36,
+            "validation_mse": 0.02218228578567505,
+            "sizes": {
+              "nodes": 5,
+              "edges": 20,
+              "parameters": 147
+            },
+            "objective": 0.022211685785675048,
+            "selected_step": 36
+          },
+          {
+            "name": "star",
+            "budget": 36,
+            "validation_mse": 0.024819394573569298,
+            "sizes": {
+              "nodes": 5,
+              "edges": 8,
+              "parameters": 134
+            },
+            "objective": 0.024846194573569298,
+            "selected_step": 36
+          },
+          {
+            "name": "paired",
+            "budget": 36,
+            "validation_mse": 0.02574528567492962,
+            "sizes": {
+              "nodes": 5,
+              "edges": 10,
+              "parameters": 86
+            },
+            "objective": 0.025762485674929617,
+            "selected_step": 36
+          },
+          {
+            "name": "local",
+            "budget": 36,
+            "validation_mse": 0.03174545615911484,
+            "sizes": {
+              "nodes": 5,
+              "edges": 0,
+              "parameters": 40
+            },
+            "objective": 0.03175345615911484,
+            "selected_step": 36
+          },
+          {
+            "name": "sparse",
+            "budget": 36,
+            "validation_mse": 0.03610638156533241,
+            "sizes": {
+              "nodes": 5,
+              "edges": 5,
+              "parameters": 100
+            },
+            "objective": 0.03612638156533241,
+            "selected_step": 36
+          }
+        ],
+        "survivors": [
+          "clustered",
+          "dense",
+          "star",
+          "paired"
+        ]
+      },
+      {
+        "rung": 2,
+        "candidates": [
+          {
+            "name": "clustered",
+            "budget": 54,
+            "validation_mse": 0.000251297140493989,
+            "sizes": {
+              "nodes": 5,
+              "edges": 7,
+              "parameters": 264
+            },
+            "objective": 0.000304097140493989,
+            "selected_step": 54
+          },
+          {
+            "name": "dense",
+            "budget": 54,
+            "validation_mse": 0.0008943385910242796,
+            "sizes": {
+              "nodes": 5,
+              "edges": 20,
+              "parameters": 147
+            },
+            "objective": 0.0009237385910242796,
+            "selected_step": 54
+          },
+          {
+            "name": "paired",
+            "budget": 54,
+            "validation_mse": 0.0014946466544643044,
+            "sizes": {
+              "nodes": 5,
+              "edges": 10,
+              "parameters": 86
+            },
+            "objective": 0.0015118466544643044,
+            "selected_step": 54
+          },
+          {
+            "name": "star",
+            "budget": 54,
+            "validation_mse": 0.008033384568989277,
+            "sizes": {
+              "nodes": 5,
+              "edges": 8,
+              "parameters": 134
+            },
+            "objective": 0.008060184568989277,
+            "selected_step": 54
+          }
+        ],
+        "survivors": [
+          "clustered",
+          "dense",
+          "paired"
+        ]
+      },
+      {
+        "rung": 3,
+        "candidates": [
+          {
+            "name": "dense",
+            "budget": 86,
+            "validation_mse": 5.5231019359780475e-05,
+            "sizes": {
+              "nodes": 5,
+              "edges": 20,
+              "parameters": 147
+            },
+            "objective": 8.463101935978047e-05,
+            "selected_step": 80
+          },
+          {
+            "name": "clustered",
+            "budget": 86,
+            "validation_mse": 3.5349439713172615e-05,
+            "sizes": {
+              "nodes": 5,
+              "edges": 7,
+              "parameters": 264
+            },
+            "objective": 8.814943971317261e-05,
+            "selected_step": 86
+          },
+          {
+            "name": "paired",
+            "budget": 86,
+            "validation_mse": 0.0005750510026700795,
+            "sizes": {
+              "nodes": 5,
+              "edges": 10,
+              "parameters": 86
+            },
+            "objective": 0.0005922510026700795,
+            "selected_step": 60
+          }
+        ],
+        "survivors": [
+          "dense",
+          "clustered"
+        ]
+      }
+    ],
+    "held_out_selected": {
+      "mse": 6.038147631671834e-05,
+      "rmse": 0.0077705518669344414,
+      "mae": 0.005527263091228503,
+      "normalized_rmse": 0.018251657447774215,
+      "r2_vs_train_mean": 0.9996668770004091,
+      "measured_coordinates": 2800,
+      "samples": 280
+    },
+    "held_out_candidates_after_their_own_budget": {
+      "sparse": {
+        "mse": 0.035450368807728116,
+        "rmse": 0.1882826832391341,
+        "mae": 0.12208529717056081,
+        "normalized_rmse": 0.4422428543912643,
+        "r2_vs_train_mean": 0.804421257739867,
+        "measured_coordinates": 2800,
+        "samples": 280
+      },
+      "paired": {
+        "mse": 0.0005703557854137494,
+        "rmse": 0.023882122715825523,
+        "mae": 0.016177421907403705,
+        "normalized_rmse": 0.05609489910102316,
+        "r2_vs_train_mean": 0.996853362294846,
+        "measured_coordinates": 2800,
+        "samples": 280
+      },
+      "clustered": {
+        "mse": 3.5916781741395616e-05,
+        "rmse": 0.0059930611327931255,
+        "mae": 0.004164762453687477,
+        "normalized_rmse": 0.01407664484227458,
+        "r2_vs_train_mean": 0.9998018480699845,
+        "measured_coordinates": 2800,
+        "samples": 280
+      },
+      "dense": {
+        "mse": 6.038147631671834e-05,
+        "rmse": 0.0077705518669344414,
+        "mae": 0.005527263091228503,
+        "normalized_rmse": 0.018251657447774215,
+        "r2_vs_train_mean": 0.9996668770004091,
+        "measured_coordinates": 2800,
+        "samples": 280
+      },
+      "local": {
+        "mse": 0.03050842799516618,
+        "rmse": 0.1746666195790317,
+        "mae": 0.13215398600216888,
+        "normalized_rmse": 0.41026111950718613,
+        "r2_vs_train_mean": 0.8316858138207104,
+        "measured_coordinates": 2800,
+        "samples": 280
+      },
+      "star": {
+        "mse": 0.00845496995647732,
+        "rmse": 0.09195091057992477,
+        "mae": 0.06438954117125832,
+        "normalized_rmse": 0.2159764905575224,
+        "r2_vs_train_mean": 0.9533541555264564,
+        "measured_coordinates": 2800,
+        "samples": 280
+      }
+    },
+    "teacher_family": "ring",
+    "test_samples": 280
+  },
+  "8": {
+    "winner": "dense",
+    "settings": {
+      "budgets": [
+        36,
+        54,
+        86
+      ],
+      "survival_fraction": 0.58,
+      "size_cost": 2e-07,
+      "seed": 182,
+      "learning_rate": 0.019
+    },
+    "rungs": [
+      {
+        "rung": 1,
+        "candidates": [
+          {
+            "name": "dense",
+            "budget": 36,
+            "validation_mse": 0.012193859554827213,
+            "sizes": {
+              "nodes": 8,
+              "edges": 56,
+              "parameters": 321
+            },
+            "objective": 0.012258059554827214,
+            "selected_step": 36
+          },
+          {
+            "name": "clustered",
+            "budget": 36,
+            "validation_mse": 0.013499408960342407,
+            "sizes": {
+              "nodes": 8,
+              "edges": 17,
+              "parameters": 626
+            },
+            "objective": 0.013624608960342408,
+            "selected_step": 36
+          },
+          {
+            "name": "star",
+            "budget": 36,
+            "validation_mse": 0.013777602463960648,
+            "sizes": {
+              "nodes": 8,
+              "edges": 14,
+              "parameters": 224
+            },
+            "objective": 0.013822402463960647,
+            "selected_step": 36
+          },
+          {
+            "name": "sparse",
+            "budget": 36,
+            "validation_mse": 0.015542966313660145,
+            "sizes": {
+              "nodes": 8,
+              "edges": 8,
+              "parameters": 160
+            },
+            "objective": 0.015574966313660146,
+            "selected_step": 36
+          },
+          {
+            "name": "paired",
+            "budget": 36,
+            "validation_mse": 0.017588652670383453,
+            "sizes": {
+              "nodes": 8,
+              "edges": 16,
+              "parameters": 134
+            },
+            "objective": 0.017615452670383454,
+            "selected_step": 36
+          },
+          {
+            "name": "local",
+            "budget": 36,
+            "validation_mse": 0.024346625432372093,
+            "sizes": {
+              "nodes": 8,
+              "edges": 0,
+              "parameters": 64
+            },
+            "objective": 0.024359425432372094,
+            "selected_step": 36
+          }
+        ],
+        "survivors": [
+          "dense",
+          "clustered",
+          "star",
+          "sparse"
+        ]
+      },
+      {
+        "rung": 2,
+        "candidates": [
+          {
+            "name": "dense",
+            "budget": 54,
+            "validation_mse": 0.00035845430102199316,
+            "sizes": {
+              "nodes": 8,
+              "edges": 56,
+              "parameters": 321
+            },
+            "objective": 0.00042265430102199315,
+            "selected_step": 54
+          },
+          {
+            "name": "clustered",
+            "budget": 54,
+            "validation_mse": 0.0010725145693868399,
+            "sizes": {
+              "nodes": 8,
+              "edges": 17,
+              "parameters": 626
+            },
+            "objective": 0.0011977145693868399,
+            "selected_step": 54
+          },
+          {
+            "name": "sparse",
+            "budget": 54,
+            "validation_mse": 0.0027427112217992544,
+            "sizes": {
+              "nodes": 8,
+              "edges": 8,
+              "parameters": 160
+            },
+            "objective": 0.0027747112217992543,
+            "selected_step": 54
+          },
+          {
+            "name": "star",
+            "budget": 54,
+            "validation_mse": 0.00455458601936698,
+            "sizes": {
+              "nodes": 8,
+              "edges": 14,
+              "parameters": 224
+            },
+            "objective": 0.00459938601936698,
+            "selected_step": 54
+          }
+        ],
+        "survivors": [
+          "dense",
+          "clustered",
+          "sparse"
+        ]
+      },
+      {
+        "rung": 3,
+        "candidates": [
+          {
+            "name": "dense",
+            "budget": 86,
+            "validation_mse": 7.408871897496283e-05,
+            "sizes": {
+              "nodes": 8,
+              "edges": 56,
+              "parameters": 321
+            },
+            "objective": 0.00013828871897496282,
+            "selected_step": 86
+          },
+          {
+            "name": "clustered",
+            "budget": 86,
+            "validation_mse": 7.97621687524952e-05,
+            "sizes": {
+              "nodes": 8,
+              "edges": 17,
+              "parameters": 626
+            },
+            "objective": 0.0002049621687524952,
+            "selected_step": 86
+          },
+          {
+            "name": "sparse",
+            "budget": 86,
+            "validation_mse": 0.002673356793820858,
+            "sizes": {
+              "nodes": 8,
+              "edges": 8,
+              "parameters": 160
+            },
+            "objective": 0.002705356793820858,
+            "selected_step": 60
+          }
+        ],
+        "survivors": [
+          "dense",
+          "clustered"
+        ]
+      }
+    ],
+    "held_out_selected": {
+      "mse": 6.99145046593628e-05,
+      "rmse": 0.008361489380449083,
+      "mae": 0.006028787192963137,
+      "normalized_rmse": 0.021730342860755956,
+      "r2_vs_train_mean": 0.999527792199154,
+      "measured_coordinates": 4480,
+      "samples": 280
+    },
+    "held_out_candidates_after_their_own_budget": {
+      "sparse": {
+        "mse": 0.0027149833277531365,
+        "rmse": 0.05210550189522347,
+        "mae": 0.032584698143000426,
+        "normalized_rmse": 0.13541492066741856,
+        "r2_vs_train_mean": 0.9816627992606367,
+        "measured_coordinates": 4480,
+        "samples": 280
+      },
+      "paired": {
+        "mse": 0.01728437454415414,
+        "rmse": 0.13147005189074104,
+        "mae": 0.0904621695976987,
+        "normalized_rmse": 0.341672299457461,
+        "r2_vs_train_mean": 0.883260039783451,
+        "measured_coordinates": 4480,
+        "samples": 280
+      },
+      "clustered": {
+        "mse": 7.862333783771075e-05,
+        "rmse": 0.00886698019833758,
+        "mae": 0.006244198810626196,
+        "normalized_rmse": 0.023044042883070767,
+        "r2_vs_train_mean": 0.9994689720876032,
+        "measured_coordinates": 4480,
+        "samples": 280
+      },
+      "dense": {
+        "mse": 6.99145046593628e-05,
+        "rmse": 0.008361489380449083,
+        "mae": 0.006028787192963137,
+        "normalized_rmse": 0.021730342860755956,
+        "r2_vs_train_mean": 0.999527792199154,
+        "measured_coordinates": 4480,
+        "samples": 280
+      },
+      "local": {
+        "mse": 0.024715318490832302,
+        "rmse": 0.15721106351282121,
+        "mae": 0.12001752991958971,
+        "normalized_rmse": 0.408569592831822,
+        "r2_vs_train_mean": 0.8330708878132391,
+        "measured_coordinates": 4480,
+        "samples": 280
+      },
+      "star": {
+        "mse": 0.00442808572479291,
+        "rmse": 0.0665438631640282,
+        "mae": 0.046890606936618236,
+        "normalized_rmse": 0.17293820467136656,
+        "r2_vs_train_mean": 0.9700923773650445,
+        "measured_coordinates": 4480,
+        "samples": 280
+      }
+    },
+    "teacher_family": "clustered",
+    "test_samples": 280
+  }
+}
