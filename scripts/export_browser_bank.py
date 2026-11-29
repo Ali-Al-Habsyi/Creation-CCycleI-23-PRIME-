@@ -37,6 +37,11 @@ def configurations(root: Path):
 def packet(checkpoint: Path, seed: int) -> dict:
     original = load(checkpoint)
     splits = synthetic(original.graph, seed + 3000, seed + 8000, sizes=(880, 160, 320))
+    return packet_from_splits(original, splits, seed)
+
+
+@torch.no_grad()
+def packet_from_splits(original, splits, seed: int) -> dict:
     data = splits.test
     original_eval = infer(original, data.drives)
     model = original.double()
@@ -66,7 +71,10 @@ def packet(checkpoint: Path, seed: int) -> dict:
 
 
 def audit_drive_set(checkpoint: Path, runner: Path, formula: Path, seed: int) -> tuple[dict, list, list]:
-    supplied = packet(checkpoint, seed)
+    return compare_packet(checkpoint.stem, runner, formula, packet(checkpoint, seed))
+
+
+def compare_packet(name: str, runner: Path, formula: Path, supplied: dict) -> tuple[dict, list, list]:
     compared = subprocess.run(
         ["node", str(runner), str(formula)], input=json.dumps(supplied), text=True,
         capture_output=True, check=True,
@@ -77,7 +85,7 @@ def audit_drive_set(checkpoint: Path, runner: Path, formula: Path, seed: int) ->
     worst_map = max(row["max_one_step_delta"] for row in scenarios)
     worst_observed = max(result["conditioned"])
     if max(worst_state, worst_map, worst_observed) > PARITY_LIMIT:
-        raise RuntimeError(f"Parity tolerance exceeded at {checkpoint.stem}: {worst_state}, {worst_map}, {worst_observed}")
+        raise RuntimeError(f"Parity tolerance exceeded at {name}: {worst_state}, {worst_map}, {worst_observed}")
     nrmse = math.sqrt(sum(row["mse"] for row in scenarios) / sum(row["baseline_mse"] for row in scenarios))
     audit = {
         "scenarios": len(scenarios), "clamped_scenarios": len(result["conditioned"]),

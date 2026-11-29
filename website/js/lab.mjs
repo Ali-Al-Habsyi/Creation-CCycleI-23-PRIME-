@@ -1,4 +1,4 @@
-import { $, escape, format, heading, icon, select } from "./ui.mjs?v=3";
+import { $, escape, format, heading, icon, select } from "./ui.mjs?v=4";
 import {
   generated,
   createSolver,
@@ -7,7 +7,7 @@ import {
   residual,
   TOLERANCE,
 } from "./solver.mjs";
-import { network, trend } from "./art.mjs?v=3";
+import { network, trend } from "./art.mjs?v=4";
 
 const patterns = [
   ["ring", "Custom ring"],

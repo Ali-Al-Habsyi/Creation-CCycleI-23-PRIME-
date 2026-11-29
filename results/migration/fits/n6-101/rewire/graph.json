@@ -1,0 +1,385 @@
+{
+  "nodes": [
+    {
+      "id": "D1",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "e2_1",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "e6_1",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D2",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": null,
+            "op": "concat",
+            "children": [
+              {
+                "edge": "e3_2",
+                "op": null,
+                "children": [],
+                "width": null,
+                "hidden": [],
+                "activation": "tanh",
+                "limit": 0.98
+              }
+            ],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "skip2",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D3",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "e2_3",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "e4_3",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D4",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "e3_4",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "e5_4",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D5",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": null,
+            "op": "concat",
+            "children": [
+              {
+                "edge": "e6_5",
+                "op": null,
+                "children": [],
+                "width": null,
+                "hidden": [],
+                "activation": "tanh",
+                "limit": 0.98
+              }
+            ],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "skip5",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D6",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "e1_6",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "e5_6",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1_6",
+      "source": "D1",
+      "target": "D6",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e2_1",
+      "source": "D2",
+      "target": "D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e2_3",
+      "source": "D2",
+      "target": "D3",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e3_2",
+      "source": "D3",
+      "target": "D2",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e3_4",
+      "source": "D3",
+      "target": "D4",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e4_3",
+      "source": "D4",
+      "target": "D3",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e5_4",
+      "source": "D5",
+      "target": "D4",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e5_6",
+      "source": "D5",
+      "target": "D6",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e6_1",
+      "source": "D6",
+      "target": "D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e6_5",
+      "source": "D6",
+      "target": "D5",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "skip2",
+      "source": "D4",
+      "target": "D2",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "skip5",
+      "source": "D2",
+      "target": "D5",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    }
+  ],
+  "name": "rewire-6",
+  "metadata": {
+    "pattern": "bidirectional",
+    "aggregation": "concat"
+  }
+}

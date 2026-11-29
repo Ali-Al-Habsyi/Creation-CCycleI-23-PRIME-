@@ -9,25 +9,27 @@ import {
   link,
   select,
   table,
-} from "./ui.mjs?v=3";
-import { benchmarkChart, hero, network } from "./art.mjs?v=3";
+} from "./ui.mjs?v=4";
+import { benchmarkChart, hero, network } from "./art.mjs?v=4";
 import { groupBy } from "./solver.mjs";
-import { showLab } from "./lab.mjs?v=3";
-import { showCheckpoints } from "./checkpoint-view.mjs";
+import { showLab } from "./lab.mjs?v=4";
+import { showCheckpoints } from "./checkpoint-view.mjs?v=4";
+import { showMigration } from "./migration-view.mjs";
 import {
   benchmarkKey,
   chartFrame,
   keyField,
   names,
   showBenchmark,
-} from "./benchmark.mjs?v=3";
-import { figure, proposals, studyCards } from "./studies.mjs?v=3";
+} from "./benchmark.mjs?v=4";
+import { figure, proposals, studyCards } from "./studies.mjs?v=4";
 
 const routeNames = {
   overview: "Overview",
   lab: "Graph lab",
   checkpoints: "Checkpoint inference",
   matrix: "Topology matrix",
+  migration: "Topology migration",
   benchmarks: "Benchmarks",
   studies: "Studies",
   documents: "Documents",
@@ -201,7 +203,7 @@ function overview(data, base) {
         <div class="panel-footer"><span>Inspect a node in the graph lab</span><a class="inline-link" id="preview-open" href="#lab/${preview}">Open graph lab${icon("arrow")}</a></div>
       </section>
     </div>
-    <section class="lower-section panel"><div class="panel-head"><div><h2>Fitted checkpoints and new topology results</h2><p>Run the trained models or compare the new 12-fit star and acyclic study.</p></div></div><div class="panel-body dialog-actions">${link("#checkpoints", "Run a checkpoint", "button primary", "play")}${link("#matrix", "Explore the topology matrix", "button outline", "chart")}</div></section>
+    <section class="lower-section panel"><div class="panel-head"><div><h2>Fitted checkpoints and new topology results</h2><p>Run the trained models, compare the topology matrix, or explore adaptation after graph edits.</p></div></div><div class="panel-body dialog-actions">${link("#checkpoints", "Run a checkpoint", "button primary", "play")}${link("#matrix", "Explore the topology matrix", "button outline", "chart")}${link("#migration", "Compare migration methods", "button outline", "layers")}</div></section>
     <section class="lower-section" aria-labelledby="highlight-heading"><div class="lower-heading"><h2 id="highlight-heading">Research studies</h2>${link("#studies", "View all studies")}</div>
       <div class="evidence-grid">${highlighted.map(([id, tag, title, description]) => `<a class="evidence-card" href="#studies/${id}"><span class="category">${tag.toUpperCase()}</span><h3>${escape(title)}</h3><p>${escape(description)}</p><span class="inline-link">View study${icon("arrow")}</span></a>`).join("")}</div>
     </section>
@@ -347,6 +349,13 @@ function documents(data, base) {
       category: "Data and code",
     },
     {
+      title: "Cycle 22 integrated report",
+      desc: "Original benchmark, topology matrix and cross-runtime validation.",
+      type: "PDF",
+      url: "./assets/prime-integrated-report.pdf",
+      category: "Data and code",
+    },
+    {
       title: "Research code and model checkpoints",
       desc: "PyTorch graph models, experiments, documentation, and saved weights.",
       type: "GitHub",
@@ -369,7 +378,7 @@ function documents(data, base) {
       "Read the original proposals and inspect the evidence and source behind the site.",
     ) +
     `
-    <article class="doc-feature"><div><h2>Creation Construction Cycle PRIME</h2><p>Integrated technical report with the original studies, topology matrix, and browser solver audit.</p></div><a class="button glass" href="./assets/prime-integrated-report.pdf" target="_blank" rel="noopener">${icon("file")}Open technical report${icon("external")}</a></article>
+    <article class="doc-feature"><div><h2>Creation Construction Cycle PRIME</h2><p>Technical report with the original studies, topology matrix, and checkpoint migration evidence.</p></div><a class="button glass" href="./assets/prime-migration-report.pdf" target="_blank" rel="noopener">${icon("file")}Open technical report${icon("external")}</a></article>
     <div class="filter-bar"><div class="chips" aria-label="Document categories">${["All", "Proposals", "Data and code"].map((key) => `<button class="chip" type="button" data-doc-filter="${key}" aria-pressed="${key === category}">${key}</button>`).join("")}</div>
       <label class="search-wrap">${icon("search")}<input class="search-input" id="doc-search" type="search" aria-label="Search documents" placeholder="Search documents"></label></div>
     <p id="doc-status" class="visually-hidden" role="status"></p><div class="doc-list" id="doc-list"></div>${footer()}`;
@@ -460,6 +469,7 @@ function bootstrap(data) {
     else if (selected === "checkpoints")
       dispose = showCheckpoints(main, detail);
     else if (selected === "matrix") dispose = topologyMatrix(showDialog);
+    else if (selected === "migration") dispose = showMigration(main);
     else if (selected === "benchmarks")
       dispose = showBenchmark(main, data, showDialog, base);
     else if (selected === "studies") {
@@ -489,5 +499,5 @@ try {
   const status = $("#load-status");
   if (status)
     status.innerHTML =
-      'The interactive data could not load. <a href="./assets/prime-integrated-report.pdf">Open the technical report</a>.';
+      'The interactive data could not load. <a href="./assets/prime-migration-report.pdf">Open the technical report</a>.';
 }

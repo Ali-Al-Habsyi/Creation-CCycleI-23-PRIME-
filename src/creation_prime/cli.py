@@ -35,6 +35,7 @@ from .solve import Clamped, SolverOptions, infer
 from .topology import PATTERNS, describe, make_graph, promoted_graph
 from .training import Training, predict, train
 from .transfigure import Switching, experiment as switching
+from .transplant import transplant
 
 
 def print_record(data: dict) -> None:
@@ -71,6 +72,21 @@ def _edit(args) -> None:
     modified = apply(graph, Edit.read(input_read(args.edits)), args.name)
     graph_file(args.output, modified)
     print_record(changes(graph, modified))
+
+
+def _transplant(args) -> None:
+    if args.seed < 0 or args.output.resolve() == args.report.resolve():
+        raise ValueError("Use a nonnegative seed and separate checkpoint and report paths")
+    parent = load(args.checkpoint)
+    graph = Graph.load(args.graph)
+    torch.manual_seed(args.seed)
+    dtype = next(parent.parameters()).dtype
+    model = Crystal(graph).to(dtype=dtype)
+    report = {"change": changes(parent.graph, graph),
+              "initialization": transplant(parent, model, preserve_channels=not args.strict)}
+    save(args.output, model)
+    json_file(args.report, report)
+    print_record(report)
 
 
 def _promote(args) -> None:
@@ -373,6 +389,15 @@ def parser() -> argparse.ArgumentParser:
     modify.add_argument("--name")
     add_common_output(modify)
     modify.set_defaults(run=_edit)
+
+    migrate = commands.add_parser("transplant", help="Initialize an edited graph from a learned checkpoint")
+    migrate.add_argument("checkpoint", type=Path)
+    migrate.add_argument("graph", type=Path)
+    migrate.add_argument("--report", type=Path, required=True)
+    migrate.add_argument("--seed", type=int, default=7)
+    migrate.add_argument("--strict", action="store_true", help="Keep only entirely unchanged modules")
+    add_common_output(migrate)
+    migrate.set_defaults(run=_transplant)
 
     promote = commands.add_parser("promote", help="Represent each interlink as a data node")
     promote.add_argument("graph", type=Path)

@@ -1714,3 +1714,43 @@ tr:last-child td {
 #fitted-status {
   min-height: 2.8em;
 }
+
+.migration-bars {
+  display: grid;
+  gap: 11px;
+  margin: 13px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.migration-score {
+  display: grid;
+  grid-template-columns: minmax(95px, 150px) minmax(0, 1fr) 54px;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  font-size: 12px;
+}
+.score-track {
+  display: block;
+  height: 12px;
+  border-radius: 4px;
+  background: var(--raised);
+  overflow: hidden;
+}
+.score-track > span {
+  display: block;
+  height: 100%;
+  background: var(--violet);
+}
+.migration-score.cold .score-track > span {
+  background: var(--sub);
+}
+.migration-score.aligned .score-track > span {
+  background: var(--mint);
+}
+.migration-score.aligned strong {
+  color: var(--mint);
+}
+.migration-table {
+  margin-top: 10px;
+}

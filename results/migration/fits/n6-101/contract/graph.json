@@ -1,0 +1,211 @@
+{
+  "nodes": [
+    {
+      "id": "D1",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "e2_1",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "e6_1",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D2",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "e1_2",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D4",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": "bridge2",
+        "op": null,
+        "children": [],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D6",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": null,
+            "op": "concat",
+            "children": [
+              {
+                "edge": "e1_6",
+                "op": null,
+                "children": [],
+                "width": null,
+                "hidden": [],
+                "activation": "tanh",
+                "limit": 0.98
+              }
+            ],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "bridge4",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1_2",
+      "source": "D1",
+      "target": "D2",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e1_6",
+      "source": "D1",
+      "target": "D6",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e2_1",
+      "source": "D2",
+      "target": "D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e6_1",
+      "source": "D6",
+      "target": "D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "bridge2",
+      "source": "D2",
+      "target": "D4",
+      "width": 2,
+      "hidden": [
+        3
+      ],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "bridge4",
+      "source": "D4",
+      "target": "D6",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    }
+  ],
+  "name": "contract-6",
+  "metadata": {
+    "pattern": "bidirectional",
+    "aggregation": "concat"
+  }
+}

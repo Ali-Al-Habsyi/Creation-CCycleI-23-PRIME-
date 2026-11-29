@@ -1,0 +1,659 @@
+{
+  "cases": 12,
+  "held_out_scenarios": 3840,
+  "adjusted_comparisons": 24,
+  "significant_wins": {
+    "cold": 12,
+    "strict": 12
+  },
+  "qualified_cases": 12,
+  "aligned_nrmse_range": [
+    0.003310138162318169,
+    0.019940016989656518
+  ],
+  "largest_aligned_upper95": 0.020856569803422584,
+  "mean_nrmse_by_method": {
+    "cold": 0.04743141694988433,
+    "strict": 0.012737432122001758,
+    "aligned": 0.010789475932170783
+  },
+  "trainable_scalars": 8832,
+  "aligned_trainable_scalars": 2944,
+  "smallest_absolute_move": 4.26173210144043e-06,
+  "donor_audit": [
+    {
+      "seed": 101,
+      "nodes": 6,
+      "scalars": 180,
+      "changed_scalars": 180,
+      "nonzero_scalars": 180,
+      "min_absolute_move": 0.0013765320181846619
+    },
+    {
+      "seed": 127,
+      "nodes": 6,
+      "scalars": 180,
+      "changed_scalars": 180,
+      "nonzero_scalars": 180,
+      "min_absolute_move": 0.005405724048614502
+    },
+    {
+      "seed": 101,
+      "nodes": 10,
+      "scalars": 300,
+      "changed_scalars": 300,
+      "nonzero_scalars": 300,
+      "min_absolute_move": 0.00316615030169487
+    },
+    {
+      "seed": 127,
+      "nodes": 10,
+      "scalars": 300,
+      "changed_scalars": 300,
+      "nonzero_scalars": 300,
+      "min_absolute_move": 0.0018157921731472015
+    }
+  ],
+  "fit_audits": [
+    {
+      "case": "expand-6-101",
+      "methods": {
+        "cold": {
+          "post_transfer": {
+            "scalars": 265,
+            "changed_scalars": 265,
+            "nonzero_scalars": 265,
+            "min_absolute_move": 0.006736345589160919
+          },
+          "cold": {
+            "scalars": 265,
+            "changed_scalars": 265,
+            "nonzero_scalars": 265,
+            "min_absolute_move": 0.006736345589160919
+          },
+          "sha256": "5fce5c5b4315cd8c40da45877fd6998c7306ec604423a1b85001b975c7af26f8"
+        },
+        "strict": {
+          "post_transfer": {
+            "scalars": 265,
+            "changed_scalars": 265,
+            "nonzero_scalars": 265,
+            "min_absolute_move": 6.519444286823273e-05
+          },
+          "cold": {
+            "scalars": 265,
+            "changed_scalars": 265,
+            "nonzero_scalars": 265,
+            "min_absolute_move": 0.0003892630338668823
+          },
+          "sha256": "e37995e167494f38440ee9aa0e6a207e14f3ae59574129b30d409e6bfb2cdfe7"
+        },
+        "aligned": {
+          "post_transfer": {
+            "scalars": 265,
+            "changed_scalars": 265,
+            "nonzero_scalars": 265,
+            "min_absolute_move": 9.148567914962769e-05
+          },
+          "cold": {
+            "scalars": 265,
+            "changed_scalars": 265,
+            "nonzero_scalars": 265,
+            "min_absolute_move": 0.001041710376739502
+          },
+          "sha256": "47a90f63533b9012a1dcd9ffa26208adc2edd331567c45d27db40bf0f9c0fddb"
+        }
+      }
+    },
+    {
+      "case": "contract-6-101",
+      "methods": {
+        "cold": {
+          "post_transfer": {
+            "scalars": 111,
+            "changed_scalars": 111,
+            "nonzero_scalars": 111,
+            "min_absolute_move": 0.00716206431388855
+          },
+          "cold": {
+            "scalars": 111,
+            "changed_scalars": 111,
+            "nonzero_scalars": 111,
+            "min_absolute_move": 0.00716206431388855
+          },
+          "sha256": "1ab65a259c5d9e80c983f5f09d7b1a4804996620029fbf6ed5141c4130973ad4"
+        },
+        "strict": {
+          "post_transfer": {
+            "scalars": 111,
+            "changed_scalars": 111,
+            "nonzero_scalars": 111,
+            "min_absolute_move": 1.2725591659545898e-05
+          },
+          "cold": {
+            "scalars": 111,
+            "changed_scalars": 111,
+            "nonzero_scalars": 111,
+            "min_absolute_move": 0.0014216937124729156
+          },
+          "sha256": "ce3eed7c985c68b88cc9c5e5acfcc1c68af4bb484661c7c7d2b8e86c46249388"
+        },
+        "aligned": {
+          "post_transfer": {
+            "scalars": 111,
+            "changed_scalars": 111,
+            "nonzero_scalars": 111,
+            "min_absolute_move": 0.00013384222984313965
+          },
+          "cold": {
+            "scalars": 111,
+            "changed_scalars": 111,
+            "nonzero_scalars": 111,
+            "min_absolute_move": 0.0003575554583221674
+          },
+          "sha256": "ae13d221b0d2116134a4a6b5d8bfc8ad6121256013838d6bf8bca1abaa62b53e"
+        }
+      }
+    },
+    {
+      "case": "rewire-6-101",
+      "methods": {
+        "cold": {
+          "post_transfer": {
+            "scalars": 180,
+            "changed_scalars": 180,
+            "nonzero_scalars": 180,
+            "min_absolute_move": 0.0028075361624360085
+          },
+          "cold": {
+            "scalars": 180,
+            "changed_scalars": 180,
+            "nonzero_scalars": 180,
+            "min_absolute_move": 0.0028075361624360085
+          },
+          "sha256": "d857693a71f762ea72e826c3970d580a6683f2211bf9a000d5e3784e8d9f6621"
+        },
+        "strict": {
+          "post_transfer": {
+            "scalars": 180,
+            "changed_scalars": 180,
+            "nonzero_scalars": 180,
+            "min_absolute_move": 0.0007080733776092529
+          },
+          "cold": {
+            "scalars": 180,
+            "changed_scalars": 180,
+            "nonzero_scalars": 180,
+            "min_absolute_move": 0.002358540892601013
+          },
+          "sha256": "50f4f676066aec027384da5f8e5583116b89cdb424d1dbb38cccd4c988adbe20"
+        },
+        "aligned": {
+          "post_transfer": {
+            "scalars": 180,
+            "changed_scalars": 180,
+            "nonzero_scalars": 180,
+            "min_absolute_move": 0.0002563595771789551
+          },
+          "cold": {
+            "scalars": 180,
+            "changed_scalars": 180,
+            "nonzero_scalars": 180,
+            "min_absolute_move": 0.0017105340957641602
+          },
+          "sha256": "1ad0b65f10bc8edc9f4273cea5f9022ff63330141917825c0b96bff97a59addc"
+        }
+      }
+    },
+    {
+      "case": "expand-6-127",
+      "methods": {
+        "cold": {
+          "post_transfer": {
+            "scalars": 265,
+            "changed_scalars": 265,
+            "nonzero_scalars": 265,
+            "min_absolute_move": 0.0019187591969966888
+          },
+          "cold": {
+            "scalars": 265,
+            "changed_scalars": 265,
+            "nonzero_scalars": 265,
+            "min_absolute_move": 0.0019187591969966888
+          },
+          "sha256": "ac4ef674e3aabcaff05c0b24e56148217a938a7e648a7516c9f7efd6dd98e6d6"
+        },
+        "strict": {
+          "post_transfer": {
+            "scalars": 265,
+            "changed_scalars": 265,
+            "nonzero_scalars": 265,
+            "min_absolute_move": 1.8149614334106445e-05
+          },
+          "cold": {
+            "scalars": 265,
+            "changed_scalars": 265,
+            "nonzero_scalars": 265,
+            "min_absolute_move": 0.0035561025142669678
+          },
+          "sha256": "30c66963a3366ca220677633c792b34de77ed6dbdfd3bd06edc9af21bc953a55"
+        },
+        "aligned": {
+          "post_transfer": {
+            "scalars": 265,
+            "changed_scalars": 265,
+            "nonzero_scalars": 265,
+            "min_absolute_move": 1.7255544662475586e-05
+          },
+          "cold": {
+            "scalars": 265,
+            "changed_scalars": 265,
+            "nonzero_scalars": 265,
+            "min_absolute_move": 0.003584638237953186
+          },
+          "sha256": "c9374038900c38abe04c0e269116e38c6f3cfbbb9c3c95d9957f5bfc1933e164"
+        }
+      }
+    },
+    {
+      "case": "contract-6-127",
+      "methods": {
+        "cold": {
+          "post_transfer": {
+            "scalars": 111,
+            "changed_scalars": 111,
+            "nonzero_scalars": 111,
+            "min_absolute_move": 0.0026715341955423355
+          },
+          "cold": {
+            "scalars": 111,
+            "changed_scalars": 111,
+            "nonzero_scalars": 111,
+            "min_absolute_move": 0.0026715341955423355
+          },
+          "sha256": "f26868f7822fa5be294c087f1d99b1d1e46d5e65774984323fff939916d2cdbf"
+        },
+        "strict": {
+          "post_transfer": {
+            "scalars": 111,
+            "changed_scalars": 111,
+            "nonzero_scalars": 111,
+            "min_absolute_move": 0.000138014554977417
+          },
+          "cold": {
+            "scalars": 111,
+            "changed_scalars": 111,
+            "nonzero_scalars": 111,
+            "min_absolute_move": 0.0011229515075683594
+          },
+          "sha256": "c4ce082763b6c1f8ea28ffb4ec63de1c3eb36ea12f8b65f90eeb63ae8f5a2c89"
+        },
+        "aligned": {
+          "post_transfer": {
+            "scalars": 111,
+            "changed_scalars": 111,
+            "nonzero_scalars": 111,
+            "min_absolute_move": 0.00016292929649353027
+          },
+          "cold": {
+            "scalars": 111,
+            "changed_scalars": 111,
+            "nonzero_scalars": 111,
+            "min_absolute_move": 0.0011332035064697266
+          },
+          "sha256": "4d9fbf00c4c82085bead620d5463a588afce4c74a8dda193d88683a15401bd27"
+        }
+      }
+    },
+    {
+      "case": "rewire-6-127",
+      "methods": {
+        "cold": {
+          "post_transfer": {
+            "scalars": 180,
+            "changed_scalars": 180,
+            "nonzero_scalars": 180,
+            "min_absolute_move": 0.0012877285480499268
+          },
+          "cold": {
+            "scalars": 180,
+            "changed_scalars": 180,
+            "nonzero_scalars": 180,
+            "min_absolute_move": 0.0012877285480499268
+          },
+          "sha256": "258c366f0849adb42dd038249c2ea0ce924f39be6d9fdd17c6a40ad174cd3c56"
+        },
+        "strict": {
+          "post_transfer": {
+            "scalars": 180,
+            "changed_scalars": 180,
+            "nonzero_scalars": 180,
+            "min_absolute_move": 0.00035734474658966064
+          },
+          "cold": {
+            "scalars": 180,
+            "changed_scalars": 180,
+            "nonzero_scalars": 180,
+            "min_absolute_move": 0.00414086552336812
+          },
+          "sha256": "85ec82d4c4b7c48a9d08f8a68502f64d5bbba586ac83ee94be0a691e2e2e3e2d"
+        },
+        "aligned": {
+          "post_transfer": {
+            "scalars": 180,
+            "changed_scalars": 180,
+            "nonzero_scalars": 180,
+            "min_absolute_move": 0.00032898783683776855
+          },
+          "cold": {
+            "scalars": 180,
+            "changed_scalars": 180,
+            "nonzero_scalars": 180,
+            "min_absolute_move": 0.003353796899318695
+          },
+          "sha256": "9d162fe3712d9a2d53d726807d8e5b76e4e4509595bdcf1e9500cfc4113d8f38"
+        }
+      }
+    },
+    {
+      "case": "expand-10-101",
+      "methods": {
+        "cold": {
+          "post_transfer": {
+            "scalars": 385,
+            "changed_scalars": 385,
+            "nonzero_scalars": 385,
+            "min_absolute_move": 3.8877129554748535e-05
+          },
+          "cold": {
+            "scalars": 385,
+            "changed_scalars": 385,
+            "nonzero_scalars": 385,
+            "min_absolute_move": 3.8877129554748535e-05
+          },
+          "sha256": "21177cecc206d2ec5411113515684407c87e113ad5444c29226d34547002d9a3"
+        },
+        "strict": {
+          "post_transfer": {
+            "scalars": 385,
+            "changed_scalars": 385,
+            "nonzero_scalars": 385,
+            "min_absolute_move": 9.578466415405273e-05
+          },
+          "cold": {
+            "scalars": 385,
+            "changed_scalars": 385,
+            "nonzero_scalars": 385,
+            "min_absolute_move": 0.0025780797004699707
+          },
+          "sha256": "aa97139f76c78a92c2944cccf3f85974242f930e1860f7a113c886f091eadf7c"
+        },
+        "aligned": {
+          "post_transfer": {
+            "scalars": 385,
+            "changed_scalars": 385,
+            "nonzero_scalars": 385,
+            "min_absolute_move": 0.00010639429092407227
+          },
+          "cold": {
+            "scalars": 385,
+            "changed_scalars": 385,
+            "nonzero_scalars": 385,
+            "min_absolute_move": 0.0013379473239183426
+          },
+          "sha256": "1027584904521562e4579d5a8f770836269c527f9fe1118b2c6a378d92846381"
+        }
+      }
+    },
+    {
+      "case": "contract-10-101",
+      "methods": {
+        "cold": {
+          "post_transfer": {
+            "scalars": 231,
+            "changed_scalars": 231,
+            "nonzero_scalars": 231,
+            "min_absolute_move": 0.00022510439157485962
+          },
+          "cold": {
+            "scalars": 231,
+            "changed_scalars": 231,
+            "nonzero_scalars": 231,
+            "min_absolute_move": 0.00022510439157485962
+          },
+          "sha256": "fd31091e9d0bab50f978a4f8307509dade8c04604f7618e88543e4b8227b4366"
+        },
+        "strict": {
+          "post_transfer": {
+            "scalars": 231,
+            "changed_scalars": 231,
+            "nonzero_scalars": 231,
+            "min_absolute_move": 1.8030405044555664e-05
+          },
+          "cold": {
+            "scalars": 231,
+            "changed_scalars": 231,
+            "nonzero_scalars": 231,
+            "min_absolute_move": 0.0011875927448272705
+          },
+          "sha256": "5c153c950644213ae8bdb11c3c2971a11c00c0a23125b5cc6a245950cd2a05d6"
+        },
+        "aligned": {
+          "post_transfer": {
+            "scalars": 231,
+            "changed_scalars": 231,
+            "nonzero_scalars": 231,
+            "min_absolute_move": 4.26173210144043e-06
+          },
+          "cold": {
+            "scalars": 231,
+            "changed_scalars": 231,
+            "nonzero_scalars": 231,
+            "min_absolute_move": 0.0012049674987792969
+          },
+          "sha256": "57d67e60d477932e4a849d5eb3df481ac542b17c3b97bf53fe93ed2b684d69e2"
+        }
+      }
+    },
+    {
+      "case": "rewire-10-101",
+      "methods": {
+        "cold": {
+          "post_transfer": {
+            "scalars": 300,
+            "changed_scalars": 300,
+            "nonzero_scalars": 300,
+            "min_absolute_move": 0.001142837107181549
+          },
+          "cold": {
+            "scalars": 300,
+            "changed_scalars": 300,
+            "nonzero_scalars": 300,
+            "min_absolute_move": 0.001142837107181549
+          },
+          "sha256": "eb249656e7018142197d155763c28e7755908c73a607f17a862a44446740dcb7"
+        },
+        "strict": {
+          "post_transfer": {
+            "scalars": 300,
+            "changed_scalars": 300,
+            "nonzero_scalars": 300,
+            "min_absolute_move": 5.561113357543945e-05
+          },
+          "cold": {
+            "scalars": 300,
+            "changed_scalars": 300,
+            "nonzero_scalars": 300,
+            "min_absolute_move": 0.003948993980884552
+          },
+          "sha256": "413278c537f972e85510e96943f3bb7a35d2e134f926cde6f38345b4ed2d3390"
+        },
+        "aligned": {
+          "post_transfer": {
+            "scalars": 300,
+            "changed_scalars": 300,
+            "nonzero_scalars": 300,
+            "min_absolute_move": 5.8531761169433594e-05
+          },
+          "cold": {
+            "scalars": 300,
+            "changed_scalars": 300,
+            "nonzero_scalars": 300,
+            "min_absolute_move": 0.003950491547584534
+          },
+          "sha256": "47f2646df26de1a2defa28d852efc880e360c19ca87401cd460bbfdc93698956"
+        }
+      }
+    },
+    {
+      "case": "expand-10-127",
+      "methods": {
+        "cold": {
+          "post_transfer": {
+            "scalars": 385,
+            "changed_scalars": 385,
+            "nonzero_scalars": 385,
+            "min_absolute_move": 0.0009109005331993103
+          },
+          "cold": {
+            "scalars": 385,
+            "changed_scalars": 385,
+            "nonzero_scalars": 385,
+            "min_absolute_move": 0.0009109005331993103
+          },
+          "sha256": "bbb12552ac403d8a91bd50090a6a17fd1b12d3cec342182a53b7bb0098e409d6"
+        },
+        "strict": {
+          "post_transfer": {
+            "scalars": 385,
+            "changed_scalars": 385,
+            "nonzero_scalars": 385,
+            "min_absolute_move": 3.202259540557861e-05
+          },
+          "cold": {
+            "scalars": 385,
+            "changed_scalars": 385,
+            "nonzero_scalars": 385,
+            "min_absolute_move": 0.0020563751459121704
+          },
+          "sha256": "d44e31acce3c9abfbf77ad2f6a7eaf5e6fe8a4074140925383f76af6bef53ced"
+        },
+        "aligned": {
+          "post_transfer": {
+            "scalars": 385,
+            "changed_scalars": 385,
+            "nonzero_scalars": 385,
+            "min_absolute_move": 4.124641418457031e-05
+          },
+          "cold": {
+            "scalars": 385,
+            "changed_scalars": 385,
+            "nonzero_scalars": 385,
+            "min_absolute_move": 0.0020480602979660034
+          },
+          "sha256": "bfded83a6eb6abae1de0aa27d7c2becc7ca582ceb5b50f21f7ee548a0e08b535"
+        }
+      }
+    },
+    {
+      "case": "contract-10-127",
+      "methods": {
+        "cold": {
+          "post_transfer": {
+            "scalars": 231,
+            "changed_scalars": 231,
+            "nonzero_scalars": 231,
+            "min_absolute_move": 0.0008622109889984131
+          },
+          "cold": {
+            "scalars": 231,
+            "changed_scalars": 231,
+            "nonzero_scalars": 231,
+            "min_absolute_move": 0.0008622109889984131
+          },
+          "sha256": "76053dcff1019bde1c3fac7cbb00aad18053df0e354421b424719d392106f554"
+        },
+        "strict": {
+          "post_transfer": {
+            "scalars": 231,
+            "changed_scalars": 231,
+            "nonzero_scalars": 231,
+            "min_absolute_move": 2.6658177375793457e-05
+          },
+          "cold": {
+            "scalars": 231,
+            "changed_scalars": 231,
+            "nonzero_scalars": 231,
+            "min_absolute_move": 0.0010200440883636475
+          },
+          "sha256": "74e4ef9dfcc01708dfcc42b0eb9d6d5eb49c5a34c2f68b202ff1be53e37c2979"
+        },
+        "aligned": {
+          "post_transfer": {
+            "scalars": 231,
+            "changed_scalars": 231,
+            "nonzero_scalars": 231,
+            "min_absolute_move": 0.00010186433792114258
+          },
+          "cold": {
+            "scalars": 231,
+            "changed_scalars": 231,
+            "nonzero_scalars": 231,
+            "min_absolute_move": 0.001021742820739746
+          },
+          "sha256": "56fa93e251a4913c752f6ed8bbd185d2c5766ca8a3566ea5be3883a52723cd43"
+        }
+      }
+    },
+    {
+      "case": "rewire-10-127",
+      "methods": {
+        "cold": {
+          "post_transfer": {
+            "scalars": 300,
+            "changed_scalars": 300,
+            "nonzero_scalars": 300,
+            "min_absolute_move": 0.0006182044744491577
+          },
+          "cold": {
+            "scalars": 300,
+            "changed_scalars": 300,
+            "nonzero_scalars": 300,
+            "min_absolute_move": 0.0006182044744491577
+          },
+          "sha256": "bca53c58429930fc14cc5ccefff5a015490a38ca5ce1090519e41cb8be4ad12c"
+        },
+        "strict": {
+          "post_transfer": {
+            "scalars": 300,
+            "changed_scalars": 300,
+            "nonzero_scalars": 300,
+            "min_absolute_move": 3.2514333724975586e-05
+          },
+          "cold": {
+            "scalars": 300,
+            "changed_scalars": 300,
+            "nonzero_scalars": 300,
+            "min_absolute_move": 0.0010554417967796326
+          },
+          "sha256": "8322d0d8f9b2d5b1fabdbdff7ae4469fc945d9bd68a4a7e191142f7839079dab"
+        },
+        "aligned": {
+          "post_transfer": {
+            "scalars": 300,
+            "changed_scalars": 300,
+            "nonzero_scalars": 300,
+            "min_absolute_move": 2.5928020477294922e-05
+          },
+          "cold": {
+            "scalars": 300,
+            "changed_scalars": 300,
+            "nonzero_scalars": 300,
+            "min_absolute_move": 0.0013282913714647293
+          },
+          "sha256": "f0c765d3666b135b22778deb3910b5f28d044b6c3996aeabda36157f692bbfa6"
+        }
+      }
+    }
+  ]
+}

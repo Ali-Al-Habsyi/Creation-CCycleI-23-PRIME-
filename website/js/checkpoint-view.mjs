@@ -7,14 +7,15 @@ import {
   link,
   select,
   table,
-} from "./ui.mjs?v=3";
-import { network, trend } from "./art.mjs?v=3";
+} from "./ui.mjs?v=4";
+import { network, trend } from "./art.mjs?v=4";
 import { compile, solve } from "./checkpoint.mjs";
 
 const groups = {
   benchmark: "Original benchmark",
   "topology-matrix": "Topology matrix",
   tetrahedron: "Four-role tetrahedron",
+  migration: "Topology migration",
 };
 const describe = (id) =>
   id.replace(
@@ -264,8 +265,12 @@ export function showCheckpoints(root, requested) {
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   });
 
-  resource("./data/checkpoints/index.json", scope.signal)
-    .then(({ checkpoints }) => {
+  Promise.all([
+    resource("./data/checkpoints/index.json", scope.signal),
+    resource("./data/checkpoints/index-migration.json", scope.signal),
+  ])
+    .then((catalogs) => {
+      const checkpoints = catalogs.flatMap((catalog) => catalog.checkpoints);
       if (scope.signal.aborted) return;
       const wanted =
         checkpoints.find((checkpoint) => checkpoint.id === requested) ??

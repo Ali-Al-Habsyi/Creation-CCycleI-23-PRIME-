@@ -1,12 +1,56 @@
-# Creation Construction Cycle 22 PRIME
+# Creation Construction Cycle 23 PRIME
 
 A PyTorch implementation of the finite coupled data-node systems in the Creation Artificial Intelligence proposal. Configure the number of nodes, their state and input widths, directed interlinks, sharing groups, aggregation trees, and sensor encoders. Train from generated or local observations, solve equilibria, recover unknown interlinks in calibrated systems, and test graph edits, active observation, temporal forecasts, and switching policies.
 
-**[Integrated technical report (PDF)](report/Creation-Construction-Cycle-22-PRIME.pdf)** · [Report source](report/INTEGRATED-REPORT.md) · [Machine-readable results](results/) · [Website source](website/)
+**[Cycle 23 technical report (PDF)](report/Creation-Construction-Cycle-23-PRIME.pdf)** · [Report source](report/MIGRATION-REPORT.md) · [Website source](website/) · [New experiment data](results/migration/)
 
-## Integrated results
+## Topology migration
 
-This repository combines the research implementation and the dark PRIME explorer. It adds a fitted JavaScript inference engine, a new topology study, and a joint audit of the original and new fits. The five original proposals and their original report are included. [Upstream revisions and code inventory](results/integration-inventory.json)
+Cycle 23 combines the three source repositories and adds migration of learned checkpoints across node additions, node removals, and interlink replacements. Channel alignment preserves surviving effective weights in edited concatenation trees by matching the interlink, coordinate, and occurrence. Compatible unchanged modules are reused. New readout columns start at zero and become trainable during adaptation. [Source revisions and inventory](results/cycle23-inventory.json)
+
+| Metric | Verified result |
+| --- | --- |
+| Evaluation | 12 edited graphs, 320 independent held-out synthetic scenarios each, 3,840 distinct scenarios in total |
+| Aligned inference NRMSE | **0.00331–0.01994**. Largest per-case 95% upper endpoint **0.02086**, below the **0.15** target |
+| Matched optimization budgets | Mean NRMSE **0.04743** from scratch, **0.01274** with unchanged-module transfer, and **0.01079** with channel alignment |
+| Corrected paired tests | Alignment won **12/12** against each control after Holm adjustment over 24 comparisons. Largest adjusted p = 0.0020 |
+| New parameter audit | All **8,832** trainable scalars across 36 edited fits moved past (10^{-8}) and finished above that absolute magnitude. Smallest post-initialization move **(4.26	imes10^{-6})** |
+| Browser-ready migration models | **36** portable checkpoints and **11,520** paired JavaScript/PyTorch executions. Largest absolute state difference **(2.56	imes10^{-13})** against PyTorch float64 |
+| Combined source | **16,970** tracked source lines, including **11,597 Python lines**. The count includes tests and reproduction tools and excludes generated outputs and prose |
+
+| Edit | Node and interlink variation | Aligned NRMSE range across the four fitted cases |
+| --- | --- | ---: |
+| Add nodes | 6 → 8 or 10 → 12 nodes. Four interlinks added | 0.01847–0.01994 |
+| Remove nodes | 6 → 4 or 10 → 8 nodes. Interlinks change from 12 → 6 or 20 → 14 | 0.00331–0.00829 |
+| Replace interlinks | Two edges removed and two added at a fixed count of 6 or 10 nodes | 0.00571–0.00887 |
+
+The synthetic teacher preserves compatible roles and perturbs its coefficients after each edit. This study measures migration under that assumption. Arbitrary role changes and real measurement regimes require separate validation. [Per-case scores](results/migration/summary.json) · [Reconstructed parameter and significance audit](results/migration/verified.json) · [Cross-runtime validation](results/migration/cross-runtime.json)
+
+![Graph structure after node addition, node removal, and interlink replacement](report/figures/15-edited-graphs.png)
+
+![Paired mean-squared error reductions for the edited fits](report/figures/16-paired-migration-gains.png)
+
+![Validation loss throughout adaptation](report/figures/17-migration-validation.png)
+
+### Use an edited checkpoint
+
+After installing the package, initialize a new checkpoint with `creation-prime transplant` and fine-tune it with `creation-prime fit --resume`. Use `--strict` to copy only unchanged modules. The migration receipt records transferred and fresh input positions.
+
+```bash
+creation-prime transplant results/migration/fits/n10-101/donor.pt \
+  results/migration/fits/n10-101/expand/graph.json \
+  --output /tmp/prime-migrated.pt --report /tmp/prime-migration.json
+python scripts/run_migration.py --workers 3
+python scripts/package_migration.py
+python scripts/audit_migration.py --write
+bash report/build-cycle23.sh
+```
+
+The explorer includes the original 25 fitted models and 36 added migration checkpoints. Serve `website/` over HTTP and open **Topology migration** to compare case-level results and run the fitted checkpoints. [Explorer source](website/)
+
+## Inherited Cycle 22 results
+
+Cycle 22 combined the research implementation and the dark PRIME explorer. Its fitted JavaScript engine, topology matrix, and original and new fit audits are preserved in this release. The five original proposals and reports are included. [Upstream revisions and code inventory](results/integration-inventory.json)
 
 | Evidence | Result |
 | --- | --- |

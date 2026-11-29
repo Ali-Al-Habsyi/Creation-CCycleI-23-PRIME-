@@ -1,0 +1,721 @@
+{
+  "nodes": [
+    {
+      "id": "D1",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": null,
+            "op": "concat",
+            "children": [
+              {
+                "edge": "e2_1",
+                "op": null,
+                "children": [],
+                "width": null,
+                "hidden": [],
+                "activation": "tanh",
+                "limit": 0.98
+              },
+              {
+                "edge": "e10_1",
+                "op": null,
+                "children": [],
+                "width": null,
+                "hidden": [],
+                "activation": "tanh",
+                "limit": 0.98
+              }
+            ],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "relayA",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D2",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": null,
+            "op": "concat",
+            "children": [
+              {
+                "edge": "e1_2",
+                "op": null,
+                "children": [],
+                "width": null,
+                "hidden": [],
+                "activation": "tanh",
+                "limit": 0.98
+              },
+              {
+                "edge": "e3_2",
+                "op": null,
+                "children": [],
+                "width": null,
+                "hidden": [],
+                "activation": "tanh",
+                "limit": 0.98
+              }
+            ],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "relayB",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D3",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "e2_3",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "e4_3",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D4",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "e3_4",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "e5_4",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D5",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "e4_5",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "e6_5",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D6",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "e5_6",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "e7_6",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D7",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "e6_7",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "e8_7",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D8",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "e7_8",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "e9_8",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D9",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "e8_9",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "e10_9",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "D10",
+      "width": 2,
+      "drive": 3,
+      "tree": {
+        "edge": null,
+        "op": "concat",
+        "children": [
+          {
+            "edge": "e1_10",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          },
+          {
+            "edge": "e9_10",
+            "op": null,
+            "children": [],
+            "width": null,
+            "hidden": [],
+            "activation": "tanh",
+            "limit": 0.98
+          }
+        ],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "extraA",
+      "width": 3,
+      "drive": 3,
+      "tree": {
+        "edge": "joinA",
+        "op": null,
+        "children": [],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    },
+    {
+      "id": "extraB",
+      "width": 2,
+      "drive": 4,
+      "tree": {
+        "edge": "joinB",
+        "op": null,
+        "children": [],
+        "width": null,
+        "hidden": [],
+        "activation": "tanh",
+        "limit": 0.98
+      },
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.82,
+      "encoder": "linear",
+      "steps": 1,
+      "encoder_width": 8
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1_2",
+      "source": "D1",
+      "target": "D2",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e1_10",
+      "source": "D1",
+      "target": "D10",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e2_1",
+      "source": "D2",
+      "target": "D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e2_3",
+      "source": "D2",
+      "target": "D3",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e3_2",
+      "source": "D3",
+      "target": "D2",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e3_4",
+      "source": "D3",
+      "target": "D4",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e4_3",
+      "source": "D4",
+      "target": "D3",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e4_5",
+      "source": "D4",
+      "target": "D5",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e5_4",
+      "source": "D5",
+      "target": "D4",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e5_6",
+      "source": "D5",
+      "target": "D6",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e6_5",
+      "source": "D6",
+      "target": "D5",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e6_7",
+      "source": "D6",
+      "target": "D7",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e7_6",
+      "source": "D7",
+      "target": "D6",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e7_8",
+      "source": "D7",
+      "target": "D8",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e8_7",
+      "source": "D8",
+      "target": "D7",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e8_9",
+      "source": "D8",
+      "target": "D9",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e9_8",
+      "source": "D9",
+      "target": "D8",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e9_10",
+      "source": "D9",
+      "target": "D10",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e10_1",
+      "source": "D10",
+      "target": "D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "e10_9",
+      "source": "D10",
+      "target": "D9",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "joinA",
+      "source": "D2",
+      "target": "extraA",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "joinB",
+      "source": "extraA",
+      "target": "extraB",
+      "width": 2,
+      "hidden": [
+        3
+      ],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "relayA",
+      "source": "extraA",
+      "target": "D1",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    },
+    {
+      "id": "relayB",
+      "source": "extraB",
+      "target": "D2",
+      "width": 2,
+      "hidden": [],
+      "activation": "tanh",
+      "limit": 0.98,
+      "share": null
+    }
+  ],
+  "name": "expand-10",
+  "metadata": {
+    "pattern": "bidirectional",
+    "aggregation": "concat"
+  }
+}

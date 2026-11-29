@@ -1,0 +1,4036 @@
+{
+  "quick": false,
+  "inference_nrmse_goal": 0.15,
+  "comparisons": [
+    {
+      "id": "expand-6-101",
+      "against": "cold",
+      "mean_mse_reduction": 0.00016323075023774513,
+      "interval95": [
+        0.0001473120620885803,
+        0.00018127415287003327
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "expand-6-101",
+      "against": "strict",
+      "mean_mse_reduction": 2.028924350477626e-06,
+      "interval95": [
+        1.64797750916512e-06,
+        2.430021726463394e-06
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "contract-6-101",
+      "against": "cold",
+      "mean_mse_reduction": 8.753199719876102e-05,
+      "interval95": [
+        7.936297977286861e-05,
+        9.610489068322989e-05
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "contract-6-101",
+      "against": "strict",
+      "mean_mse_reduction": 5.695977175766959e-07,
+      "interval95": [
+        4.2327056220626833e-07,
+        7.206920683332469e-07
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "rewire-6-101",
+      "against": "cold",
+      "mean_mse_reduction": 0.0003880829075451381,
+      "interval95": [
+        0.0003584280783186354,
+        0.0004167519876110374
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "rewire-6-101",
+      "against": "strict",
+      "mean_mse_reduction": 1.2330707255687141e-06,
+      "interval95": [
+        9.108601426668875e-07,
+        1.5666047100386206e-06
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "expand-6-127",
+      "against": "cold",
+      "mean_mse_reduction": 0.00024648039088546775,
+      "interval95": [
+        0.00022246180537250366,
+        0.00027232379451373176
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "expand-6-127",
+      "against": "strict",
+      "mean_mse_reduction": 1.2699210569860344e-05,
+      "interval95": [
+        1.0732535656417256e-05,
+        1.475180097212362e-05
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "contract-6-127",
+      "against": "cold",
+      "mean_mse_reduction": 6.819687282920257e-05,
+      "interval95": [
+        6.0932653217452275e-05,
+        7.588854236087118e-05
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "contract-6-127",
+      "against": "strict",
+      "mean_mse_reduction": 1.416072636544198e-06,
+      "interval95": [
+        1.0123516457125934e-06,
+        1.9150478520415887e-06
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "rewire-6-127",
+      "against": "cold",
+      "mean_mse_reduction": 0.0007001025215904475,
+      "interval95": [
+        0.0006349930980788484,
+        0.0007702815005375659
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "rewire-6-127",
+      "against": "strict",
+      "mean_mse_reduction": 1.88123354370445e-05,
+      "interval95": [
+        1.5948437105494155e-05,
+        2.198586128951447e-05
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "expand-10-101",
+      "against": "cold",
+      "mean_mse_reduction": 0.00026185095259318033,
+      "interval95": [
+        0.0002464341266439657,
+        0.0002783030860670114
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "expand-10-101",
+      "against": "strict",
+      "mean_mse_reduction": 1.4722595779586504e-05,
+      "interval95": [
+        1.2690534232655459e-05,
+        1.692757800423094e-05
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "contract-10-101",
+      "against": "cold",
+      "mean_mse_reduction": 0.0004298603138429077,
+      "interval95": [
+        0.00039147734229460747,
+        0.0004709393335282055
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "contract-10-101",
+      "against": "strict",
+      "mean_mse_reduction": 6.269665614166883e-06,
+      "interval95": [
+        4.805851159972886e-06,
+        8.152890338948564e-06
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "rewire-10-101",
+      "against": "cold",
+      "mean_mse_reduction": 0.0009011362194485334,
+      "interval95": [
+        0.0008357027144796778,
+        0.0009705499502445612
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "rewire-10-101",
+      "against": "strict",
+      "mean_mse_reduction": 2.8314796734049155e-05,
+      "interval95": [
+        2.2881058520780906e-05,
+        3.4571278291486885e-05
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "expand-10-127",
+      "against": "cold",
+      "mean_mse_reduction": 0.00026810419636487886,
+      "interval95": [
+        0.0002516274374335489,
+        0.0002839602837771053
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "expand-10-127",
+      "against": "strict",
+      "mean_mse_reduction": 4.6984276788255207e-07,
+      "interval95": [
+        3.2500717075134673e-07,
+        6.230612101393952e-07
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "contract-10-127",
+      "against": "cold",
+      "mean_mse_reduction": 0.00043302217205340064,
+      "interval95": [
+        0.0003990951335503831,
+        0.00046830803510839787
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "contract-10-127",
+      "against": "strict",
+      "mean_mse_reduction": 1.870619573842636e-07,
+      "interval95": [
+        1.2343009072504006e-07,
+        2.4934550562871353e-07
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "rewire-10-127",
+      "against": "cold",
+      "mean_mse_reduction": 0.00027084362793359276,
+      "interval95": [
+        0.00025713433343968955,
+        0.00028480231427663793
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    },
+    {
+      "id": "rewire-10-127",
+      "against": "strict",
+      "mean_mse_reduction": 6.577510274117396e-07,
+      "interval95": [
+        5.058893959534678e-07,
+        8.20625085632009e-07
+      ],
+      "episodes": 320,
+      "resamples": 4000,
+      "p_one_sided": 8.332638946754438e-05,
+      "p_holm": 0.001999833347221065,
+      "significant": true
+    }
+  ],
+  "runs": [
+    {
+      "id": "expand-6-101",
+      "action": "expand",
+      "seed": 101,
+      "local_seed": 4607,
+      "base_nodes": 6,
+      "graph_change": {
+        "before_nodes": 6,
+        "after_nodes": 8,
+        "before_links": 12,
+        "after_links": 16,
+        "created_nodes": [
+          "extraA",
+          "extraB"
+        ],
+        "deleted_nodes": [],
+        "created_links": [
+          "joinA",
+          "joinB",
+          "relayA",
+          "relayB"
+        ],
+        "deleted_links": [],
+        "modified_nodes": [
+          "D1",
+          "D2"
+        ],
+        "modified_links": []
+      },
+      "sizes": {
+        "train": 320,
+        "validation": 144,
+        "test": 320
+      },
+      "teacher_state_drift_rmse": 0.024530887603759766,
+      "contraction_bound": 0.8036,
+      "donor_test_nrmse": 0.017793066716596376,
+      "training_settings": {
+        "warmup": 148,
+        "refinement": 36,
+        "batch": 96,
+        "rate": 0.012,
+        "refinement_rate": 0.0045,
+        "validation_every": 12,
+        "seed": 4607,
+        "gradient": "implicit",
+        "solver": {
+          "tolerance": 1e-05,
+          "iterations": 180,
+          "adjoint_iterations": 90,
+          "adjoint_tolerance": 1e-06,
+          "damping": 1.0
+        },
+        "optimizer": "adam"
+      },
+      "methods": {
+        "cold": {
+          "initial": {
+            "mse": 0.4850604789236585,
+            "rmse": 0.6964628338423081,
+            "mae": 0.5450806258018608,
+            "normalized_rmse": 1.6340225299986153,
+            "r2_vs_train_mean": -1.6700296285430754,
+            "measured_coordinates": 5440,
+            "samples": 320
+          },
+          "final": {
+            "mse": 0.0002290612804901578,
+            "rmse": 0.015134770579369804,
+            "mae": 0.00906388384224984,
+            "normalized_rmse": 0.03550879517377075,
+            "r2_vs_train_mean": 0.9987391254653072,
+            "measured_coordinates": 5440,
+            "samples": 320
+          },
+          "transfer": null
+        },
+        "strict": {
+          "initial": {
+            "mse": 0.19177071235604076,
+            "rmse": 0.4379163303144115,
+            "mae": 0.22393858042170692,
+            "normalized_rmse": 1.027427617408341,
+            "r2_vs_train_mean": -0.055607509013380296,
+            "measured_coordinates": 5440,
+            "samples": 320
+          },
+          "final": {
+            "mse": 6.785945460289027e-05,
+            "rmse": 0.008237685026929002,
+            "mae": 0.0047476840200729115,
+            "normalized_rmse": 0.019327036957268496,
+            "r2_vs_train_mean": 0.9996264656424524,
+            "measured_coordinates": 5440,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "strict",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_2.layers.0.weight",
+              "edge_blocks.edge_e1_2.layers.0.bias",
+              "edge_blocks.edge_e1_6.layers.0.weight",
+              "edge_blocks.edge_e1_6.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e2_3.layers.0.weight",
+              "edge_blocks.edge_e2_3.layers.0.bias",
+              "edge_blocks.edge_e3_2.layers.0.weight",
+              "edge_blocks.edge_e3_2.layers.0.bias",
+              "edge_blocks.edge_e3_4.layers.0.weight",
+              "edge_blocks.edge_e3_4.layers.0.bias",
+              "edge_blocks.edge_e4_3.layers.0.weight",
+              "edge_blocks.edge_e4_3.layers.0.bias",
+              "edge_blocks.edge_e4_5.layers.0.weight",
+              "edge_blocks.edge_e4_5.layers.0.bias",
+              "edge_blocks.edge_e5_4.layers.0.weight",
+              "edge_blocks.edge_e5_4.layers.0.bias",
+              "edge_blocks.edge_e5_6.layers.0.weight",
+              "edge_blocks.edge_e5_6.layers.0.bias",
+              "edge_blocks.edge_e6_1.layers.0.weight",
+              "edge_blocks.edge_e6_1.layers.0.bias",
+              "edge_blocks.edge_e6_5.layers.0.weight",
+              "edge_blocks.edge_e6_5.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D3.weight",
+              "drives.node_D3.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D5.weight",
+              "drives.node_D5.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "integrators.node_D3.layers.0.weight",
+              "integrators.node_D3.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D5.layers.0.weight",
+              "integrators.node_D5.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias"
+            ],
+            "partial_readouts": [],
+            "fresh_tensors": [
+              "edge_blocks.edge_joinA.layers.0.weight",
+              "edge_blocks.edge_joinA.layers.0.bias",
+              "edge_blocks.edge_joinB.layers.0.weight",
+              "edge_blocks.edge_joinB.layers.0.bias",
+              "edge_blocks.edge_joinB.layers.2.weight",
+              "edge_blocks.edge_joinB.layers.2.bias",
+              "edge_blocks.edge_relayA.layers.0.weight",
+              "edge_blocks.edge_relayA.layers.0.bias",
+              "edge_blocks.edge_relayB.layers.0.weight",
+              "edge_blocks.edge_relayB.layers.0.bias",
+              "drives.node_extraA.weight",
+              "drives.node_extraA.bias",
+              "drives.node_extraB.weight",
+              "drives.node_extraB.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias",
+              "integrators.node_D2.layers.0.weight",
+              "integrators.node_D2.layers.0.bias",
+              "integrators.node_extraA.layers.0.weight",
+              "integrators.node_extraA.layers.0.bias",
+              "integrators.node_extraB.layers.0.weight",
+              "integrators.node_extraB.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        },
+        "aligned": {
+          "initial": {
+            "mse": 0.1889884993669442,
+            "rmse": 0.4347280751998244,
+            "mae": 0.20936377385997357,
+            "normalized_rmse": 1.0199474182714001,
+            "r2_vs_train_mean": -0.04029273603849459,
+            "measured_coordinates": 5440,
+            "samples": 320
+          },
+          "final": {
+            "mse": 6.583053025241266e-05,
+            "rmse": 0.00811360155864291,
+            "mae": 0.0045250172592311766,
+            "normalized_rmse": 0.019035915632586654,
+            "r2_vs_train_mean": 0.999637633916029,
+            "measured_coordinates": 5440,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "channel-aligned",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_2.layers.0.weight",
+              "edge_blocks.edge_e1_2.layers.0.bias",
+              "edge_blocks.edge_e1_6.layers.0.weight",
+              "edge_blocks.edge_e1_6.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e2_3.layers.0.weight",
+              "edge_blocks.edge_e2_3.layers.0.bias",
+              "edge_blocks.edge_e3_2.layers.0.weight",
+              "edge_blocks.edge_e3_2.layers.0.bias",
+              "edge_blocks.edge_e3_4.layers.0.weight",
+              "edge_blocks.edge_e3_4.layers.0.bias",
+              "edge_blocks.edge_e4_3.layers.0.weight",
+              "edge_blocks.edge_e4_3.layers.0.bias",
+              "edge_blocks.edge_e4_5.layers.0.weight",
+              "edge_blocks.edge_e4_5.layers.0.bias",
+              "edge_blocks.edge_e5_4.layers.0.weight",
+              "edge_blocks.edge_e5_4.layers.0.bias",
+              "edge_blocks.edge_e5_6.layers.0.weight",
+              "edge_blocks.edge_e5_6.layers.0.bias",
+              "edge_blocks.edge_e6_1.layers.0.weight",
+              "edge_blocks.edge_e6_1.layers.0.bias",
+              "edge_blocks.edge_e6_5.layers.0.weight",
+              "edge_blocks.edge_e6_5.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D3.weight",
+              "drives.node_D3.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D5.weight",
+              "drives.node_D5.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "integrators.node_D3.layers.0.weight",
+              "integrators.node_D3.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D5.layers.0.weight",
+              "integrators.node_D5.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias"
+            ],
+            "partial_readouts": [
+              {
+                "node": "D1",
+                "retained_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "source_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  4,
+                  5
+                ],
+                "old_width": 4,
+                "new_width": 6,
+                "copied_weight_scalars": 8
+              },
+              {
+                "node": "D2",
+                "retained_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "source_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  4,
+                  5
+                ],
+                "old_width": 4,
+                "new_width": 6,
+                "copied_weight_scalars": 8
+              }
+            ],
+            "fresh_tensors": [
+              "edge_blocks.edge_joinA.layers.0.weight",
+              "edge_blocks.edge_joinA.layers.0.bias",
+              "edge_blocks.edge_joinB.layers.0.weight",
+              "edge_blocks.edge_joinB.layers.0.bias",
+              "edge_blocks.edge_joinB.layers.2.weight",
+              "edge_blocks.edge_joinB.layers.2.bias",
+              "edge_blocks.edge_relayA.layers.0.weight",
+              "edge_blocks.edge_relayA.layers.0.bias",
+              "edge_blocks.edge_relayB.layers.0.weight",
+              "edge_blocks.edge_relayB.layers.0.bias",
+              "drives.node_extraA.weight",
+              "drives.node_extraA.bias",
+              "drives.node_extraB.weight",
+              "drives.node_extraB.bias",
+              "integrators.node_extraA.layers.0.weight",
+              "integrators.node_extraA.layers.0.bias",
+              "integrators.node_extraB.layers.0.weight",
+              "integrators.node_extraB.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        }
+      },
+      "aligned_nrmse_interval95": [
+        0.01834680140140806,
+        0.01973708757341839
+      ],
+      "aligned_nrmse": 0.019035915632586654,
+      "upper_meets_goal": true
+    },
+    {
+      "id": "contract-6-101",
+      "action": "contract",
+      "seed": 101,
+      "local_seed": 4708,
+      "base_nodes": 6,
+      "graph_change": {
+        "before_nodes": 6,
+        "after_nodes": 4,
+        "before_links": 12,
+        "after_links": 6,
+        "created_nodes": [],
+        "deleted_nodes": [
+          "D3",
+          "D5"
+        ],
+        "created_links": [
+          "bridge2",
+          "bridge4"
+        ],
+        "deleted_links": [
+          "e2_3",
+          "e3_2",
+          "e3_4",
+          "e4_3",
+          "e4_5",
+          "e5_4",
+          "e5_6",
+          "e6_5"
+        ],
+        "modified_nodes": [
+          "D2",
+          "D4",
+          "D6"
+        ],
+        "modified_links": []
+      },
+      "sizes": {
+        "train": 320,
+        "validation": 144,
+        "test": 320
+      },
+      "teacher_state_drift_rmse": 0.06300268322229385,
+      "contraction_bound": 0.8036,
+      "donor_test_nrmse": 0.017793066716596376,
+      "training_settings": {
+        "warmup": 148,
+        "refinement": 36,
+        "batch": 96,
+        "rate": 0.012,
+        "refinement_rate": 0.0045,
+        "validation_every": 12,
+        "seed": 4708,
+        "gradient": "implicit",
+        "solver": {
+          "tolerance": 1e-05,
+          "iterations": 180,
+          "adjoint_iterations": 90,
+          "adjoint_tolerance": 1e-06,
+          "damping": 1.0
+        },
+        "optimizer": "adam"
+      },
+      "methods": {
+        "cold": {
+          "initial": {
+            "mse": 0.4080539102662984,
+            "rmse": 0.6387909754108134,
+            "mae": 0.5232312973676017,
+            "normalized_rmse": 1.5462031089061752,
+            "r2_vs_train_mean": -1.3907440539911216,
+            "measured_coordinates": 2560,
+            "samples": 320
+          },
+          "final": {
+            "mse": 8.94021483204576e-05,
+            "rmse": 0.009455270927924678,
+            "mae": 0.006198765663430095,
+            "normalized_rmse": 0.022886624681735964,
+            "r2_vs_train_mean": 0.9994762024106774,
+            "measured_coordinates": 2560,
+            "samples": 320
+          },
+          "transfer": null
+        },
+        "strict": {
+          "initial": {
+            "mse": 0.004971066699004272,
+            "rmse": 0.07050579195359961,
+            "mae": 0.051550424047127306,
+            "normalized_rmse": 0.1706603238163128,
+            "r2_vs_train_mean": 0.9708750538749112,
+            "measured_coordinates": 2560,
+            "samples": 320
+          },
+          "final": {
+            "mse": 2.4397488392732803e-06,
+            "rmse": 0.0015619695385228486,
+            "mae": 0.0010996291810442926,
+            "normalized_rmse": 0.003780770626772836,
+            "r2_vs_train_mean": 0.9999857057734677,
+            "measured_coordinates": 2560,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "strict",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_2.layers.0.weight",
+              "edge_blocks.edge_e1_2.layers.0.bias",
+              "edge_blocks.edge_e1_6.layers.0.weight",
+              "edge_blocks.edge_e1_6.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e6_1.layers.0.weight",
+              "edge_blocks.edge_e6_1.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias"
+            ],
+            "partial_readouts": [],
+            "fresh_tensors": [
+              "edge_blocks.edge_bridge2.layers.0.weight",
+              "edge_blocks.edge_bridge2.layers.0.bias",
+              "edge_blocks.edge_bridge2.layers.2.weight",
+              "edge_blocks.edge_bridge2.layers.2.bias",
+              "edge_blocks.edge_bridge4.layers.0.weight",
+              "edge_blocks.edge_bridge4.layers.0.bias",
+              "integrators.node_D2.layers.0.weight",
+              "integrators.node_D2.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        },
+        "aligned": {
+          "initial": {
+            "mse": 0.0017834908148231944,
+            "rmse": 0.0422313960794951,
+            "mae": 0.028067355081657298,
+            "normalized_rmse": 0.102221725768072,
+            "r2_vs_train_mean": 0.9895507187809971,
+            "measured_coordinates": 2560,
+            "samples": 320
+          },
+          "final": {
+            "mse": 1.8701511216965846e-06,
+            "rmse": 0.001367534687566127,
+            "mae": 0.0009915173676063205,
+            "normalized_rmse": 0.003310138162318169,
+            "r2_vs_train_mean": 0.9999890429853464,
+            "measured_coordinates": 2560,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "channel-aligned",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_2.layers.0.weight",
+              "edge_blocks.edge_e1_2.layers.0.bias",
+              "edge_blocks.edge_e1_6.layers.0.weight",
+              "edge_blocks.edge_e1_6.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e6_1.layers.0.weight",
+              "edge_blocks.edge_e6_1.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias"
+            ],
+            "partial_readouts": [
+              {
+                "node": "D2",
+                "retained_columns": [
+                  0,
+                  1
+                ],
+                "source_columns": [
+                  0,
+                  1
+                ],
+                "new_columns": [],
+                "old_width": 4,
+                "new_width": 2,
+                "copied_weight_scalars": 4
+              },
+              {
+                "node": "D6",
+                "retained_columns": [
+                  0,
+                  1
+                ],
+                "source_columns": [
+                  0,
+                  1
+                ],
+                "new_columns": [
+                  2,
+                  3
+                ],
+                "old_width": 4,
+                "new_width": 4,
+                "copied_weight_scalars": 4
+              }
+            ],
+            "fresh_tensors": [
+              "edge_blocks.edge_bridge2.layers.0.weight",
+              "edge_blocks.edge_bridge2.layers.0.bias",
+              "edge_blocks.edge_bridge2.layers.2.weight",
+              "edge_blocks.edge_bridge2.layers.2.bias",
+              "edge_blocks.edge_bridge4.layers.0.weight",
+              "edge_blocks.edge_bridge4.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        }
+      },
+      "aligned_nrmse_interval95": [
+        0.0031428437866846135,
+        0.0034825724922144417
+      ],
+      "aligned_nrmse": 0.0033101381623181687,
+      "upper_meets_goal": true
+    },
+    {
+      "id": "rewire-6-101",
+      "action": "rewire",
+      "seed": 101,
+      "local_seed": 4809,
+      "base_nodes": 6,
+      "graph_change": {
+        "before_nodes": 6,
+        "after_nodes": 6,
+        "before_links": 12,
+        "after_links": 12,
+        "created_nodes": [],
+        "deleted_nodes": [],
+        "created_links": [
+          "skip2",
+          "skip5"
+        ],
+        "deleted_links": [
+          "e1_2",
+          "e4_5"
+        ],
+        "modified_nodes": [
+          "D2",
+          "D5"
+        ],
+        "modified_links": []
+      },
+      "sizes": {
+        "train": 320,
+        "validation": 144,
+        "test": 320
+      },
+      "teacher_state_drift_rmse": 0.03719126433134079,
+      "contraction_bound": 0.8036,
+      "donor_test_nrmse": 0.017793066716596376,
+      "training_settings": {
+        "warmup": 148,
+        "refinement": 36,
+        "batch": 96,
+        "rate": 0.012,
+        "refinement_rate": 0.0045,
+        "validation_every": 12,
+        "seed": 4809,
+        "gradient": "implicit",
+        "solver": {
+          "tolerance": 1e-05,
+          "iterations": 180,
+          "adjoint_iterations": 90,
+          "adjoint_tolerance": 1e-06,
+          "damping": 1.0
+        },
+        "optimizer": "adam"
+      },
+      "methods": {
+        "cold": {
+          "initial": {
+            "mse": 0.4676994081704476,
+            "rmse": 0.6838855227086238,
+            "mae": 0.5583951722515242,
+            "normalized_rmse": 1.675685746889623,
+            "r2_vs_train_mean": -1.807922722329033,
+            "measured_coordinates": 3840,
+            "samples": 320
+          },
+          "final": {
+            "mse": 0.0003984420948997282,
+            "rmse": 0.019961014375520305,
+            "mae": 0.014029485662407144,
+            "normalized_rmse": 0.04890933668260917,
+            "r2_vs_train_mean": 0.9976078767852672,
+            "measured_coordinates": 3840,
+            "samples": 320
+          },
+          "transfer": null
+        },
+        "strict": {
+          "initial": {
+            "mse": 0.006904560386255881,
+            "rmse": 0.08309368439451871,
+            "mae": 0.05123515384484563,
+            "normalized_rmse": 0.2035997224286378,
+            "r2_vs_train_mean": 0.9585471530269817,
+            "measured_coordinates": 3840,
+            "samples": 320
+          },
+          "final": {
+            "mse": 1.1592258080158745e-05,
+            "rmse": 0.003404740530518992,
+            "mae": 0.002065820134096915,
+            "normalized_rmse": 0.008342441811389063,
+            "r2_vs_train_mean": 0.9999304036646236,
+            "measured_coordinates": 3840,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "strict",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_6.layers.0.weight",
+              "edge_blocks.edge_e1_6.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e2_3.layers.0.weight",
+              "edge_blocks.edge_e2_3.layers.0.bias",
+              "edge_blocks.edge_e3_2.layers.0.weight",
+              "edge_blocks.edge_e3_2.layers.0.bias",
+              "edge_blocks.edge_e3_4.layers.0.weight",
+              "edge_blocks.edge_e3_4.layers.0.bias",
+              "edge_blocks.edge_e4_3.layers.0.weight",
+              "edge_blocks.edge_e4_3.layers.0.bias",
+              "edge_blocks.edge_e5_4.layers.0.weight",
+              "edge_blocks.edge_e5_4.layers.0.bias",
+              "edge_blocks.edge_e5_6.layers.0.weight",
+              "edge_blocks.edge_e5_6.layers.0.bias",
+              "edge_blocks.edge_e6_1.layers.0.weight",
+              "edge_blocks.edge_e6_1.layers.0.bias",
+              "edge_blocks.edge_e6_5.layers.0.weight",
+              "edge_blocks.edge_e6_5.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D3.weight",
+              "drives.node_D3.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D5.weight",
+              "drives.node_D5.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias",
+              "integrators.node_D3.layers.0.weight",
+              "integrators.node_D3.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias"
+            ],
+            "partial_readouts": [],
+            "fresh_tensors": [
+              "edge_blocks.edge_skip2.layers.0.weight",
+              "edge_blocks.edge_skip2.layers.0.bias",
+              "edge_blocks.edge_skip5.layers.0.weight",
+              "edge_blocks.edge_skip5.layers.0.bias",
+              "integrators.node_D2.layers.0.weight",
+              "integrators.node_D2.layers.0.bias",
+              "integrators.node_D5.layers.0.weight",
+              "integrators.node_D5.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        },
+        "aligned": {
+          "initial": {
+            "mse": 0.0018632019258257363,
+            "rmse": 0.043164822782281134,
+            "mae": 0.029043799845749164,
+            "normalized_rmse": 0.1057643068927812,
+            "r2_vs_train_mean": 0.9888139113874896,
+            "measured_coordinates": 3840,
+            "samples": 320
+          },
+          "final": {
+            "mse": 1.035918735459003e-05,
+            "rmse": 0.0032185691470885056,
+            "mae": 0.0019026856736369762,
+            "normalized_rmse": 0.00788627667360751,
+            "r2_vs_train_mean": 0.9999378066402274,
+            "measured_coordinates": 3840,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "channel-aligned",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_6.layers.0.weight",
+              "edge_blocks.edge_e1_6.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e2_3.layers.0.weight",
+              "edge_blocks.edge_e2_3.layers.0.bias",
+              "edge_blocks.edge_e3_2.layers.0.weight",
+              "edge_blocks.edge_e3_2.layers.0.bias",
+              "edge_blocks.edge_e3_4.layers.0.weight",
+              "edge_blocks.edge_e3_4.layers.0.bias",
+              "edge_blocks.edge_e4_3.layers.0.weight",
+              "edge_blocks.edge_e4_3.layers.0.bias",
+              "edge_blocks.edge_e5_4.layers.0.weight",
+              "edge_blocks.edge_e5_4.layers.0.bias",
+              "edge_blocks.edge_e5_6.layers.0.weight",
+              "edge_blocks.edge_e5_6.layers.0.bias",
+              "edge_blocks.edge_e6_1.layers.0.weight",
+              "edge_blocks.edge_e6_1.layers.0.bias",
+              "edge_blocks.edge_e6_5.layers.0.weight",
+              "edge_blocks.edge_e6_5.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D3.weight",
+              "drives.node_D3.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D5.weight",
+              "drives.node_D5.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias",
+              "integrators.node_D3.layers.0.weight",
+              "integrators.node_D3.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias"
+            ],
+            "partial_readouts": [
+              {
+                "node": "D2",
+                "retained_columns": [
+                  0,
+                  1
+                ],
+                "source_columns": [
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  2,
+                  3
+                ],
+                "old_width": 4,
+                "new_width": 4,
+                "copied_weight_scalars": 4
+              },
+              {
+                "node": "D5",
+                "retained_columns": [
+                  0,
+                  1
+                ],
+                "source_columns": [
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  2,
+                  3
+                ],
+                "old_width": 4,
+                "new_width": 4,
+                "copied_weight_scalars": 4
+              }
+            ],
+            "fresh_tensors": [
+              "edge_blocks.edge_skip2.layers.0.weight",
+              "edge_blocks.edge_skip2.layers.0.bias",
+              "edge_blocks.edge_skip5.layers.0.weight",
+              "edge_blocks.edge_skip5.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        }
+      },
+      "aligned_nrmse_interval95": [
+        0.00741263001404633,
+        0.008391165870322462
+      ],
+      "aligned_nrmse": 0.007886276673607511,
+      "upper_meets_goal": true
+    },
+    {
+      "id": "expand-6-127",
+      "action": "expand",
+      "seed": 127,
+      "local_seed": 4633,
+      "base_nodes": 6,
+      "graph_change": {
+        "before_nodes": 6,
+        "after_nodes": 8,
+        "before_links": 12,
+        "after_links": 16,
+        "created_nodes": [
+          "extraA",
+          "extraB"
+        ],
+        "deleted_nodes": [],
+        "created_links": [
+          "joinA",
+          "joinB",
+          "relayA",
+          "relayB"
+        ],
+        "deleted_links": [],
+        "modified_nodes": [
+          "D1",
+          "D2"
+        ],
+        "modified_links": []
+      },
+      "sizes": {
+        "train": 320,
+        "validation": 144,
+        "test": 320
+      },
+      "teacher_state_drift_rmse": 0.02822466380894184,
+      "contraction_bound": 0.8036,
+      "donor_test_nrmse": 0.01186736878418918,
+      "training_settings": {
+        "warmup": 148,
+        "refinement": 36,
+        "batch": 96,
+        "rate": 0.012,
+        "refinement_rate": 0.0045,
+        "validation_every": 12,
+        "seed": 4633,
+        "gradient": "implicit",
+        "solver": {
+          "tolerance": 1e-05,
+          "iterations": 180,
+          "adjoint_iterations": 90,
+          "adjoint_tolerance": 1e-06,
+          "damping": 1.0
+        },
+        "optimizer": "adam"
+      },
+      "methods": {
+        "cold": {
+          "initial": {
+            "mse": 0.4292316250142661,
+            "rmse": 0.6551577100319175,
+            "mae": 0.5335523240025127,
+            "normalized_rmse": 1.762100115442192,
+            "r2_vs_train_mean": -2.1049968168413864,
+            "measured_coordinates": 5440,
+            "samples": 320
+          },
+          "final": {
+            "mse": 0.00029362801652003647,
+            "rmse": 0.017135577507631203,
+            "mae": 0.011115159391834715,
+            "normalized_rmse": 0.046087533798380514,
+            "r2_vs_train_mean": 0.9978759392283831,
+            "measured_coordinates": 5440,
+            "samples": 320
+          },
+          "transfer": null
+        },
+        "strict": {
+          "initial": {
+            "mse": 0.12846310023109553,
+            "rmse": 0.3584174943150732,
+            "mae": 0.2059478508993754,
+            "normalized_rmse": 0.9639930942403523,
+            "r2_vs_train_mean": 0.07071731425691119,
+            "measured_coordinates": 5440,
+            "samples": 320
+          },
+          "final": {
+            "mse": 5.984683620442911e-05,
+            "rmse": 0.007736073694350973,
+            "mae": 0.004575546079981637,
+            "normalized_rmse": 0.020806801387136316,
+            "r2_vs_train_mean": 0.9995670770160363,
+            "measured_coordinates": 5440,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "strict",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_2.layers.0.weight",
+              "edge_blocks.edge_e1_2.layers.0.bias",
+              "edge_blocks.edge_e1_6.layers.0.weight",
+              "edge_blocks.edge_e1_6.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e2_3.layers.0.weight",
+              "edge_blocks.edge_e2_3.layers.0.bias",
+              "edge_blocks.edge_e3_2.layers.0.weight",
+              "edge_blocks.edge_e3_2.layers.0.bias",
+              "edge_blocks.edge_e3_4.layers.0.weight",
+              "edge_blocks.edge_e3_4.layers.0.bias",
+              "edge_blocks.edge_e4_3.layers.0.weight",
+              "edge_blocks.edge_e4_3.layers.0.bias",
+              "edge_blocks.edge_e4_5.layers.0.weight",
+              "edge_blocks.edge_e4_5.layers.0.bias",
+              "edge_blocks.edge_e5_4.layers.0.weight",
+              "edge_blocks.edge_e5_4.layers.0.bias",
+              "edge_blocks.edge_e5_6.layers.0.weight",
+              "edge_blocks.edge_e5_6.layers.0.bias",
+              "edge_blocks.edge_e6_1.layers.0.weight",
+              "edge_blocks.edge_e6_1.layers.0.bias",
+              "edge_blocks.edge_e6_5.layers.0.weight",
+              "edge_blocks.edge_e6_5.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D3.weight",
+              "drives.node_D3.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D5.weight",
+              "drives.node_D5.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "integrators.node_D3.layers.0.weight",
+              "integrators.node_D3.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D5.layers.0.weight",
+              "integrators.node_D5.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias"
+            ],
+            "partial_readouts": [],
+            "fresh_tensors": [
+              "edge_blocks.edge_joinA.layers.0.weight",
+              "edge_blocks.edge_joinA.layers.0.bias",
+              "edge_blocks.edge_joinB.layers.0.weight",
+              "edge_blocks.edge_joinB.layers.0.bias",
+              "edge_blocks.edge_joinB.layers.2.weight",
+              "edge_blocks.edge_joinB.layers.2.bias",
+              "edge_blocks.edge_relayA.layers.0.weight",
+              "edge_blocks.edge_relayA.layers.0.bias",
+              "edge_blocks.edge_relayB.layers.0.weight",
+              "edge_blocks.edge_relayB.layers.0.bias",
+              "drives.node_extraA.weight",
+              "drives.node_extraA.bias",
+              "drives.node_extraB.weight",
+              "drives.node_extraB.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias",
+              "integrators.node_D2.layers.0.weight",
+              "integrators.node_D2.layers.0.bias",
+              "integrators.node_extraA.layers.0.weight",
+              "integrators.node_extraA.layers.0.bias",
+              "integrators.node_extraB.layers.0.weight",
+              "integrators.node_extraB.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        },
+        "aligned": {
+          "initial": {
+            "mse": 0.11998727257004248,
+            "rmse": 0.3463917905638678,
+            "mae": 0.172197932448334,
+            "normalized_rmse": 0.9316489828244304,
+            "r2_vs_train_mean": 0.13203017280220408,
+            "measured_coordinates": 5440,
+            "samples": 320
+          },
+          "final": {
+            "mse": 4.7147625634568763e-05,
+            "rmse": 0.006866412865140631,
+            "mae": 0.0038458195072320557,
+            "normalized_rmse": 0.01846777763135629,
+            "r2_vs_train_mean": 0.9996589411893588,
+            "measured_coordinates": 5440,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "channel-aligned",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_2.layers.0.weight",
+              "edge_blocks.edge_e1_2.layers.0.bias",
+              "edge_blocks.edge_e1_6.layers.0.weight",
+              "edge_blocks.edge_e1_6.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e2_3.layers.0.weight",
+              "edge_blocks.edge_e2_3.layers.0.bias",
+              "edge_blocks.edge_e3_2.layers.0.weight",
+              "edge_blocks.edge_e3_2.layers.0.bias",
+              "edge_blocks.edge_e3_4.layers.0.weight",
+              "edge_blocks.edge_e3_4.layers.0.bias",
+              "edge_blocks.edge_e4_3.layers.0.weight",
+              "edge_blocks.edge_e4_3.layers.0.bias",
+              "edge_blocks.edge_e4_5.layers.0.weight",
+              "edge_blocks.edge_e4_5.layers.0.bias",
+              "edge_blocks.edge_e5_4.layers.0.weight",
+              "edge_blocks.edge_e5_4.layers.0.bias",
+              "edge_blocks.edge_e5_6.layers.0.weight",
+              "edge_blocks.edge_e5_6.layers.0.bias",
+              "edge_blocks.edge_e6_1.layers.0.weight",
+              "edge_blocks.edge_e6_1.layers.0.bias",
+              "edge_blocks.edge_e6_5.layers.0.weight",
+              "edge_blocks.edge_e6_5.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D3.weight",
+              "drives.node_D3.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D5.weight",
+              "drives.node_D5.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "integrators.node_D3.layers.0.weight",
+              "integrators.node_D3.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D5.layers.0.weight",
+              "integrators.node_D5.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias"
+            ],
+            "partial_readouts": [
+              {
+                "node": "D1",
+                "retained_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "source_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  4,
+                  5
+                ],
+                "old_width": 4,
+                "new_width": 6,
+                "copied_weight_scalars": 8
+              },
+              {
+                "node": "D2",
+                "retained_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "source_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  4,
+                  5
+                ],
+                "old_width": 4,
+                "new_width": 6,
+                "copied_weight_scalars": 8
+              }
+            ],
+            "fresh_tensors": [
+              "edge_blocks.edge_joinA.layers.0.weight",
+              "edge_blocks.edge_joinA.layers.0.bias",
+              "edge_blocks.edge_joinB.layers.0.weight",
+              "edge_blocks.edge_joinB.layers.0.bias",
+              "edge_blocks.edge_joinB.layers.2.weight",
+              "edge_blocks.edge_joinB.layers.2.bias",
+              "edge_blocks.edge_relayA.layers.0.weight",
+              "edge_blocks.edge_relayA.layers.0.bias",
+              "edge_blocks.edge_relayB.layers.0.weight",
+              "edge_blocks.edge_relayB.layers.0.bias",
+              "drives.node_extraA.weight",
+              "drives.node_extraA.bias",
+              "drives.node_extraB.weight",
+              "drives.node_extraB.bias",
+              "integrators.node_extraA.layers.0.weight",
+              "integrators.node_extraA.layers.0.bias",
+              "integrators.node_extraB.layers.0.weight",
+              "integrators.node_extraB.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        }
+      },
+      "aligned_nrmse_interval95": [
+        0.017343534156417456,
+        0.01965922688786953
+      ],
+      "aligned_nrmse": 0.01846777763135629,
+      "upper_meets_goal": true
+    },
+    {
+      "id": "contract-6-127",
+      "action": "contract",
+      "seed": 127,
+      "local_seed": 4734,
+      "base_nodes": 6,
+      "graph_change": {
+        "before_nodes": 6,
+        "after_nodes": 4,
+        "before_links": 12,
+        "after_links": 6,
+        "created_nodes": [],
+        "deleted_nodes": [
+          "D3",
+          "D5"
+        ],
+        "created_links": [
+          "bridge2",
+          "bridge4"
+        ],
+        "deleted_links": [
+          "e2_3",
+          "e3_2",
+          "e3_4",
+          "e4_3",
+          "e4_5",
+          "e5_4",
+          "e5_6",
+          "e6_5"
+        ],
+        "modified_nodes": [
+          "D2",
+          "D4",
+          "D6"
+        ],
+        "modified_links": []
+      },
+      "sizes": {
+        "train": 320,
+        "validation": 144,
+        "test": 320
+      },
+      "teacher_state_drift_rmse": 0.08271753042936325,
+      "contraction_bound": 0.8036,
+      "donor_test_nrmse": 0.01186736878418918,
+      "training_settings": {
+        "warmup": 148,
+        "refinement": 36,
+        "batch": 96,
+        "rate": 0.012,
+        "refinement_rate": 0.0045,
+        "validation_every": 12,
+        "seed": 4734,
+        "gradient": "implicit",
+        "solver": {
+          "tolerance": 1e-05,
+          "iterations": 180,
+          "adjoint_iterations": 90,
+          "adjoint_tolerance": 1e-06,
+          "damping": 1.0
+        },
+        "optimizer": "adam"
+      },
+      "methods": {
+        "cold": {
+          "initial": {
+            "mse": 0.4015759231649813,
+            "rmse": 0.6337001839710805,
+            "mae": 0.507527047226722,
+            "normalized_rmse": 1.7146649360099881,
+            "r2_vs_train_mean": -1.9400758427821367,
+            "measured_coordinates": 2560,
+            "samples": 320
+          },
+          "final": {
+            "mse": 7.191256803950558e-05,
+            "rmse": 0.00848012783155452,
+            "mae": 0.0056238086865505466,
+            "normalized_rmse": 0.022945516213251603,
+            "r2_vs_train_mean": 0.9994735032857074,
+            "measured_coordinates": 2560,
+            "samples": 320
+          },
+          "transfer": null
+        },
+        "strict": {
+          "initial": {
+            "mse": 0.025477622424984865,
+            "rmse": 0.1596171119428768,
+            "mae": 0.11273778770400895,
+            "normalized_rmse": 0.43189172412820703,
+            "r2_vs_train_mean": 0.8134695386295647,
+            "measured_coordinates": 2560,
+            "samples": 320
+          },
+          "final": {
+            "mse": 5.1317678468472085e-06,
+            "rmse": 0.002265340558690284,
+            "mae": 0.0016298919427185864,
+            "normalized_rmse": 0.0061295548310662485,
+            "r2_vs_train_mean": 0.999962428557573,
+            "measured_coordinates": 2560,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "strict",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_2.layers.0.weight",
+              "edge_blocks.edge_e1_2.layers.0.bias",
+              "edge_blocks.edge_e1_6.layers.0.weight",
+              "edge_blocks.edge_e1_6.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e6_1.layers.0.weight",
+              "edge_blocks.edge_e6_1.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias"
+            ],
+            "partial_readouts": [],
+            "fresh_tensors": [
+              "edge_blocks.edge_bridge2.layers.0.weight",
+              "edge_blocks.edge_bridge2.layers.0.bias",
+              "edge_blocks.edge_bridge2.layers.2.weight",
+              "edge_blocks.edge_bridge2.layers.2.bias",
+              "edge_blocks.edge_bridge4.layers.0.weight",
+              "edge_blocks.edge_bridge4.layers.0.bias",
+              "integrators.node_D2.layers.0.weight",
+              "integrators.node_D2.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        },
+        "aligned": {
+          "initial": {
+            "mse": 0.014556501788830018,
+            "rmse": 0.1206503285898137,
+            "mae": 0.0652020134124541,
+            "normalized_rmse": 0.3264554645615787,
+            "r2_vs_train_mean": 0.8934268296578839,
+            "measured_coordinates": 2560,
+            "samples": 320
+          },
+          "final": {
+            "mse": 3.7156952103030113e-06,
+            "rmse": 0.00192761386441969,
+            "mae": 0.00136193832064464,
+            "normalized_rmse": 0.005215734486259815,
+            "r2_vs_train_mean": 0.9999727961137689,
+            "measured_coordinates": 2560,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "channel-aligned",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_2.layers.0.weight",
+              "edge_blocks.edge_e1_2.layers.0.bias",
+              "edge_blocks.edge_e1_6.layers.0.weight",
+              "edge_blocks.edge_e1_6.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e6_1.layers.0.weight",
+              "edge_blocks.edge_e6_1.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias"
+            ],
+            "partial_readouts": [
+              {
+                "node": "D2",
+                "retained_columns": [
+                  0,
+                  1
+                ],
+                "source_columns": [
+                  0,
+                  1
+                ],
+                "new_columns": [],
+                "old_width": 4,
+                "new_width": 2,
+                "copied_weight_scalars": 4
+              },
+              {
+                "node": "D6",
+                "retained_columns": [
+                  0,
+                  1
+                ],
+                "source_columns": [
+                  0,
+                  1
+                ],
+                "new_columns": [
+                  2,
+                  3
+                ],
+                "old_width": 4,
+                "new_width": 4,
+                "copied_weight_scalars": 4
+              }
+            ],
+            "fresh_tensors": [
+              "edge_blocks.edge_bridge2.layers.0.weight",
+              "edge_blocks.edge_bridge2.layers.0.bias",
+              "edge_blocks.edge_bridge2.layers.2.weight",
+              "edge_blocks.edge_bridge2.layers.2.bias",
+              "edge_blocks.edge_bridge4.layers.0.weight",
+              "edge_blocks.edge_bridge4.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        }
+      },
+      "aligned_nrmse_interval95": [
+        0.004966012861225424,
+        0.005469986971644263
+      ],
+      "aligned_nrmse": 0.005215734486259815,
+      "upper_meets_goal": true
+    },
+    {
+      "id": "rewire-6-127",
+      "action": "rewire",
+      "seed": 127,
+      "local_seed": 4835,
+      "base_nodes": 6,
+      "graph_change": {
+        "before_nodes": 6,
+        "after_nodes": 6,
+        "before_links": 12,
+        "after_links": 12,
+        "created_nodes": [],
+        "deleted_nodes": [],
+        "created_links": [
+          "skip2",
+          "skip5"
+        ],
+        "deleted_links": [
+          "e1_2",
+          "e4_5"
+        ],
+        "modified_nodes": [
+          "D2",
+          "D5"
+        ],
+        "modified_links": []
+      },
+      "sizes": {
+        "train": 320,
+        "validation": 144,
+        "test": 320
+      },
+      "teacher_state_drift_rmse": 0.03550314903259277,
+      "contraction_bound": 0.8036,
+      "donor_test_nrmse": 0.01186736878418918,
+      "training_settings": {
+        "warmup": 148,
+        "refinement": 36,
+        "batch": 96,
+        "rate": 0.012,
+        "refinement_rate": 0.0045,
+        "validation_every": 12,
+        "seed": 4835,
+        "gradient": "implicit",
+        "solver": {
+          "tolerance": 1e-05,
+          "iterations": 180,
+          "adjoint_iterations": 90,
+          "adjoint_tolerance": 1e-06,
+          "damping": 1.0
+        },
+        "optimizer": "adam"
+      },
+      "methods": {
+        "cold": {
+          "initial": {
+            "mse": 0.5540292653573828,
+            "rmse": 0.7443314217184324,
+            "mae": 0.6234821181513932,
+            "normalized_rmse": 1.9221741675655433,
+            "r2_vs_train_mean": -2.694753530456289,
+            "measured_coordinates": 3840,
+            "samples": 320
+          },
+          "final": {
+            "mse": 0.0007104199277334018,
+            "rmse": 0.026653703827674718,
+            "mae": 0.017580474498906064,
+            "normalized_rmse": 0.06883097968539041,
+            "r2_vs_train_mean": 0.9952622962355494,
+            "measured_coordinates": 3840,
+            "samples": 320
+          },
+          "transfer": null
+        },
+        "strict": {
+          "initial": {
+            "mse": 0.010005604138451705,
+            "rmse": 0.1000280167675622,
+            "mae": 0.062412901054691855,
+            "normalized_rmse": 0.25831405776142813,
+            "r2_vs_train_mean": 0.9332738475628256,
+            "measured_coordinates": 3840,
+            "samples": 320
+          },
+          "final": {
+            "mse": 2.912974157999871e-05,
+            "rmse": 0.005397197567256429,
+            "mae": 0.00323447996208112,
+            "normalized_rmse": 0.013937815116116834,
+            "r2_vs_train_mean": 0.9998057373097889,
+            "measured_coordinates": 3840,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "strict",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_6.layers.0.weight",
+              "edge_blocks.edge_e1_6.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e2_3.layers.0.weight",
+              "edge_blocks.edge_e2_3.layers.0.bias",
+              "edge_blocks.edge_e3_2.layers.0.weight",
+              "edge_blocks.edge_e3_2.layers.0.bias",
+              "edge_blocks.edge_e3_4.layers.0.weight",
+              "edge_blocks.edge_e3_4.layers.0.bias",
+              "edge_blocks.edge_e4_3.layers.0.weight",
+              "edge_blocks.edge_e4_3.layers.0.bias",
+              "edge_blocks.edge_e5_4.layers.0.weight",
+              "edge_blocks.edge_e5_4.layers.0.bias",
+              "edge_blocks.edge_e5_6.layers.0.weight",
+              "edge_blocks.edge_e5_6.layers.0.bias",
+              "edge_blocks.edge_e6_1.layers.0.weight",
+              "edge_blocks.edge_e6_1.layers.0.bias",
+              "edge_blocks.edge_e6_5.layers.0.weight",
+              "edge_blocks.edge_e6_5.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D3.weight",
+              "drives.node_D3.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D5.weight",
+              "drives.node_D5.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias",
+              "integrators.node_D3.layers.0.weight",
+              "integrators.node_D3.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias"
+            ],
+            "partial_readouts": [],
+            "fresh_tensors": [
+              "edge_blocks.edge_skip2.layers.0.weight",
+              "edge_blocks.edge_skip2.layers.0.bias",
+              "edge_blocks.edge_skip5.layers.0.weight",
+              "edge_blocks.edge_skip5.layers.0.bias",
+              "integrators.node_D2.layers.0.weight",
+              "integrators.node_D2.layers.0.bias",
+              "integrators.node_D5.layers.0.weight",
+              "integrators.node_D5.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        },
+        "aligned": {
+          "initial": {
+            "mse": 0.0013467986350746918,
+            "rmse": 0.03669875522513934,
+            "mae": 0.02520154681466617,
+            "normalized_rmse": 0.09477149186140152,
+            "r2_vs_train_mean": 0.9910183643303643,
+            "measured_coordinates": 3840,
+            "samples": 320
+          },
+          "final": {
+            "mse": 1.0317406142954208e-05,
+            "rmse": 0.003212071939255752,
+            "mae": 0.0020157708859945465,
+            "normalized_rmse": 0.008294909399021909,
+            "r2_vs_train_mean": 0.999931194478062,
+            "measured_coordinates": 3840,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "channel-aligned",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_6.layers.0.weight",
+              "edge_blocks.edge_e1_6.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e2_3.layers.0.weight",
+              "edge_blocks.edge_e2_3.layers.0.bias",
+              "edge_blocks.edge_e3_2.layers.0.weight",
+              "edge_blocks.edge_e3_2.layers.0.bias",
+              "edge_blocks.edge_e3_4.layers.0.weight",
+              "edge_blocks.edge_e3_4.layers.0.bias",
+              "edge_blocks.edge_e4_3.layers.0.weight",
+              "edge_blocks.edge_e4_3.layers.0.bias",
+              "edge_blocks.edge_e5_4.layers.0.weight",
+              "edge_blocks.edge_e5_4.layers.0.bias",
+              "edge_blocks.edge_e5_6.layers.0.weight",
+              "edge_blocks.edge_e5_6.layers.0.bias",
+              "edge_blocks.edge_e6_1.layers.0.weight",
+              "edge_blocks.edge_e6_1.layers.0.bias",
+              "edge_blocks.edge_e6_5.layers.0.weight",
+              "edge_blocks.edge_e6_5.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D3.weight",
+              "drives.node_D3.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D5.weight",
+              "drives.node_D5.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias",
+              "integrators.node_D3.layers.0.weight",
+              "integrators.node_D3.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias"
+            ],
+            "partial_readouts": [
+              {
+                "node": "D2",
+                "retained_columns": [
+                  0,
+                  1
+                ],
+                "source_columns": [
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  2,
+                  3
+                ],
+                "old_width": 4,
+                "new_width": 4,
+                "copied_weight_scalars": 4
+              },
+              {
+                "node": "D5",
+                "retained_columns": [
+                  0,
+                  1
+                ],
+                "source_columns": [
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  2,
+                  3
+                ],
+                "old_width": 4,
+                "new_width": 4,
+                "copied_weight_scalars": 4
+              }
+            ],
+            "fresh_tensors": [
+              "edge_blocks.edge_skip2.layers.0.weight",
+              "edge_blocks.edge_skip2.layers.0.bias",
+              "edge_blocks.edge_skip5.layers.0.weight",
+              "edge_blocks.edge_skip5.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        }
+      },
+      "aligned_nrmse_interval95": [
+        0.007782109087258023,
+        0.008835965627407384
+      ],
+      "aligned_nrmse": 0.00829490939902191,
+      "upper_meets_goal": true
+    },
+    {
+      "id": "expand-10-101",
+      "action": "expand",
+      "seed": 101,
+      "local_seed": 6611,
+      "base_nodes": 10,
+      "graph_change": {
+        "before_nodes": 10,
+        "after_nodes": 12,
+        "before_links": 20,
+        "after_links": 24,
+        "created_nodes": [
+          "extraA",
+          "extraB"
+        ],
+        "deleted_nodes": [],
+        "created_links": [
+          "joinA",
+          "joinB",
+          "relayA",
+          "relayB"
+        ],
+        "deleted_links": [],
+        "modified_nodes": [
+          "D1",
+          "D2"
+        ],
+        "modified_links": []
+      },
+      "sizes": {
+        "train": 320,
+        "validation": 144,
+        "test": 320
+      },
+      "teacher_state_drift_rmse": 0.027681561186909676,
+      "contraction_bound": 0.8036,
+      "donor_test_nrmse": 0.020358687626142666,
+      "training_settings": {
+        "warmup": 148,
+        "refinement": 36,
+        "batch": 96,
+        "rate": 0.012,
+        "refinement_rate": 0.0045,
+        "validation_every": 12,
+        "seed": 6611,
+        "gradient": "implicit",
+        "solver": {
+          "tolerance": 1e-05,
+          "iterations": 180,
+          "adjoint_iterations": 90,
+          "adjoint_tolerance": 1e-06,
+          "damping": 1.0
+        },
+        "optimizer": "adam"
+      },
+      "methods": {
+        "cold": {
+          "initial": {
+            "mse": 0.42853109347870616,
+            "rmse": 0.6546228635471771,
+            "mae": 0.5240726967243244,
+            "normalized_rmse": 1.6852907028019037,
+            "r2_vs_train_mean": -1.8402047529505348,
+            "measured_coordinates": 8000,
+            "samples": 320
+          },
+          "final": {
+            "mse": 0.00031630918855627175,
+            "rmse": 0.017785083315977796,
+            "mae": 0.011800638675587834,
+            "normalized_rmse": 0.04578672275294666,
+            "r2_vs_train_mean": 0.9979035760195448,
+            "measured_coordinates": 8000,
+            "samples": 320
+          },
+          "transfer": null
+        },
+        "strict": {
+          "initial": {
+            "mse": 0.08944525006400031,
+            "rmse": 0.29907398760841825,
+            "mae": 0.14408003014801943,
+            "normalized_rmse": 0.7699495982086715,
+            "r2_vs_train_mean": 0.4071776162183053,
+            "measured_coordinates": 8000,
+            "samples": 320
+          },
+          "final": {
+            "mse": 6.918083174267788e-05,
+            "rmse": 0.00831750153247223,
+            "mae": 0.0043938835235894655,
+            "normalized_rmse": 0.02141295207329072,
+            "r2_vs_train_mean": 0.999541485483507,
+            "measured_coordinates": 8000,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "strict",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_2.layers.0.weight",
+              "edge_blocks.edge_e1_2.layers.0.bias",
+              "edge_blocks.edge_e1_10.layers.0.weight",
+              "edge_blocks.edge_e1_10.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e2_3.layers.0.weight",
+              "edge_blocks.edge_e2_3.layers.0.bias",
+              "edge_blocks.edge_e3_2.layers.0.weight",
+              "edge_blocks.edge_e3_2.layers.0.bias",
+              "edge_blocks.edge_e3_4.layers.0.weight",
+              "edge_blocks.edge_e3_4.layers.0.bias",
+              "edge_blocks.edge_e4_3.layers.0.weight",
+              "edge_blocks.edge_e4_3.layers.0.bias",
+              "edge_blocks.edge_e4_5.layers.0.weight",
+              "edge_blocks.edge_e4_5.layers.0.bias",
+              "edge_blocks.edge_e5_4.layers.0.weight",
+              "edge_blocks.edge_e5_4.layers.0.bias",
+              "edge_blocks.edge_e5_6.layers.0.weight",
+              "edge_blocks.edge_e5_6.layers.0.bias",
+              "edge_blocks.edge_e6_5.layers.0.weight",
+              "edge_blocks.edge_e6_5.layers.0.bias",
+              "edge_blocks.edge_e6_7.layers.0.weight",
+              "edge_blocks.edge_e6_7.layers.0.bias",
+              "edge_blocks.edge_e7_6.layers.0.weight",
+              "edge_blocks.edge_e7_6.layers.0.bias",
+              "edge_blocks.edge_e7_8.layers.0.weight",
+              "edge_blocks.edge_e7_8.layers.0.bias",
+              "edge_blocks.edge_e8_7.layers.0.weight",
+              "edge_blocks.edge_e8_7.layers.0.bias",
+              "edge_blocks.edge_e8_9.layers.0.weight",
+              "edge_blocks.edge_e8_9.layers.0.bias",
+              "edge_blocks.edge_e9_8.layers.0.weight",
+              "edge_blocks.edge_e9_8.layers.0.bias",
+              "edge_blocks.edge_e9_10.layers.0.weight",
+              "edge_blocks.edge_e9_10.layers.0.bias",
+              "edge_blocks.edge_e10_1.layers.0.weight",
+              "edge_blocks.edge_e10_1.layers.0.bias",
+              "edge_blocks.edge_e10_9.layers.0.weight",
+              "edge_blocks.edge_e10_9.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D3.weight",
+              "drives.node_D3.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D5.weight",
+              "drives.node_D5.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "drives.node_D7.weight",
+              "drives.node_D7.bias",
+              "drives.node_D8.weight",
+              "drives.node_D8.bias",
+              "drives.node_D9.weight",
+              "drives.node_D9.bias",
+              "drives.node_D10.weight",
+              "drives.node_D10.bias",
+              "integrators.node_D3.layers.0.weight",
+              "integrators.node_D3.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D5.layers.0.weight",
+              "integrators.node_D5.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias",
+              "integrators.node_D7.layers.0.weight",
+              "integrators.node_D7.layers.0.bias",
+              "integrators.node_D8.layers.0.weight",
+              "integrators.node_D8.layers.0.bias",
+              "integrators.node_D9.layers.0.weight",
+              "integrators.node_D9.layers.0.bias",
+              "integrators.node_D10.layers.0.weight",
+              "integrators.node_D10.layers.0.bias"
+            ],
+            "partial_readouts": [],
+            "fresh_tensors": [
+              "edge_blocks.edge_joinA.layers.0.weight",
+              "edge_blocks.edge_joinA.layers.0.bias",
+              "edge_blocks.edge_joinB.layers.0.weight",
+              "edge_blocks.edge_joinB.layers.0.bias",
+              "edge_blocks.edge_joinB.layers.2.weight",
+              "edge_blocks.edge_joinB.layers.2.bias",
+              "edge_blocks.edge_relayA.layers.0.weight",
+              "edge_blocks.edge_relayA.layers.0.bias",
+              "edge_blocks.edge_relayB.layers.0.weight",
+              "edge_blocks.edge_relayB.layers.0.bias",
+              "drives.node_extraA.weight",
+              "drives.node_extraA.bias",
+              "drives.node_extraB.weight",
+              "drives.node_extraB.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias",
+              "integrators.node_D2.layers.0.weight",
+              "integrators.node_D2.layers.0.bias",
+              "integrators.node_extraA.layers.0.weight",
+              "integrators.node_extraA.layers.0.bias",
+              "integrators.node_extraB.layers.0.weight",
+              "integrators.node_extraB.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        },
+        "aligned": {
+          "initial": {
+            "mse": 0.08236091455371283,
+            "rmse": 0.28698591351094715,
+            "mae": 0.11853221444743395,
+            "normalized_rmse": 0.738829513613917,
+            "r2_vs_train_mean": 0.4541309498130228,
+            "measured_coordinates": 8000,
+            "samples": 320
+          },
+          "final": {
+            "mse": 5.445823596309138e-05,
+            "rmse": 0.007379582370506571,
+            "mae": 0.0035463705192814816,
+            "normalized_rmse": 0.018998330568818073,
+            "r2_vs_train_mean": 0.9996390634355979,
+            "measured_coordinates": 8000,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "channel-aligned",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_2.layers.0.weight",
+              "edge_blocks.edge_e1_2.layers.0.bias",
+              "edge_blocks.edge_e1_10.layers.0.weight",
+              "edge_blocks.edge_e1_10.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e2_3.layers.0.weight",
+              "edge_blocks.edge_e2_3.layers.0.bias",
+              "edge_blocks.edge_e3_2.layers.0.weight",
+              "edge_blocks.edge_e3_2.layers.0.bias",
+              "edge_blocks.edge_e3_4.layers.0.weight",
+              "edge_blocks.edge_e3_4.layers.0.bias",
+              "edge_blocks.edge_e4_3.layers.0.weight",
+              "edge_blocks.edge_e4_3.layers.0.bias",
+              "edge_blocks.edge_e4_5.layers.0.weight",
+              "edge_blocks.edge_e4_5.layers.0.bias",
+              "edge_blocks.edge_e5_4.layers.0.weight",
+              "edge_blocks.edge_e5_4.layers.0.bias",
+              "edge_blocks.edge_e5_6.layers.0.weight",
+              "edge_blocks.edge_e5_6.layers.0.bias",
+              "edge_blocks.edge_e6_5.layers.0.weight",
+              "edge_blocks.edge_e6_5.layers.0.bias",
+              "edge_blocks.edge_e6_7.layers.0.weight",
+              "edge_blocks.edge_e6_7.layers.0.bias",
+              "edge_blocks.edge_e7_6.layers.0.weight",
+              "edge_blocks.edge_e7_6.layers.0.bias",
+              "edge_blocks.edge_e7_8.layers.0.weight",
+              "edge_blocks.edge_e7_8.layers.0.bias",
+              "edge_blocks.edge_e8_7.layers.0.weight",
+              "edge_blocks.edge_e8_7.layers.0.bias",
+              "edge_blocks.edge_e8_9.layers.0.weight",
+              "edge_blocks.edge_e8_9.layers.0.bias",
+              "edge_blocks.edge_e9_8.layers.0.weight",
+              "edge_blocks.edge_e9_8.layers.0.bias",
+              "edge_blocks.edge_e9_10.layers.0.weight",
+              "edge_blocks.edge_e9_10.layers.0.bias",
+              "edge_blocks.edge_e10_1.layers.0.weight",
+              "edge_blocks.edge_e10_1.layers.0.bias",
+              "edge_blocks.edge_e10_9.layers.0.weight",
+              "edge_blocks.edge_e10_9.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D3.weight",
+              "drives.node_D3.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D5.weight",
+              "drives.node_D5.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "drives.node_D7.weight",
+              "drives.node_D7.bias",
+              "drives.node_D8.weight",
+              "drives.node_D8.bias",
+              "drives.node_D9.weight",
+              "drives.node_D9.bias",
+              "drives.node_D10.weight",
+              "drives.node_D10.bias",
+              "integrators.node_D3.layers.0.weight",
+              "integrators.node_D3.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D5.layers.0.weight",
+              "integrators.node_D5.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias",
+              "integrators.node_D7.layers.0.weight",
+              "integrators.node_D7.layers.0.bias",
+              "integrators.node_D8.layers.0.weight",
+              "integrators.node_D8.layers.0.bias",
+              "integrators.node_D9.layers.0.weight",
+              "integrators.node_D9.layers.0.bias",
+              "integrators.node_D10.layers.0.weight",
+              "integrators.node_D10.layers.0.bias"
+            ],
+            "partial_readouts": [
+              {
+                "node": "D1",
+                "retained_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "source_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  4,
+                  5
+                ],
+                "old_width": 4,
+                "new_width": 6,
+                "copied_weight_scalars": 8
+              },
+              {
+                "node": "D2",
+                "retained_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "source_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  4,
+                  5
+                ],
+                "old_width": 4,
+                "new_width": 6,
+                "copied_weight_scalars": 8
+              }
+            ],
+            "fresh_tensors": [
+              "edge_blocks.edge_joinA.layers.0.weight",
+              "edge_blocks.edge_joinA.layers.0.bias",
+              "edge_blocks.edge_joinB.layers.0.weight",
+              "edge_blocks.edge_joinB.layers.0.bias",
+              "edge_blocks.edge_joinB.layers.2.weight",
+              "edge_blocks.edge_joinB.layers.2.bias",
+              "edge_blocks.edge_relayA.layers.0.weight",
+              "edge_blocks.edge_relayA.layers.0.bias",
+              "edge_blocks.edge_relayB.layers.0.weight",
+              "edge_blocks.edge_relayB.layers.0.bias",
+              "drives.node_extraA.weight",
+              "drives.node_extraA.bias",
+              "drives.node_extraB.weight",
+              "drives.node_extraB.bias",
+              "integrators.node_extraA.layers.0.weight",
+              "integrators.node_extraA.layers.0.bias",
+              "integrators.node_extraB.layers.0.weight",
+              "integrators.node_extraB.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        }
+      },
+      "aligned_nrmse_interval95": [
+        0.017935449637130597,
+        0.020046377924638734
+      ],
+      "aligned_nrmse": 0.018998330568818077,
+      "upper_meets_goal": true
+    },
+    {
+      "id": "contract-10-101",
+      "action": "contract",
+      "seed": 101,
+      "local_seed": 6712,
+      "base_nodes": 10,
+      "graph_change": {
+        "before_nodes": 10,
+        "after_nodes": 8,
+        "before_links": 20,
+        "after_links": 14,
+        "created_nodes": [],
+        "deleted_nodes": [
+          "D3",
+          "D5"
+        ],
+        "created_links": [
+          "bridge2",
+          "bridge4"
+        ],
+        "deleted_links": [
+          "e2_3",
+          "e3_2",
+          "e3_4",
+          "e4_3",
+          "e4_5",
+          "e5_4",
+          "e5_6",
+          "e6_5"
+        ],
+        "modified_nodes": [
+          "D2",
+          "D4",
+          "D6"
+        ],
+        "modified_links": []
+      },
+      "sizes": {
+        "train": 320,
+        "validation": 144,
+        "test": 320
+      },
+      "teacher_state_drift_rmse": 0.04925999790430069,
+      "contraction_bound": 0.8036,
+      "donor_test_nrmse": 0.020358687626142666,
+      "training_settings": {
+        "warmup": 148,
+        "refinement": 36,
+        "batch": 96,
+        "rate": 0.012,
+        "refinement_rate": 0.0045,
+        "validation_every": 12,
+        "seed": 6712,
+        "gradient": "implicit",
+        "solver": {
+          "tolerance": 1e-05,
+          "iterations": 180,
+          "adjoint_iterations": 90,
+          "adjoint_tolerance": 1e-06,
+          "damping": 1.0
+        },
+        "optimizer": "adam"
+      },
+      "methods": {
+        "cold": {
+          "initial": {
+            "mse": 0.4612194300542347,
+            "rmse": 0.6791313790823059,
+            "mae": 0.5527633415422315,
+            "normalized_rmse": 1.8207793829610128,
+            "r2_vs_train_mean": -2.315237561415887,
+            "measured_coordinates": 5120,
+            "samples": 320
+          },
+          "final": {
+            "mse": 0.0004394247581536568,
+            "rmse": 0.02096246068937654,
+            "mae": 0.01351017326044257,
+            "normalized_rmse": 0.05620122617647713,
+            "r2_vs_train_mean": 0.9968414221762605,
+            "measured_coordinates": 5120,
+            "samples": 320
+          },
+          "transfer": null
+        },
+        "strict": {
+          "initial": {
+            "mse": 0.026262366301802665,
+            "rmse": 0.16205667620250228,
+            "mae": 0.08750895323862551,
+            "normalized_rmse": 0.4344806674953307,
+            "r2_vs_train_mean": 0.8112265495728119,
+            "measured_coordinates": 5120,
+            "samples": 320
+          },
+          "final": {
+            "mse": 1.5834109924916e-05,
+            "rmse": 0.003979209711100434,
+            "mae": 0.002516363253096188,
+            "normalized_rmse": 0.01066842620678236,
+            "r2_vs_train_mean": 0.9998861846822704,
+            "measured_coordinates": 5120,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "strict",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_2.layers.0.weight",
+              "edge_blocks.edge_e1_2.layers.0.bias",
+              "edge_blocks.edge_e1_10.layers.0.weight",
+              "edge_blocks.edge_e1_10.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e6_7.layers.0.weight",
+              "edge_blocks.edge_e6_7.layers.0.bias",
+              "edge_blocks.edge_e7_6.layers.0.weight",
+              "edge_blocks.edge_e7_6.layers.0.bias",
+              "edge_blocks.edge_e7_8.layers.0.weight",
+              "edge_blocks.edge_e7_8.layers.0.bias",
+              "edge_blocks.edge_e8_7.layers.0.weight",
+              "edge_blocks.edge_e8_7.layers.0.bias",
+              "edge_blocks.edge_e8_9.layers.0.weight",
+              "edge_blocks.edge_e8_9.layers.0.bias",
+              "edge_blocks.edge_e9_8.layers.0.weight",
+              "edge_blocks.edge_e9_8.layers.0.bias",
+              "edge_blocks.edge_e9_10.layers.0.weight",
+              "edge_blocks.edge_e9_10.layers.0.bias",
+              "edge_blocks.edge_e10_1.layers.0.weight",
+              "edge_blocks.edge_e10_1.layers.0.bias",
+              "edge_blocks.edge_e10_9.layers.0.weight",
+              "edge_blocks.edge_e10_9.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "drives.node_D7.weight",
+              "drives.node_D7.bias",
+              "drives.node_D8.weight",
+              "drives.node_D8.bias",
+              "drives.node_D9.weight",
+              "drives.node_D9.bias",
+              "drives.node_D10.weight",
+              "drives.node_D10.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias",
+              "integrators.node_D7.layers.0.weight",
+              "integrators.node_D7.layers.0.bias",
+              "integrators.node_D8.layers.0.weight",
+              "integrators.node_D8.layers.0.bias",
+              "integrators.node_D9.layers.0.weight",
+              "integrators.node_D9.layers.0.bias",
+              "integrators.node_D10.layers.0.weight",
+              "integrators.node_D10.layers.0.bias"
+            ],
+            "partial_readouts": [],
+            "fresh_tensors": [
+              "edge_blocks.edge_bridge2.layers.0.weight",
+              "edge_blocks.edge_bridge2.layers.0.bias",
+              "edge_blocks.edge_bridge2.layers.2.weight",
+              "edge_blocks.edge_bridge2.layers.2.bias",
+              "edge_blocks.edge_bridge4.layers.0.weight",
+              "edge_blocks.edge_bridge4.layers.0.bias",
+              "integrators.node_D2.layers.0.weight",
+              "integrators.node_D2.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        },
+        "aligned": {
+          "initial": {
+            "mse": 0.011404903757933378,
+            "rmse": 0.1067937440018533,
+            "mae": 0.04480521652811831,
+            "normalized_rmse": 0.28631845515744475,
+            "r2_vs_train_mean": 0.9180217422362543,
+            "measured_coordinates": 5120,
+            "samples": 320
+          },
+          "final": {
+            "mse": 9.564444310749117e-06,
+            "rmse": 0.003092643579649798,
+            "mae": 0.0021075660812698515,
+            "normalized_rmse": 0.008291505652826943,
+            "r2_vs_train_mean": 0.9999312509340091,
+            "measured_coordinates": 5120,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "channel-aligned",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_2.layers.0.weight",
+              "edge_blocks.edge_e1_2.layers.0.bias",
+              "edge_blocks.edge_e1_10.layers.0.weight",
+              "edge_blocks.edge_e1_10.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e6_7.layers.0.weight",
+              "edge_blocks.edge_e6_7.layers.0.bias",
+              "edge_blocks.edge_e7_6.layers.0.weight",
+              "edge_blocks.edge_e7_6.layers.0.bias",
+              "edge_blocks.edge_e7_8.layers.0.weight",
+              "edge_blocks.edge_e7_8.layers.0.bias",
+              "edge_blocks.edge_e8_7.layers.0.weight",
+              "edge_blocks.edge_e8_7.layers.0.bias",
+              "edge_blocks.edge_e8_9.layers.0.weight",
+              "edge_blocks.edge_e8_9.layers.0.bias",
+              "edge_blocks.edge_e9_8.layers.0.weight",
+              "edge_blocks.edge_e9_8.layers.0.bias",
+              "edge_blocks.edge_e9_10.layers.0.weight",
+              "edge_blocks.edge_e9_10.layers.0.bias",
+              "edge_blocks.edge_e10_1.layers.0.weight",
+              "edge_blocks.edge_e10_1.layers.0.bias",
+              "edge_blocks.edge_e10_9.layers.0.weight",
+              "edge_blocks.edge_e10_9.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "drives.node_D7.weight",
+              "drives.node_D7.bias",
+              "drives.node_D8.weight",
+              "drives.node_D8.bias",
+              "drives.node_D9.weight",
+              "drives.node_D9.bias",
+              "drives.node_D10.weight",
+              "drives.node_D10.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias",
+              "integrators.node_D7.layers.0.weight",
+              "integrators.node_D7.layers.0.bias",
+              "integrators.node_D8.layers.0.weight",
+              "integrators.node_D8.layers.0.bias",
+              "integrators.node_D9.layers.0.weight",
+              "integrators.node_D9.layers.0.bias",
+              "integrators.node_D10.layers.0.weight",
+              "integrators.node_D10.layers.0.bias"
+            ],
+            "partial_readouts": [
+              {
+                "node": "D2",
+                "retained_columns": [
+                  0,
+                  1
+                ],
+                "source_columns": [
+                  0,
+                  1
+                ],
+                "new_columns": [],
+                "old_width": 4,
+                "new_width": 2,
+                "copied_weight_scalars": 4
+              },
+              {
+                "node": "D6",
+                "retained_columns": [
+                  0,
+                  1
+                ],
+                "source_columns": [
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  2,
+                  3
+                ],
+                "old_width": 4,
+                "new_width": 4,
+                "copied_weight_scalars": 4
+              }
+            ],
+            "fresh_tensors": [
+              "edge_blocks.edge_bridge2.layers.0.weight",
+              "edge_blocks.edge_bridge2.layers.0.bias",
+              "edge_blocks.edge_bridge2.layers.2.weight",
+              "edge_blocks.edge_bridge2.layers.2.bias",
+              "edge_blocks.edge_bridge4.layers.0.weight",
+              "edge_blocks.edge_bridge4.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        }
+      },
+      "aligned_nrmse_interval95": [
+        0.007948153478079908,
+        0.008662814658371829
+      ],
+      "aligned_nrmse": 0.008291505652826943,
+      "upper_meets_goal": true
+    },
+    {
+      "id": "rewire-10-101",
+      "action": "rewire",
+      "seed": 101,
+      "local_seed": 6813,
+      "base_nodes": 10,
+      "graph_change": {
+        "before_nodes": 10,
+        "after_nodes": 10,
+        "before_links": 20,
+        "after_links": 20,
+        "created_nodes": [],
+        "deleted_nodes": [],
+        "created_links": [
+          "skip2",
+          "skip5"
+        ],
+        "deleted_links": [
+          "e1_2",
+          "e4_5"
+        ],
+        "modified_nodes": [
+          "D2",
+          "D5"
+        ],
+        "modified_links": []
+      },
+      "sizes": {
+        "train": 320,
+        "validation": 144,
+        "test": 320
+      },
+      "teacher_state_drift_rmse": 0.03354464843869209,
+      "contraction_bound": 0.8036,
+      "donor_test_nrmse": 0.020358687626142666,
+      "training_settings": {
+        "warmup": 148,
+        "refinement": 36,
+        "batch": 96,
+        "rate": 0.012,
+        "refinement_rate": 0.0045,
+        "validation_every": 12,
+        "seed": 6813,
+        "gradient": "implicit",
+        "solver": {
+          "tolerance": 1e-05,
+          "iterations": 180,
+          "adjoint_iterations": 90,
+          "adjoint_tolerance": 1e-06,
+          "damping": 1.0
+        },
+        "optimizer": "adam"
+      },
+      "methods": {
+        "cold": {
+          "initial": {
+            "mse": 0.4388281492978923,
+            "rmse": 0.6624410534514692,
+            "mae": 0.5340769023304892,
+            "normalized_rmse": 1.7776831608553278,
+            "r2_vs_train_mean": -2.160157420388589,
+            "measured_coordinates": 6400,
+            "samples": 320
+          },
+          "final": {
+            "mse": 0.0009120589442766963,
+            "rmse": 0.03020031364533647,
+            "mae": 0.018362244283516703,
+            "normalized_rmse": 0.08104357171124077,
+            "r2_vs_train_mean": 0.993431939484285,
+            "measured_coordinates": 6400,
+            "samples": 320
+          },
+          "transfer": null
+        },
+        "strict": {
+          "initial": {
+            "mse": 0.015859010616190657,
+            "rmse": 0.12593256376406642,
+            "mae": 0.06643977880017701,
+            "normalized_rmse": 0.33794433005067587,
+            "r2_vs_train_mean": 0.8857936297865998,
+            "measured_coordinates": 6400,
+            "samples": 320
+          },
+          "final": {
+            "mse": 3.9237521562212e-05,
+            "rmse": 0.006263986076150872,
+            "mae": 0.003168271452441331,
+            "normalized_rmse": 0.016809620281514497,
+            "r2_vs_train_mean": 0.9997174366659913,
+            "measured_coordinates": 6400,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "strict",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_10.layers.0.weight",
+              "edge_blocks.edge_e1_10.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e2_3.layers.0.weight",
+              "edge_blocks.edge_e2_3.layers.0.bias",
+              "edge_blocks.edge_e3_2.layers.0.weight",
+              "edge_blocks.edge_e3_2.layers.0.bias",
+              "edge_blocks.edge_e3_4.layers.0.weight",
+              "edge_blocks.edge_e3_4.layers.0.bias",
+              "edge_blocks.edge_e4_3.layers.0.weight",
+              "edge_blocks.edge_e4_3.layers.0.bias",
+              "edge_blocks.edge_e5_4.layers.0.weight",
+              "edge_blocks.edge_e5_4.layers.0.bias",
+              "edge_blocks.edge_e5_6.layers.0.weight",
+              "edge_blocks.edge_e5_6.layers.0.bias",
+              "edge_blocks.edge_e6_5.layers.0.weight",
+              "edge_blocks.edge_e6_5.layers.0.bias",
+              "edge_blocks.edge_e6_7.layers.0.weight",
+              "edge_blocks.edge_e6_7.layers.0.bias",
+              "edge_blocks.edge_e7_6.layers.0.weight",
+              "edge_blocks.edge_e7_6.layers.0.bias",
+              "edge_blocks.edge_e7_8.layers.0.weight",
+              "edge_blocks.edge_e7_8.layers.0.bias",
+              "edge_blocks.edge_e8_7.layers.0.weight",
+              "edge_blocks.edge_e8_7.layers.0.bias",
+              "edge_blocks.edge_e8_9.layers.0.weight",
+              "edge_blocks.edge_e8_9.layers.0.bias",
+              "edge_blocks.edge_e9_8.layers.0.weight",
+              "edge_blocks.edge_e9_8.layers.0.bias",
+              "edge_blocks.edge_e9_10.layers.0.weight",
+              "edge_blocks.edge_e9_10.layers.0.bias",
+              "edge_blocks.edge_e10_1.layers.0.weight",
+              "edge_blocks.edge_e10_1.layers.0.bias",
+              "edge_blocks.edge_e10_9.layers.0.weight",
+              "edge_blocks.edge_e10_9.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D3.weight",
+              "drives.node_D3.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D5.weight",
+              "drives.node_D5.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "drives.node_D7.weight",
+              "drives.node_D7.bias",
+              "drives.node_D8.weight",
+              "drives.node_D8.bias",
+              "drives.node_D9.weight",
+              "drives.node_D9.bias",
+              "drives.node_D10.weight",
+              "drives.node_D10.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias",
+              "integrators.node_D3.layers.0.weight",
+              "integrators.node_D3.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias",
+              "integrators.node_D7.layers.0.weight",
+              "integrators.node_D7.layers.0.bias",
+              "integrators.node_D8.layers.0.weight",
+              "integrators.node_D8.layers.0.bias",
+              "integrators.node_D9.layers.0.weight",
+              "integrators.node_D9.layers.0.bias",
+              "integrators.node_D10.layers.0.weight",
+              "integrators.node_D10.layers.0.bias"
+            ],
+            "partial_readouts": [],
+            "fresh_tensors": [
+              "edge_blocks.edge_skip2.layers.0.weight",
+              "edge_blocks.edge_skip2.layers.0.bias",
+              "edge_blocks.edge_skip5.layers.0.weight",
+              "edge_blocks.edge_skip5.layers.0.bias",
+              "integrators.node_D2.layers.0.weight",
+              "integrators.node_D2.layers.0.bias",
+              "integrators.node_D5.layers.0.weight",
+              "integrators.node_D5.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        },
+        "aligned": {
+          "initial": {
+            "mse": 0.0014028659288384598,
+            "rmse": 0.03745485187313467,
+            "mae": 0.02509066782582522,
+            "normalized_rmse": 0.10051137247652485,
+            "r2_vs_train_mean": 0.9898974640028853,
+            "measured_coordinates": 6400,
+            "samples": 320
+          },
+          "final": {
+            "mse": 1.0922724828162844e-05,
+            "rmse": 0.003304954587912343,
+            "mae": 0.0022795247480644322,
+            "normalized_rmse": 0.00886895835895495,
+            "r2_vs_train_mean": 0.9999213415776271,
+            "measured_coordinates": 6400,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "channel-aligned",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_10.layers.0.weight",
+              "edge_blocks.edge_e1_10.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e2_3.layers.0.weight",
+              "edge_blocks.edge_e2_3.layers.0.bias",
+              "edge_blocks.edge_e3_2.layers.0.weight",
+              "edge_blocks.edge_e3_2.layers.0.bias",
+              "edge_blocks.edge_e3_4.layers.0.weight",
+              "edge_blocks.edge_e3_4.layers.0.bias",
+              "edge_blocks.edge_e4_3.layers.0.weight",
+              "edge_blocks.edge_e4_3.layers.0.bias",
+              "edge_blocks.edge_e5_4.layers.0.weight",
+              "edge_blocks.edge_e5_4.layers.0.bias",
+              "edge_blocks.edge_e5_6.layers.0.weight",
+              "edge_blocks.edge_e5_6.layers.0.bias",
+              "edge_blocks.edge_e6_5.layers.0.weight",
+              "edge_blocks.edge_e6_5.layers.0.bias",
+              "edge_blocks.edge_e6_7.layers.0.weight",
+              "edge_blocks.edge_e6_7.layers.0.bias",
+              "edge_blocks.edge_e7_6.layers.0.weight",
+              "edge_blocks.edge_e7_6.layers.0.bias",
+              "edge_blocks.edge_e7_8.layers.0.weight",
+              "edge_blocks.edge_e7_8.layers.0.bias",
+              "edge_blocks.edge_e8_7.layers.0.weight",
+              "edge_blocks.edge_e8_7.layers.0.bias",
+              "edge_blocks.edge_e8_9.layers.0.weight",
+              "edge_blocks.edge_e8_9.layers.0.bias",
+              "edge_blocks.edge_e9_8.layers.0.weight",
+              "edge_blocks.edge_e9_8.layers.0.bias",
+              "edge_blocks.edge_e9_10.layers.0.weight",
+              "edge_blocks.edge_e9_10.layers.0.bias",
+              "edge_blocks.edge_e10_1.layers.0.weight",
+              "edge_blocks.edge_e10_1.layers.0.bias",
+              "edge_blocks.edge_e10_9.layers.0.weight",
+              "edge_blocks.edge_e10_9.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D3.weight",
+              "drives.node_D3.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D5.weight",
+              "drives.node_D5.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "drives.node_D7.weight",
+              "drives.node_D7.bias",
+              "drives.node_D8.weight",
+              "drives.node_D8.bias",
+              "drives.node_D9.weight",
+              "drives.node_D9.bias",
+              "drives.node_D10.weight",
+              "drives.node_D10.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias",
+              "integrators.node_D3.layers.0.weight",
+              "integrators.node_D3.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias",
+              "integrators.node_D7.layers.0.weight",
+              "integrators.node_D7.layers.0.bias",
+              "integrators.node_D8.layers.0.weight",
+              "integrators.node_D8.layers.0.bias",
+              "integrators.node_D9.layers.0.weight",
+              "integrators.node_D9.layers.0.bias",
+              "integrators.node_D10.layers.0.weight",
+              "integrators.node_D10.layers.0.bias"
+            ],
+            "partial_readouts": [
+              {
+                "node": "D2",
+                "retained_columns": [
+                  0,
+                  1
+                ],
+                "source_columns": [
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  2,
+                  3
+                ],
+                "old_width": 4,
+                "new_width": 4,
+                "copied_weight_scalars": 4
+              },
+              {
+                "node": "D5",
+                "retained_columns": [
+                  0,
+                  1
+                ],
+                "source_columns": [
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  2,
+                  3
+                ],
+                "old_width": 4,
+                "new_width": 4,
+                "copied_weight_scalars": 4
+              }
+            ],
+            "fresh_tensors": [
+              "edge_blocks.edge_skip2.layers.0.weight",
+              "edge_blocks.edge_skip2.layers.0.bias",
+              "edge_blocks.edge_skip5.layers.0.weight",
+              "edge_blocks.edge_skip5.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        }
+      },
+      "aligned_nrmse_interval95": [
+        0.008551436189064487,
+        0.009177518740765096
+      ],
+      "aligned_nrmse": 0.00886895835895495,
+      "upper_meets_goal": true
+    },
+    {
+      "id": "expand-10-127",
+      "action": "expand",
+      "seed": 127,
+      "local_seed": 6637,
+      "base_nodes": 10,
+      "graph_change": {
+        "before_nodes": 10,
+        "after_nodes": 12,
+        "before_links": 20,
+        "after_links": 24,
+        "created_nodes": [
+          "extraA",
+          "extraB"
+        ],
+        "deleted_nodes": [],
+        "created_links": [
+          "joinA",
+          "joinB",
+          "relayA",
+          "relayB"
+        ],
+        "deleted_links": [],
+        "modified_nodes": [
+          "D1",
+          "D2"
+        ],
+        "modified_links": []
+      },
+      "sizes": {
+        "train": 320,
+        "validation": 144,
+        "test": 320
+      },
+      "teacher_state_drift_rmse": 0.026575574651360512,
+      "contraction_bound": 0.8036,
+      "donor_test_nrmse": 0.008370979493182034,
+      "training_settings": {
+        "warmup": 148,
+        "refinement": 36,
+        "batch": 96,
+        "rate": 0.012,
+        "refinement_rate": 0.0045,
+        "validation_every": 12,
+        "seed": 6637,
+        "gradient": "implicit",
+        "solver": {
+          "tolerance": 1e-05,
+          "iterations": 180,
+          "adjoint_iterations": 90,
+          "adjoint_tolerance": 1e-06,
+          "damping": 1.0
+        },
+        "optimizer": "adam"
+      },
+      "methods": {
+        "cold": {
+          "initial": {
+            "mse": 0.4894144738013354,
+            "rmse": 0.6995816419842186,
+            "mae": 0.569004526923236,
+            "normalized_rmse": 1.8077580630745214,
+            "r2_vs_train_mean": -2.2679892146109455,
+            "measured_coordinates": 8000,
+            "samples": 320
+          },
+          "final": {
+            "mse": 0.0003276494627345472,
+            "rmse": 0.018101090097962253,
+            "mae": 0.01258712479416863,
+            "normalized_rmse": 0.04677422849779098,
+            "r2_vs_train_mean": 0.9978121715484365,
+            "measured_coordinates": 8000,
+            "samples": 320
+          },
+          "transfer": null
+        },
+        "strict": {
+          "initial": {
+            "mse": 0.11120630059959782,
+            "rmse": 0.3334760869981502,
+            "mae": 0.1426741581631577,
+            "normalized_rmse": 0.8617208470531103,
+            "r2_vs_train_mean": 0.25743718175407015,
+            "measured_coordinates": 8000,
+            "samples": 320
+          },
+          "final": {
+            "mse": 6.0015109137550905e-05,
+            "rmse": 0.007746941921658566,
+            "mae": 0.0037642558894876855,
+            "normalized_rmse": 0.02001853090845431,
+            "r2_vs_train_mean": 0.9995992584202673,
+            "measured_coordinates": 8000,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "strict",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_2.layers.0.weight",
+              "edge_blocks.edge_e1_2.layers.0.bias",
+              "edge_blocks.edge_e1_10.layers.0.weight",
+              "edge_blocks.edge_e1_10.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e2_3.layers.0.weight",
+              "edge_blocks.edge_e2_3.layers.0.bias",
+              "edge_blocks.edge_e3_2.layers.0.weight",
+              "edge_blocks.edge_e3_2.layers.0.bias",
+              "edge_blocks.edge_e3_4.layers.0.weight",
+              "edge_blocks.edge_e3_4.layers.0.bias",
+              "edge_blocks.edge_e4_3.layers.0.weight",
+              "edge_blocks.edge_e4_3.layers.0.bias",
+              "edge_blocks.edge_e4_5.layers.0.weight",
+              "edge_blocks.edge_e4_5.layers.0.bias",
+              "edge_blocks.edge_e5_4.layers.0.weight",
+              "edge_blocks.edge_e5_4.layers.0.bias",
+              "edge_blocks.edge_e5_6.layers.0.weight",
+              "edge_blocks.edge_e5_6.layers.0.bias",
+              "edge_blocks.edge_e6_5.layers.0.weight",
+              "edge_blocks.edge_e6_5.layers.0.bias",
+              "edge_blocks.edge_e6_7.layers.0.weight",
+              "edge_blocks.edge_e6_7.layers.0.bias",
+              "edge_blocks.edge_e7_6.layers.0.weight",
+              "edge_blocks.edge_e7_6.layers.0.bias",
+              "edge_blocks.edge_e7_8.layers.0.weight",
+              "edge_blocks.edge_e7_8.layers.0.bias",
+              "edge_blocks.edge_e8_7.layers.0.weight",
+              "edge_blocks.edge_e8_7.layers.0.bias",
+              "edge_blocks.edge_e8_9.layers.0.weight",
+              "edge_blocks.edge_e8_9.layers.0.bias",
+              "edge_blocks.edge_e9_8.layers.0.weight",
+              "edge_blocks.edge_e9_8.layers.0.bias",
+              "edge_blocks.edge_e9_10.layers.0.weight",
+              "edge_blocks.edge_e9_10.layers.0.bias",
+              "edge_blocks.edge_e10_1.layers.0.weight",
+              "edge_blocks.edge_e10_1.layers.0.bias",
+              "edge_blocks.edge_e10_9.layers.0.weight",
+              "edge_blocks.edge_e10_9.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D3.weight",
+              "drives.node_D3.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D5.weight",
+              "drives.node_D5.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "drives.node_D7.weight",
+              "drives.node_D7.bias",
+              "drives.node_D8.weight",
+              "drives.node_D8.bias",
+              "drives.node_D9.weight",
+              "drives.node_D9.bias",
+              "drives.node_D10.weight",
+              "drives.node_D10.bias",
+              "integrators.node_D3.layers.0.weight",
+              "integrators.node_D3.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D5.layers.0.weight",
+              "integrators.node_D5.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias",
+              "integrators.node_D7.layers.0.weight",
+              "integrators.node_D7.layers.0.bias",
+              "integrators.node_D8.layers.0.weight",
+              "integrators.node_D8.layers.0.bias",
+              "integrators.node_D9.layers.0.weight",
+              "integrators.node_D9.layers.0.bias",
+              "integrators.node_D10.layers.0.weight",
+              "integrators.node_D10.layers.0.bias"
+            ],
+            "partial_readouts": [],
+            "fresh_tensors": [
+              "edge_blocks.edge_joinA.layers.0.weight",
+              "edge_blocks.edge_joinA.layers.0.bias",
+              "edge_blocks.edge_joinB.layers.0.weight",
+              "edge_blocks.edge_joinB.layers.0.bias",
+              "edge_blocks.edge_joinB.layers.2.weight",
+              "edge_blocks.edge_joinB.layers.2.bias",
+              "edge_blocks.edge_relayA.layers.0.weight",
+              "edge_blocks.edge_relayA.layers.0.bias",
+              "edge_blocks.edge_relayB.layers.0.weight",
+              "edge_blocks.edge_relayB.layers.0.bias",
+              "drives.node_extraA.weight",
+              "drives.node_extraA.bias",
+              "drives.node_extraB.weight",
+              "drives.node_extraB.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias",
+              "integrators.node_D2.layers.0.weight",
+              "integrators.node_D2.layers.0.bias",
+              "integrators.node_extraA.layers.0.weight",
+              "integrators.node_extraA.layers.0.bias",
+              "integrators.node_extraB.layers.0.weight",
+              "integrators.node_extraB.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        },
+        "aligned": {
+          "initial": {
+            "mse": 0.10856130432210452,
+            "rmse": 0.3294864250953361,
+            "mae": 0.13315965574042637,
+            "normalized_rmse": 0.851411337710788,
+            "r2_vs_train_mean": 0.2750987340175264,
+            "measured_coordinates": 8000,
+            "samples": 320
+          },
+          "final": {
+            "mse": 5.954526636966837e-05,
+            "rmse": 0.007716557935353584,
+            "mae": 0.003715982928933954,
+            "normalized_rmse": 0.019940016989656518,
+            "r2_vs_train_mean": 0.9996023957224522,
+            "measured_coordinates": 8000,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "channel-aligned",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_2.layers.0.weight",
+              "edge_blocks.edge_e1_2.layers.0.bias",
+              "edge_blocks.edge_e1_10.layers.0.weight",
+              "edge_blocks.edge_e1_10.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e2_3.layers.0.weight",
+              "edge_blocks.edge_e2_3.layers.0.bias",
+              "edge_blocks.edge_e3_2.layers.0.weight",
+              "edge_blocks.edge_e3_2.layers.0.bias",
+              "edge_blocks.edge_e3_4.layers.0.weight",
+              "edge_blocks.edge_e3_4.layers.0.bias",
+              "edge_blocks.edge_e4_3.layers.0.weight",
+              "edge_blocks.edge_e4_3.layers.0.bias",
+              "edge_blocks.edge_e4_5.layers.0.weight",
+              "edge_blocks.edge_e4_5.layers.0.bias",
+              "edge_blocks.edge_e5_4.layers.0.weight",
+              "edge_blocks.edge_e5_4.layers.0.bias",
+              "edge_blocks.edge_e5_6.layers.0.weight",
+              "edge_blocks.edge_e5_6.layers.0.bias",
+              "edge_blocks.edge_e6_5.layers.0.weight",
+              "edge_blocks.edge_e6_5.layers.0.bias",
+              "edge_blocks.edge_e6_7.layers.0.weight",
+              "edge_blocks.edge_e6_7.layers.0.bias",
+              "edge_blocks.edge_e7_6.layers.0.weight",
+              "edge_blocks.edge_e7_6.layers.0.bias",
+              "edge_blocks.edge_e7_8.layers.0.weight",
+              "edge_blocks.edge_e7_8.layers.0.bias",
+              "edge_blocks.edge_e8_7.layers.0.weight",
+              "edge_blocks.edge_e8_7.layers.0.bias",
+              "edge_blocks.edge_e8_9.layers.0.weight",
+              "edge_blocks.edge_e8_9.layers.0.bias",
+              "edge_blocks.edge_e9_8.layers.0.weight",
+              "edge_blocks.edge_e9_8.layers.0.bias",
+              "edge_blocks.edge_e9_10.layers.0.weight",
+              "edge_blocks.edge_e9_10.layers.0.bias",
+              "edge_blocks.edge_e10_1.layers.0.weight",
+              "edge_blocks.edge_e10_1.layers.0.bias",
+              "edge_blocks.edge_e10_9.layers.0.weight",
+              "edge_blocks.edge_e10_9.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D3.weight",
+              "drives.node_D3.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D5.weight",
+              "drives.node_D5.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "drives.node_D7.weight",
+              "drives.node_D7.bias",
+              "drives.node_D8.weight",
+              "drives.node_D8.bias",
+              "drives.node_D9.weight",
+              "drives.node_D9.bias",
+              "drives.node_D10.weight",
+              "drives.node_D10.bias",
+              "integrators.node_D3.layers.0.weight",
+              "integrators.node_D3.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D5.layers.0.weight",
+              "integrators.node_D5.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias",
+              "integrators.node_D7.layers.0.weight",
+              "integrators.node_D7.layers.0.bias",
+              "integrators.node_D8.layers.0.weight",
+              "integrators.node_D8.layers.0.bias",
+              "integrators.node_D9.layers.0.weight",
+              "integrators.node_D9.layers.0.bias",
+              "integrators.node_D10.layers.0.weight",
+              "integrators.node_D10.layers.0.bias"
+            ],
+            "partial_readouts": [
+              {
+                "node": "D1",
+                "retained_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "source_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  4,
+                  5
+                ],
+                "old_width": 4,
+                "new_width": 6,
+                "copied_weight_scalars": 8
+              },
+              {
+                "node": "D2",
+                "retained_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "source_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  4,
+                  5
+                ],
+                "old_width": 4,
+                "new_width": 6,
+                "copied_weight_scalars": 8
+              }
+            ],
+            "fresh_tensors": [
+              "edge_blocks.edge_joinA.layers.0.weight",
+              "edge_blocks.edge_joinA.layers.0.bias",
+              "edge_blocks.edge_joinB.layers.0.weight",
+              "edge_blocks.edge_joinB.layers.0.bias",
+              "edge_blocks.edge_joinB.layers.2.weight",
+              "edge_blocks.edge_joinB.layers.2.bias",
+              "edge_blocks.edge_relayA.layers.0.weight",
+              "edge_blocks.edge_relayA.layers.0.bias",
+              "edge_blocks.edge_relayB.layers.0.weight",
+              "edge_blocks.edge_relayB.layers.0.bias",
+              "drives.node_extraA.weight",
+              "drives.node_extraA.bias",
+              "drives.node_extraB.weight",
+              "drives.node_extraB.bias",
+              "integrators.node_extraA.layers.0.weight",
+              "integrators.node_extraA.layers.0.bias",
+              "integrators.node_extraB.layers.0.weight",
+              "integrators.node_extraB.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        }
+      },
+      "aligned_nrmse_interval95": [
+        0.019000387340201017,
+        0.020856569803422584
+      ],
+      "aligned_nrmse": 0.01994001698965652,
+      "upper_meets_goal": true
+    },
+    {
+      "id": "contract-10-127",
+      "action": "contract",
+      "seed": 127,
+      "local_seed": 6738,
+      "base_nodes": 10,
+      "graph_change": {
+        "before_nodes": 10,
+        "after_nodes": 8,
+        "before_links": 20,
+        "after_links": 14,
+        "created_nodes": [],
+        "deleted_nodes": [
+          "D3",
+          "D5"
+        ],
+        "created_links": [
+          "bridge2",
+          "bridge4"
+        ],
+        "deleted_links": [
+          "e2_3",
+          "e3_2",
+          "e3_4",
+          "e4_3",
+          "e4_5",
+          "e5_4",
+          "e5_6",
+          "e6_5"
+        ],
+        "modified_nodes": [
+          "D2",
+          "D4",
+          "D6"
+        ],
+        "modified_links": []
+      },
+      "sizes": {
+        "train": 320,
+        "validation": 144,
+        "test": 320
+      },
+      "teacher_state_drift_rmse": 0.04336071014404297,
+      "contraction_bound": 0.8036,
+      "donor_test_nrmse": 0.008370979493182034,
+      "training_settings": {
+        "warmup": 148,
+        "refinement": 36,
+        "batch": 96,
+        "rate": 0.012,
+        "refinement_rate": 0.0045,
+        "validation_every": 12,
+        "seed": 6738,
+        "gradient": "implicit",
+        "solver": {
+          "tolerance": 1e-05,
+          "iterations": 180,
+          "adjoint_iterations": 90,
+          "adjoint_tolerance": 1e-06,
+          "damping": 1.0
+        },
+        "optimizer": "adam"
+      },
+      "methods": {
+        "cold": {
+          "initial": {
+            "mse": 0.4693294062747432,
+            "rmse": 0.6850762047208641,
+            "mae": 0.5550433439419067,
+            "normalized_rmse": 1.7401306978085573,
+            "r2_vs_train_mean": -2.0280548454556966,
+            "measured_coordinates": 5120,
+            "samples": 320
+          },
+          "final": {
+            "mse": 0.00043763633214270145,
+            "rmse": 0.020919759371051606,
+            "mae": 0.013545549299834647,
+            "normalized_rmse": 0.05313732285763403,
+            "r2_vs_train_mean": 0.9971764249195235,
+            "measured_coordinates": 5120,
+            "samples": 320
+          },
+          "transfer": null
+        },
+        "strict": {
+          "initial": {
+            "mse": 0.0049126022068877884,
+            "rmse": 0.07008995796037966,
+            "mae": 0.045382111634557985,
+            "normalized_rmse": 0.17803229277925822,
+            "r2_vs_train_mean": 0.9683045027277605,
+            "measured_coordinates": 5120,
+            "samples": 320
+          },
+          "final": {
+            "mse": 4.801222046685174e-06,
+            "rmse": 0.0021911691049951334,
+            "mae": 0.001462945854825648,
+            "normalized_rmse": 0.005565688309441892,
+            "r2_vs_train_mean": 0.9999690231136421,
+            "measured_coordinates": 5120,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "strict",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_2.layers.0.weight",
+              "edge_blocks.edge_e1_2.layers.0.bias",
+              "edge_blocks.edge_e1_10.layers.0.weight",
+              "edge_blocks.edge_e1_10.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e6_7.layers.0.weight",
+              "edge_blocks.edge_e6_7.layers.0.bias",
+              "edge_blocks.edge_e7_6.layers.0.weight",
+              "edge_blocks.edge_e7_6.layers.0.bias",
+              "edge_blocks.edge_e7_8.layers.0.weight",
+              "edge_blocks.edge_e7_8.layers.0.bias",
+              "edge_blocks.edge_e8_7.layers.0.weight",
+              "edge_blocks.edge_e8_7.layers.0.bias",
+              "edge_blocks.edge_e8_9.layers.0.weight",
+              "edge_blocks.edge_e8_9.layers.0.bias",
+              "edge_blocks.edge_e9_8.layers.0.weight",
+              "edge_blocks.edge_e9_8.layers.0.bias",
+              "edge_blocks.edge_e9_10.layers.0.weight",
+              "edge_blocks.edge_e9_10.layers.0.bias",
+              "edge_blocks.edge_e10_1.layers.0.weight",
+              "edge_blocks.edge_e10_1.layers.0.bias",
+              "edge_blocks.edge_e10_9.layers.0.weight",
+              "edge_blocks.edge_e10_9.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "drives.node_D7.weight",
+              "drives.node_D7.bias",
+              "drives.node_D8.weight",
+              "drives.node_D8.bias",
+              "drives.node_D9.weight",
+              "drives.node_D9.bias",
+              "drives.node_D10.weight",
+              "drives.node_D10.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias",
+              "integrators.node_D7.layers.0.weight",
+              "integrators.node_D7.layers.0.bias",
+              "integrators.node_D8.layers.0.weight",
+              "integrators.node_D8.layers.0.bias",
+              "integrators.node_D9.layers.0.weight",
+              "integrators.node_D9.layers.0.bias",
+              "integrators.node_D10.layers.0.weight",
+              "integrators.node_D10.layers.0.bias"
+            ],
+            "partial_readouts": [],
+            "fresh_tensors": [
+              "edge_blocks.edge_bridge2.layers.0.weight",
+              "edge_blocks.edge_bridge2.layers.0.bias",
+              "edge_blocks.edge_bridge2.layers.2.weight",
+              "edge_blocks.edge_bridge2.layers.2.bias",
+              "edge_blocks.edge_bridge4.layers.0.weight",
+              "edge_blocks.edge_bridge4.layers.0.bias",
+              "integrators.node_D2.layers.0.weight",
+              "integrators.node_D2.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        },
+        "aligned": {
+          "initial": {
+            "mse": 0.0029314514024169937,
+            "rmse": 0.05414287951722732,
+            "mae": 0.03251560371431879,
+            "normalized_rmse": 0.1375258490463347,
+            "r2_vs_train_mean": 0.9810866408440848,
+            "measured_coordinates": 5120,
+            "samples": 320
+          },
+          "final": {
+            "mse": 4.6141600893009095e-06,
+            "rmse": 0.0021480596102764257,
+            "mae": 0.001402605049918293,
+            "normalized_rmse": 0.005456187855900954,
+            "r2_vs_train_mean": 0.9999702300140811,
+            "measured_coordinates": 5120,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "channel-aligned",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_2.layers.0.weight",
+              "edge_blocks.edge_e1_2.layers.0.bias",
+              "edge_blocks.edge_e1_10.layers.0.weight",
+              "edge_blocks.edge_e1_10.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e6_7.layers.0.weight",
+              "edge_blocks.edge_e6_7.layers.0.bias",
+              "edge_blocks.edge_e7_6.layers.0.weight",
+              "edge_blocks.edge_e7_6.layers.0.bias",
+              "edge_blocks.edge_e7_8.layers.0.weight",
+              "edge_blocks.edge_e7_8.layers.0.bias",
+              "edge_blocks.edge_e8_7.layers.0.weight",
+              "edge_blocks.edge_e8_7.layers.0.bias",
+              "edge_blocks.edge_e8_9.layers.0.weight",
+              "edge_blocks.edge_e8_9.layers.0.bias",
+              "edge_blocks.edge_e9_8.layers.0.weight",
+              "edge_blocks.edge_e9_8.layers.0.bias",
+              "edge_blocks.edge_e9_10.layers.0.weight",
+              "edge_blocks.edge_e9_10.layers.0.bias",
+              "edge_blocks.edge_e10_1.layers.0.weight",
+              "edge_blocks.edge_e10_1.layers.0.bias",
+              "edge_blocks.edge_e10_9.layers.0.weight",
+              "edge_blocks.edge_e10_9.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "drives.node_D7.weight",
+              "drives.node_D7.bias",
+              "drives.node_D8.weight",
+              "drives.node_D8.bias",
+              "drives.node_D9.weight",
+              "drives.node_D9.bias",
+              "drives.node_D10.weight",
+              "drives.node_D10.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias",
+              "integrators.node_D7.layers.0.weight",
+              "integrators.node_D7.layers.0.bias",
+              "integrators.node_D8.layers.0.weight",
+              "integrators.node_D8.layers.0.bias",
+              "integrators.node_D9.layers.0.weight",
+              "integrators.node_D9.layers.0.bias",
+              "integrators.node_D10.layers.0.weight",
+              "integrators.node_D10.layers.0.bias"
+            ],
+            "partial_readouts": [
+              {
+                "node": "D2",
+                "retained_columns": [
+                  0,
+                  1
+                ],
+                "source_columns": [
+                  0,
+                  1
+                ],
+                "new_columns": [],
+                "old_width": 4,
+                "new_width": 2,
+                "copied_weight_scalars": 4
+              },
+              {
+                "node": "D6",
+                "retained_columns": [
+                  0,
+                  1
+                ],
+                "source_columns": [
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  2,
+                  3
+                ],
+                "old_width": 4,
+                "new_width": 4,
+                "copied_weight_scalars": 4
+              }
+            ],
+            "fresh_tensors": [
+              "edge_blocks.edge_bridge2.layers.0.weight",
+              "edge_blocks.edge_bridge2.layers.0.bias",
+              "edge_blocks.edge_bridge2.layers.2.weight",
+              "edge_blocks.edge_bridge2.layers.2.bias",
+              "edge_blocks.edge_bridge4.layers.0.weight",
+              "edge_blocks.edge_bridge4.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        }
+      },
+      "aligned_nrmse_interval95": [
+        0.005251506345750665,
+        0.005682945344270435
+      ],
+      "aligned_nrmse": 0.005456187855900955,
+      "upper_meets_goal": true
+    },
+    {
+      "id": "rewire-10-127",
+      "action": "rewire",
+      "seed": 127,
+      "local_seed": 6839,
+      "base_nodes": 10,
+      "graph_change": {
+        "before_nodes": 10,
+        "after_nodes": 10,
+        "before_links": 20,
+        "after_links": 20,
+        "created_nodes": [],
+        "deleted_nodes": [],
+        "created_links": [
+          "skip2",
+          "skip5"
+        ],
+        "deleted_links": [
+          "e1_2",
+          "e4_5"
+        ],
+        "modified_nodes": [
+          "D2",
+          "D5"
+        ],
+        "modified_links": []
+      },
+      "sizes": {
+        "train": 320,
+        "validation": 144,
+        "test": 320
+      },
+      "teacher_state_drift_rmse": 0.032688550651073456,
+      "contraction_bound": 0.8036,
+      "donor_test_nrmse": 0.008370979493182034,
+      "training_settings": {
+        "warmup": 148,
+        "refinement": 36,
+        "batch": 96,
+        "rate": 0.012,
+        "refinement_rate": 0.0045,
+        "validation_every": 12,
+        "seed": 6839,
+        "gradient": "implicit",
+        "solver": {
+          "tolerance": 1e-05,
+          "iterations": 180,
+          "adjoint_iterations": 90,
+          "adjoint_tolerance": 1e-06,
+          "damping": 1.0
+        },
+        "optimizer": "adam"
+      },
+      "methods": {
+        "cold": {
+          "initial": {
+            "mse": 0.42162716622975194,
+            "rmse": 0.6493282422856347,
+            "mae": 0.5163562299567275,
+            "normalized_rmse": 1.6045081399714332,
+            "r2_vs_train_mean": -1.5744463712345884,
+            "measured_coordinates": 6400,
+            "samples": 320
+          },
+          "final": {
+            "mse": 0.00027617951395188787,
+            "rmse": 0.01661864958267933,
+            "mae": 0.011571651606936939,
+            "normalized_rmse": 0.04106514516738395,
+            "r2_vs_train_mean": 0.9983136538523817,
+            "measured_coordinates": 6400,
+            "samples": 320
+          },
+          "transfer": null
+        },
+        "strict": {
+          "initial": {
+            "mse": 0.0018788321767818836,
+            "rmse": 0.04334549776830211,
+            "mae": 0.02704444343020441,
+            "normalized_rmse": 0.10710793012105053,
+            "r2_vs_train_mean": 0.9885278913051841,
+            "measured_coordinates": 6400,
+            "samples": 320
+          },
+          "final": {
+            "mse": 5.993637045706862e-06,
+            "rmse": 0.002448190565643709,
+            "mae": 0.0016973595090348681,
+            "normalized_rmse": 0.006049546954787525,
+            "r2_vs_train_mean": 0.9999634029816418,
+            "measured_coordinates": 6400,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "strict",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_10.layers.0.weight",
+              "edge_blocks.edge_e1_10.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e2_3.layers.0.weight",
+              "edge_blocks.edge_e2_3.layers.0.bias",
+              "edge_blocks.edge_e3_2.layers.0.weight",
+              "edge_blocks.edge_e3_2.layers.0.bias",
+              "edge_blocks.edge_e3_4.layers.0.weight",
+              "edge_blocks.edge_e3_4.layers.0.bias",
+              "edge_blocks.edge_e4_3.layers.0.weight",
+              "edge_blocks.edge_e4_3.layers.0.bias",
+              "edge_blocks.edge_e5_4.layers.0.weight",
+              "edge_blocks.edge_e5_4.layers.0.bias",
+              "edge_blocks.edge_e5_6.layers.0.weight",
+              "edge_blocks.edge_e5_6.layers.0.bias",
+              "edge_blocks.edge_e6_5.layers.0.weight",
+              "edge_blocks.edge_e6_5.layers.0.bias",
+              "edge_blocks.edge_e6_7.layers.0.weight",
+              "edge_blocks.edge_e6_7.layers.0.bias",
+              "edge_blocks.edge_e7_6.layers.0.weight",
+              "edge_blocks.edge_e7_6.layers.0.bias",
+              "edge_blocks.edge_e7_8.layers.0.weight",
+              "edge_blocks.edge_e7_8.layers.0.bias",
+              "edge_blocks.edge_e8_7.layers.0.weight",
+              "edge_blocks.edge_e8_7.layers.0.bias",
+              "edge_blocks.edge_e8_9.layers.0.weight",
+              "edge_blocks.edge_e8_9.layers.0.bias",
+              "edge_blocks.edge_e9_8.layers.0.weight",
+              "edge_blocks.edge_e9_8.layers.0.bias",
+              "edge_blocks.edge_e9_10.layers.0.weight",
+              "edge_blocks.edge_e9_10.layers.0.bias",
+              "edge_blocks.edge_e10_1.layers.0.weight",
+              "edge_blocks.edge_e10_1.layers.0.bias",
+              "edge_blocks.edge_e10_9.layers.0.weight",
+              "edge_blocks.edge_e10_9.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D3.weight",
+              "drives.node_D3.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D5.weight",
+              "drives.node_D5.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "drives.node_D7.weight",
+              "drives.node_D7.bias",
+              "drives.node_D8.weight",
+              "drives.node_D8.bias",
+              "drives.node_D9.weight",
+              "drives.node_D9.bias",
+              "drives.node_D10.weight",
+              "drives.node_D10.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias",
+              "integrators.node_D3.layers.0.weight",
+              "integrators.node_D3.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias",
+              "integrators.node_D7.layers.0.weight",
+              "integrators.node_D7.layers.0.bias",
+              "integrators.node_D8.layers.0.weight",
+              "integrators.node_D8.layers.0.bias",
+              "integrators.node_D9.layers.0.weight",
+              "integrators.node_D9.layers.0.bias",
+              "integrators.node_D10.layers.0.weight",
+              "integrators.node_D10.layers.0.bias"
+            ],
+            "partial_readouts": [],
+            "fresh_tensors": [
+              "edge_blocks.edge_skip2.layers.0.weight",
+              "edge_blocks.edge_skip2.layers.0.bias",
+              "edge_blocks.edge_skip5.layers.0.weight",
+              "edge_blocks.edge_skip5.layers.0.bias",
+              "integrators.node_D2.layers.0.weight",
+              "integrators.node_D2.layers.0.bias",
+              "integrators.node_D5.layers.0.weight",
+              "integrators.node_D5.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        },
+        "aligned": {
+          "initial": {
+            "mse": 0.0007309680519992812,
+            "rmse": 0.027036420842990315,
+            "mae": 0.019114711945130692,
+            "normalized_rmse": 0.06680774759707536,
+            "r2_vs_train_mean": 0.9955367248610054,
+            "measured_coordinates": 6400,
+            "samples": 320
+          },
+          "final": {
+            "mse": 5.335886018295122e-06,
+            "rmse": 0.0023099536831493227,
+            "mae": 0.0016139038578148756,
+            "normalized_rmse": 0.005707959774741617,
+            "r2_vs_train_mean": 0.9999674191952099,
+            "measured_coordinates": 6400,
+            "samples": 320
+          },
+          "transfer": {
+            "method": "channel-aligned",
+            "copied_tensors": [
+              "edge_blocks.edge_e1_10.layers.0.weight",
+              "edge_blocks.edge_e1_10.layers.0.bias",
+              "edge_blocks.edge_e2_1.layers.0.weight",
+              "edge_blocks.edge_e2_1.layers.0.bias",
+              "edge_blocks.edge_e2_3.layers.0.weight",
+              "edge_blocks.edge_e2_3.layers.0.bias",
+              "edge_blocks.edge_e3_2.layers.0.weight",
+              "edge_blocks.edge_e3_2.layers.0.bias",
+              "edge_blocks.edge_e3_4.layers.0.weight",
+              "edge_blocks.edge_e3_4.layers.0.bias",
+              "edge_blocks.edge_e4_3.layers.0.weight",
+              "edge_blocks.edge_e4_3.layers.0.bias",
+              "edge_blocks.edge_e5_4.layers.0.weight",
+              "edge_blocks.edge_e5_4.layers.0.bias",
+              "edge_blocks.edge_e5_6.layers.0.weight",
+              "edge_blocks.edge_e5_6.layers.0.bias",
+              "edge_blocks.edge_e6_5.layers.0.weight",
+              "edge_blocks.edge_e6_5.layers.0.bias",
+              "edge_blocks.edge_e6_7.layers.0.weight",
+              "edge_blocks.edge_e6_7.layers.0.bias",
+              "edge_blocks.edge_e7_6.layers.0.weight",
+              "edge_blocks.edge_e7_6.layers.0.bias",
+              "edge_blocks.edge_e7_8.layers.0.weight",
+              "edge_blocks.edge_e7_8.layers.0.bias",
+              "edge_blocks.edge_e8_7.layers.0.weight",
+              "edge_blocks.edge_e8_7.layers.0.bias",
+              "edge_blocks.edge_e8_9.layers.0.weight",
+              "edge_blocks.edge_e8_9.layers.0.bias",
+              "edge_blocks.edge_e9_8.layers.0.weight",
+              "edge_blocks.edge_e9_8.layers.0.bias",
+              "edge_blocks.edge_e9_10.layers.0.weight",
+              "edge_blocks.edge_e9_10.layers.0.bias",
+              "edge_blocks.edge_e10_1.layers.0.weight",
+              "edge_blocks.edge_e10_1.layers.0.bias",
+              "edge_blocks.edge_e10_9.layers.0.weight",
+              "edge_blocks.edge_e10_9.layers.0.bias",
+              "drives.node_D1.weight",
+              "drives.node_D1.bias",
+              "drives.node_D2.weight",
+              "drives.node_D2.bias",
+              "drives.node_D3.weight",
+              "drives.node_D3.bias",
+              "drives.node_D4.weight",
+              "drives.node_D4.bias",
+              "drives.node_D5.weight",
+              "drives.node_D5.bias",
+              "drives.node_D6.weight",
+              "drives.node_D6.bias",
+              "drives.node_D7.weight",
+              "drives.node_D7.bias",
+              "drives.node_D8.weight",
+              "drives.node_D8.bias",
+              "drives.node_D9.weight",
+              "drives.node_D9.bias",
+              "drives.node_D10.weight",
+              "drives.node_D10.bias",
+              "integrators.node_D1.layers.0.weight",
+              "integrators.node_D1.layers.0.bias",
+              "integrators.node_D3.layers.0.weight",
+              "integrators.node_D3.layers.0.bias",
+              "integrators.node_D4.layers.0.weight",
+              "integrators.node_D4.layers.0.bias",
+              "integrators.node_D6.layers.0.weight",
+              "integrators.node_D6.layers.0.bias",
+              "integrators.node_D7.layers.0.weight",
+              "integrators.node_D7.layers.0.bias",
+              "integrators.node_D8.layers.0.weight",
+              "integrators.node_D8.layers.0.bias",
+              "integrators.node_D9.layers.0.weight",
+              "integrators.node_D9.layers.0.bias",
+              "integrators.node_D10.layers.0.weight",
+              "integrators.node_D10.layers.0.bias"
+            ],
+            "partial_readouts": [
+              {
+                "node": "D2",
+                "retained_columns": [
+                  0,
+                  1
+                ],
+                "source_columns": [
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  2,
+                  3
+                ],
+                "old_width": 4,
+                "new_width": 4,
+                "copied_weight_scalars": 4
+              },
+              {
+                "node": "D5",
+                "retained_columns": [
+                  0,
+                  1
+                ],
+                "source_columns": [
+                  2,
+                  3
+                ],
+                "new_columns": [
+                  2,
+                  3
+                ],
+                "old_width": 4,
+                "new_width": 4,
+                "copied_weight_scalars": 4
+              }
+            ],
+            "fresh_tensors": [
+              "edge_blocks.edge_skip2.layers.0.weight",
+              "edge_blocks.edge_skip2.layers.0.bias",
+              "edge_blocks.edge_skip5.layers.0.weight",
+              "edge_blocks.edge_skip5.layers.0.bias"
+            ],
+            "contraction_bound": 0.8036
+          }
+        }
+      },
+      "aligned_nrmse_interval95": [
+        0.0055470122304143625,
+        0.005875979656136532
+      ],
+      "aligned_nrmse": 0.005707959774741617,
+      "upper_meets_goal": true
+    }
+  ]
+}
